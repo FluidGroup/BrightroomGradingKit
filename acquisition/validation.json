@@ -1,17 +1,21 @@
 {
+  "cameraRawSettingsVersion": "19.0",
   "checks": {
     "historicalCorpusSHA256": "passed: 1121 assets",
     "luaTemplateSyntax": "passed",
     "offlineComparator": "same image zero absolute error; study candidate/parent self-check passed",
-    "registrationTests": "3 passed: historical registration, substituted output rejection, changed plan rejection",
+    "offlineReplay": "2 Brightroom renders/comparisons, zero processing failures; Exposure mismatch retained",
+    "registrationTests": "5 passed, including duplicate export basenames and cross-bound metadata rejection",
     "swiftTools": "chart-suite, embed-inputs, inspect, compare compiled"
   },
   "grainRepeatMode": "same imported catalog photo, separate repeated export directories",
-  "newBrightroomCompatibilityMeasurement": false,
-  "newLightroomExportCount": 0,
+  "lightroomCreator": "Adobe Photoshop Lightroom Classic 16.0 (Macintosh)",
+  "newBrightroomCompatibilityMeasurement": true,
+  "newLightroomExportCount": 8,
   "plannedCases": 920,
+  "processVersion": "15.4",
   "smokeCases": 8,
   "smokeUniqueImportedImages": 7,
   "sources": 15,
-  "status": "prepared; Lightroom export pending"
+  "status": "smoke acquired and audited; full export in progress"
 }

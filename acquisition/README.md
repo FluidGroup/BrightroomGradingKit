@@ -2,7 +2,7 @@
 
 `plan.json` defines 920 export conditions on 15 synthetic sources, including a historical input for version overlap. The generated suite is developed-RGB SDR, not camera RAW or HDR. Calibration and validation sources are separate. `make-plan.py` reproduces the plan; case IDs depend on source, parameters and repeat number. Inspect its conditions before changing them, and freeze the plan once capture starts.
 
-This acquisition has **not been exported from Lightroom yet**. A 8-condition smoke job should be exported and audited before executing all 920 conditions. The installed Lightroom Classic reported version 16.0 during preparation; historical references used 15.6. Process Version is explicitly requested as 15.4. Actual Camera Raw settings version is recorded from output metadata. Exported controls are audited rather than assuming the installed version behaves like the historical one.
+The **8-condition smoke capture has been exported and audited** in `studies/gk3-smoke`; the 920-condition full capture is in progress. The installed Lightroom Classic reported version 16.0 during preparation; historical references used 15.6. Process Version is explicitly requested as 15.4. Actual Camera Raw settings version is recorded from output metadata. Exported controls are audited rather than assuming the installed version behaves like the historical one.
 
 From the repository root, prepare each run into a fresh directory:
 
@@ -19,7 +19,7 @@ In **Lightroom Classic**:
 
 1. Open the exact catalog named by the job.
 2. Open **File > Plug-in Manager**, choose **Add**, and select the run's `GradingKitCapture.lrplugin` directory.
-3. Run **File > Plug-in Extras > Export prepared Brightroom references** (some versions expose Plug-in Extras under Library).
+3. Run **Library > Plug-in Extras > Export prepared Brightroom references**.
 4. Wait for the acquisition-complete dialog. `exports/acquisition.log` records each imported/exported case and final count.
 
 Then audit and register from this repository:

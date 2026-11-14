@@ -23,7 +23,7 @@ See [target coverage and acquisition plan](coverage-and-acquisition.md). The syn
 
 ## New acquisition
 
-[Acquisition instructions](acquisition/README.md) describe the new 920-condition, 15-source SDR plan and the 8-condition smoke job. Charts, metadata embedding, the SDK plugin, export audits and portable registration are prepared. **New Lightroom exports are still pending.** The original 459 registrations are unchanged. See `acquisition/validation.json` for preparation checks.
+[Acquisition instructions](acquisition/README.md) describe the new 920-condition, 15-source SDR plan and the 8-condition smoke job. Charts, metadata embedding, the SDK plugin, export audits and portable registration are prepared. **The 8-condition smoke capture is registered; the full capture is in progress.** The original 459 registrations are unchanged. See `acquisition/validation.json` for preparation checks.
 
 `tools/compare.swift` and `scripts/compare-study.py` compare host-rendered candidates against frozen references without Lightroom. They currently require macOS/Xcode; no Linux renderer is claimed.
 

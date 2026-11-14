@@ -1,0 +1,85 @@
+{
+  "acquisitionLogSHA256": "43f40b59759dad1c45656b3c93c796cf8696ace3b3700eb35b718bcde3e361a8",
+  "baselineSHA256": "b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c",
+  "cameraRawVersion": "19",
+  "edition": "gk3-smoke",
+  "exporterSHA256": "064d043a36f3d4c12869f77e2ce2ee20734b98583d34aa1cb4e07a04fbf72683",
+  "generatorSHA256": "9b56a7ad108b32abf22435e7bc483e8d40c4aa028e4eb4850e132e5b783f29c0",
+  "inputProof": {
+    "gk3-grain-fit-1f4ee2ec8536": {
+      "bits": 16,
+      "decodedPixelSHA256": "a51f0fee8e8ad303f67e950b29ae0d23671aef184862f79c32074d594e4ed16b",
+      "fileSHA256": "5a18936be2ad7d40128d3a764c23bfb81fa1279f77a7ab4af67f255d51b32557",
+      "height": 512,
+      "id": "gk3-grain-fit-1f4ee2ec8536",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 512
+    },
+    "gk3-grain-fit-6bfe13119599": {
+      "bits": 16,
+      "decodedPixelSHA256": "a51f0fee8e8ad303f67e950b29ae0d23671aef184862f79c32074d594e4ed16b",
+      "fileSHA256": "182f76248044f3c539720c556a0ee5a6fde2f65c9f00c04099b1ccf6053bfb3e",
+      "height": 512,
+      "id": "gk3-grain-fit-6bfe13119599",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 512
+    },
+    "gk3-grain-fit-fa6f63ae0a3a": {
+      "bits": 16,
+      "decodedPixelSHA256": "a51f0fee8e8ad303f67e950b29ae0d23671aef184862f79c32074d594e4ed16b",
+      "exportedFromCaseID": "gk3-grain-fit-6bfe13119599",
+      "fileSHA256": "182f76248044f3c539720c556a0ee5a6fde2f65c9f00c04099b1ccf6053bfb3e",
+      "height": 512,
+      "id": "gk3-grain-fit-fa6f63ae0a3a",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 512
+    },
+    "gk3-rgb-fit-6d7aca56b7a6": {
+      "bits": 16,
+      "decodedPixelSHA256": "57369dbe8408372896f62a12d544ff7c75ae06cae9a93b7685a8466af4098a87",
+      "fileSHA256": "c2dbf7aef015db3a8e39b345b974a0e091b09c7b8ca61f6c51de4d2ab4301049",
+      "height": 256,
+      "id": "gk3-rgb-fit-6d7aca56b7a6",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 1024
+    },
+    "gk3-rgb-fit-8297b3f17f17": {
+      "bits": 16,
+      "decodedPixelSHA256": "57369dbe8408372896f62a12d544ff7c75ae06cae9a93b7685a8466af4098a87",
+      "fileSHA256": "79a1970a47e73cb5edecb1079d2cd8eff323d05f57d73537e484a5dc00098255",
+      "height": 256,
+      "id": "gk3-rgb-fit-8297b3f17f17",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 1024
+    },
+    "gk3-rgb-fit-99182bde4d92": {
+      "bits": 16,
+      "decodedPixelSHA256": "57369dbe8408372896f62a12d544ff7c75ae06cae9a93b7685a8466af4098a87",
+      "fileSHA256": "5d53306727b417c4240e1f3832292b358a27a2519976c17c6f2f217893693bb8",
+      "height": 256,
+      "id": "gk3-rgb-fit-99182bde4d92",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 1024
+    },
+    "gk3-rgb-fit-af31875e9550": {
+      "bits": 16,
+      "decodedPixelSHA256": "57369dbe8408372896f62a12d544ff7c75ae06cae9a93b7685a8466af4098a87",
+      "fileSHA256": "d89b8af8d58246e79376bee4f3ff3d4adbb75bea61e6f0ab8287dc7a8c28e6ee",
+      "height": 256,
+      "id": "gk3-rgb-fit-af31875e9550",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 1024
+    },
+    "gk3-rgb-fit-ca586f5fd7d1": {
+      "bits": 16,
+      "decodedPixelSHA256": "57369dbe8408372896f62a12d544ff7c75ae06cae9a93b7685a8466af4098a87",
+      "fileSHA256": "af5a6bc7684305b8c67c58f655a8991f43857ebfcbe5dc37d08fafe78575045b",
+      "height": 256,
+      "id": "gk3-rgb-fit-ca586f5fd7d1",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 1024
+    }
+  },
+  "planSHA256": "c1eb13f7df6b438e20a2f1fd2e79f31a82e567180f39252267acfc00f02410ee",
+  "processVersion": "15.4"
+}

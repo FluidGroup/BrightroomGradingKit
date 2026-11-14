@@ -11,7 +11,8 @@
     "upstreamRepository": "https://github.com/FluidGroup/Brightroom",
     "upstreamCommit": "041bcbcf54dfe582d34c3479fb2d3afe23ba3f32",
     "upstreamPath": "Tools/LightroomComparison/A10/inspect.swift",
-    "sha256": "89a348e8231e0ff52b008cb309d1ef309ba692e561447baacbbc1950871644d9"
+    "sha256": "7952648f02b8592aa12f95a91bdcce44c690c87313eda15d185df4cb44b0874c",
+    "modifications": "Sidecar names use the inspected file SHA-256 so repeated export basenames cannot collide."
   },
   {
     "path": "tools/compare.swift",

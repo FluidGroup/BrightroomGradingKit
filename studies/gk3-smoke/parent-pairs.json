@@ -1,0 +1,50 @@
+[
+  {
+    "case": "gk3-grain-fit-6bfe13119599",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk3-grain-fit-1f4ee2ec8536",
+    "parentStatus": "authored-target-confirmed",
+    "source": "grain-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk3-grain-fit-fa6f63ae0a3a",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk3-grain-fit-1f4ee2ec8536",
+    "parentStatus": "authored-target-confirmed",
+    "source": "grain-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk3-rgb-fit-6d7aca56b7a6",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk3-rgb-fit-8297b3f17f17",
+    "parentStatus": "authored-target-confirmed",
+    "source": "rgb-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk3-rgb-fit-99182bde4d92",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk3-rgb-fit-8297b3f17f17",
+    "parentStatus": "authored-target-confirmed",
+    "source": "rgb-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk3-rgb-fit-af31875e9550",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk3-rgb-fit-8297b3f17f17",
+    "parentStatus": "authored-target-confirmed",
+    "source": "rgb-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk3-rgb-fit-ca586f5fd7d1",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk3-rgb-fit-8297b3f17f17",
+    "parentStatus": "authored-target-confirmed",
+    "source": "rgb-fit",
+    "split": "calibration"
+  }
+]

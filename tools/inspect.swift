@@ -20,10 +20,11 @@ for path in CommandLine.arguments.dropFirst(2) {
     precondition((properties[kCGImagePropertyOrientation] as? Int ?? 1) == 1)
     let metadata = CGImageSourceCopyMetadataAtIndex(source, 0, nil)!
     let xmp = CGImageMetadataCreateXMPData(metadata, nil)! as Data
-    let metadataURL = output.appendingPathComponent(url.lastPathComponent + ".metadata.xmp")
+    let identity = SHA256.hash(data: input).map { String(format: "%02x", $0) }.joined()
+    let metadataURL = output.appendingPathComponent(identity + ".metadata.xmp")
     try xmp.write(to: metadataURL)
     let profile = image.colorSpace!.copyICCData()! as Data
-    let profileURL = output.appendingPathComponent(url.lastPathComponent + ".icc")
+    let profileURL = output.appendingPathComponent(identity + ".icc")
     try profile.write(to: profileURL)
     records.append(["input": url.path, "width": image.width, "height": image.height,
       "bits": image.bitsPerComponent, "profile": properties[kCGImagePropertyProfileName]!,

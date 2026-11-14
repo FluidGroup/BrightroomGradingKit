@@ -1,6 +1,7 @@
 """Exercise registration with frozen historical exports, never a new Adobe capture."""
 from pathlib import Path
 import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -66,12 +67,38 @@ class RegistrationTests(unittest.TestCase):
     self.assertNotIn(str(self.run), documents)
     self.assertEqual(acquire.read(self.root/'catalog.json')['caseRegistrations'], 2)
 
+  def test_inspection_keeps_duplicate_export_basenames_separate(self):
+    images = []
+    for index, identity in enumerate(['v2-chart-neutral', 'v2-chart-Exposure2012-1']):
+      dest = self.run/str(index)/'same-name.tif'
+      dest.parent.mkdir()
+      shutil.copyfile(self.run/'exports'/(identity+'.tif'), dest)
+      images.append(dest)
+    output = self.run/'duplicate-name-inspection'
+    subprocess.run([str(self.inspect), str(output), *map(str, images)], check=True)
+    records = acquire.read(output/'images.json')
+    self.assertNotEqual(records[0]['metadata'], records[1]['metadata'])
+    for row in records:
+      self.assertEqual(acquire.digest(Path(row['metadata'])), row['metadataSHA256'])
+      self.assertEqual(acquire.digest(Path(row['icc'])), row['iccSHA256'])
+
   def test_neutral_export_substituted_for_exposure_is_rejected(self):
     shutil.copyfile(self.run/'exports/v2-chart-neutral.tif', self.run/'exports/v2-chart-Exposure2012-1.tif')
     with self.assertRaisesRegex(ValueError, 'differ from requested settings'):
       acquire.register(self.run, 'rejected')
     self.assertEqual(acquire.read(self.root/'catalog.json')['studies'], [])
     self.assertFalse((self.root/'studies/rejected').exists())
+
+  def test_verifier_rejects_cross_bound_output_metadata(self):
+    acquire.register(self.run, 'historical-fixture')
+    file = self.root/'studies/historical-fixture/references.json'
+    document = acquire.read(file)
+    first, second = document['references']
+    first['inspection']['metadata'] = second['inspection']['metadata']
+    acquire.write(file, document)
+    result = subprocess.run(['python3', str(self.root/'scripts/references.py'), 'verify'], capture_output=True, text=True)
+    self.assertNotEqual(result.returncode, 0)
+    self.assertIn('metadata hash differs', result.stderr)
 
   def test_changed_plan_case_is_rejected_before_inspection(self):
     manifest = acquire.read(self.run/'cases.json')

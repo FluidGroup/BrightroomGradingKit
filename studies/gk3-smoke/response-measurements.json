@@ -1,0 +1,95 @@
+{
+  "meaning": "Observed Lightroom output change from matching neutral; not Brightroom reproduction error",
+  "units": "Float32 extended-linear Display-P3, white=1",
+  "cases": [
+    {
+      "case": "gk3-grain-fit-6bfe13119599",
+      "parent": "gk3-grain-fit-1f4ee2ec8536",
+      "parameters": {
+        "GrainAmount": 20
+      },
+      "repeat": 0,
+      "pixelMaxChannelChange": {
+        "p50": 0.012295573949813843,
+        "p95": 0.0724388062953949,
+        "p99": 0.11050087213516235
+      },
+      "maxAbsoluteChange": 0.26869332790374756
+    },
+    {
+      "case": "gk3-grain-fit-fa6f63ae0a3a",
+      "parent": "gk3-grain-fit-1f4ee2ec8536",
+      "parameters": {
+        "GrainAmount": 20
+      },
+      "repeat": 1,
+      "pixelMaxChannelChange": {
+        "p50": 0.012295573949813843,
+        "p95": 0.0724388062953949,
+        "p99": 0.11050087213516235
+      },
+      "maxAbsoluteChange": 0.26869332790374756
+    },
+    {
+      "case": "gk3-rgb-fit-6d7aca56b7a6",
+      "parent": "gk3-rgb-fit-8297b3f17f17",
+      "parameters": {
+        "RedHue": 50
+      },
+      "repeat": 0,
+      "pixelMaxChannelChange": {
+        "p50": 0.0258139967918396,
+        "p95": 0.1038212776184082,
+        "p99": 0.1486802101135254
+      },
+      "maxAbsoluteChange": 0.24764178766781697
+    },
+    {
+      "case": "gk3-rgb-fit-99182bde4d92",
+      "parent": "gk3-rgb-fit-8297b3f17f17",
+      "parameters": {
+        "Exposure2012": 1
+      },
+      "repeat": 0,
+      "pixelMaxChannelChange": {
+        "p50": 0.24861325323581696,
+        "p95": 0.36757585406303406,
+        "p99": 0.4178144335746765
+      },
+      "maxAbsoluteChange": 0.42817041277885437
+    },
+    {
+      "case": "gk3-rgb-fit-af31875e9550",
+      "parent": "gk3-rgb-fit-8297b3f17f17",
+      "parameters": {
+        "ToneCurveName2012": "Custom",
+        "ToneCurvePV2012": [
+          "0, 18",
+          "255, 232"
+        ]
+      },
+      "repeat": 0,
+      "pixelMaxChannelChange": {
+        "p50": 0.0507887601852417,
+        "p95": 0.18124347925186157,
+        "p99": 0.19245082139968872
+      },
+      "maxAbsoluteChange": 0.1931459903717041
+    },
+    {
+      "case": "gk3-rgb-fit-ca586f5fd7d1",
+      "parent": "gk3-rgb-fit-8297b3f17f17",
+      "parameters": {
+        "IncrementalTemperature": 50,
+        "WhiteBalance": "Custom"
+      },
+      "repeat": 0,
+      "pixelMaxChannelChange": {
+        "p50": 0.2555834650993347,
+        "p95": 0.4308497905731201,
+        "p99": 0.45542198419570923
+      },
+      "maxAbsoluteChange": 0.5542994737625122
+    }
+  ]
+}

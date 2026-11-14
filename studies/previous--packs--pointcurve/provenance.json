@@ -1,0 +1,8 @@
+{
+  "archive": "previous/packs/pointcurve.zip",
+  "archiveSHA256": "f09def561a17e4711b6f31ab21318613a53efaf726eeca6eca51d4a226b5d23c",
+  "originalCasesSHA256": "8a423c5b4c751403d5474af79d6bb34a57507ad915bd2a7783eb396419d7df58",
+  "originalReferencesSHA256": "c06812f29714f41ba4b06deba6486a4a1fcc0fcb131046290a2cfdeb5b3135df",
+  "selection": "kind=chart",
+  "upstreamRegistrationSHA256": "0d635e24073c264f450ddae397a5f59642e658d4bd6d6859066c328ba7f314d8"
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "case": "atmosphere-chart-Dehaze--100",
+    "caseStatus": "v1-registered",
+    "changedPixels": 262080,
+    "historicalRole": "calibration",
+    "keys": [
+      "Dehaze"
+    ],
+    "kind": "single",
+    "max": 52714,
+    "p95": 43632,
+    "p99": 48077,
+    "pack": "previous/packs/dehaze-shadows.zip",
+    "parameterValue": -100,
+    "parent": "atmosphere-chart-neutral",
+    "pixels": 262144,
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "atmosphere-chart-Dehaze--50",
+    "caseStatus": "v1-registered",
+    "changedPixels": 262080,
+    "historicalRole": "calibration",
+    "keys": [
+      "Dehaze"
+    ],
+    "kind": "single",
+    "max": 25103,
+    "p95": 18985,
+    "p99": 20972,
+    "pack": "previous/packs/dehaze-shadows.zip",
+    "parameterValue": -50,
+    "parent": "atmosphere-chart-neutral",
+    "pixels": 262144,
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "atmosphere-chart-Dehaze-100",
+    "caseStatus": "v1-registered",
+    "changedPixels": 261816,
+    "historicalRole": "calibration",
+    "keys": [
+      "Dehaze"
+    ],
+    "kind": "single",
+    "max": 31979,
+    "p95": 26806,
+    "p99": 30627,
+    "pack": "previous/packs/dehaze-shadows.zip",
+    "parameterValue": 100,
+    "parent": "atmosphere-chart-neutral",
+    "pixels": 262144,
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "atmosphere-chart-Dehaze-50",
+    "caseStatus": "v1-registered",
+    "changedPixels": 261816,
+    "historicalRole": "calibration",
+    "keys": [
+      "Dehaze"
+    ],
+    "kind": "single",
+    "max": 18678,
+    "p95": 10770,
+    "p99": 12024,
+    "pack": "previous/packs/dehaze-shadows.zip",
+    "parameterValue": 50,
+    "parent": "atmosphere-chart-neutral",
+    "pixels": 262144,
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "atmosphere-chart-Dehaze-9",
+    "caseStatus": "v1-registered",
+    "changedPixels": 261706,
+    "historicalRole": "calibration",
+    "keys": [
+      "Dehaze"
+    ],
+    "kind": "single",
+    "max": 8873,
+    "p95": 2872,
+    "p99": 4682,
+    "pack": "previous/packs/dehaze-shadows.zip",
+    "parameterValue": 9,
+    "parent": "atmosphere-chart-neutral",
+    "pixels": 262144,
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "archive": "previous/packs/grading.zip",
+  "archiveSHA256": "d2cc120e1771449a025fb2e00007ed6ca2a62ba92125d86e75afbbf7a2e31df0",
+  "originalCasesSHA256": "6afa241dd6533126deadaa0486429fa7099b22fff98f47d4bdb34b2ccf61b94d",
+  "originalReferencesSHA256": "bdecd6a754a8e388f8a97aff1d3e3304138f0cbad0be92d86174fe1e2ade7118",
+  "selection": "kind=chart",
+  "upstreamRegistrationSHA256": "c7c91afba23f99090211c8b8cceb023fdff558143142b0d1bdf713d886fe767f"
+}

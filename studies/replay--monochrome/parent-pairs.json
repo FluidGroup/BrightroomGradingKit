@@ -1,0 +1,570 @@
+[
+  {
+    "case": "v2-chart-bw-base",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 247456,
+    "keys": [
+      "ConvertToGrayscale"
+    ],
+    "max": 49881,
+    "p95": 32564,
+    "p99": 41204,
+    "parent": "v2-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "ConvertToGrayscale": [
+        "false",
+        "true"
+      ],
+      "DefringeGreenAmount": [
+        "0",
+        null
+      ],
+      "DefringeGreenHueHi": [
+        "60",
+        null
+      ],
+      "DefringeGreenHueLo": [
+        "40",
+        null
+      ],
+      "DefringePurpleAmount": [
+        "0",
+        null
+      ],
+      "DefringePurpleHueHi": [
+        "70",
+        null
+      ],
+      "DefringePurpleHueLo": [
+        "30",
+        null
+      ],
+      "GrayMixerAqua": [
+        null,
+        "0"
+      ],
+      "GrayMixerBlue": [
+        null,
+        "0"
+      ],
+      "GrayMixerGreen": [
+        null,
+        "0"
+      ],
+      "GrayMixerMagenta": [
+        null,
+        "0"
+      ],
+      "GrayMixerOrange": [
+        null,
+        "0"
+      ],
+      "GrayMixerPurple": [
+        null,
+        "0"
+      ],
+      "GrayMixerRed": [
+        null,
+        "0"
+      ],
+      "GrayMixerYellow": [
+        null,
+        "0"
+      ],
+      "HueAdjustmentAqua": [
+        "0",
+        null
+      ],
+      "HueAdjustmentBlue": [
+        "0",
+        null
+      ],
+      "HueAdjustmentGreen": [
+        "0",
+        null
+      ],
+      "HueAdjustmentMagenta": [
+        "0",
+        null
+      ],
+      "HueAdjustmentOrange": [
+        "0",
+        null
+      ],
+      "HueAdjustmentPurple": [
+        "0",
+        null
+      ],
+      "HueAdjustmentRed": [
+        "0",
+        null
+      ],
+      "HueAdjustmentYellow": [
+        "0",
+        null
+      ],
+      "LuminanceAdjustmentAqua": [
+        "0",
+        null
+      ],
+      "LuminanceAdjustmentBlue": [
+        "0",
+        null
+      ],
+      "LuminanceAdjustmentGreen": [
+        "0",
+        null
+      ],
+      "LuminanceAdjustmentMagenta": [
+        "0",
+        null
+      ],
+      "LuminanceAdjustmentOrange": [
+        "0",
+        null
+      ],
+      "LuminanceAdjustmentPurple": [
+        "0",
+        null
+      ],
+      "LuminanceAdjustmentRed": [
+        "0",
+        null
+      ],
+      "LuminanceAdjustmentYellow": [
+        "0",
+        null
+      ],
+      "Saturation": [
+        "0",
+        null
+      ],
+      "SaturationAdjustmentAqua": [
+        "0",
+        null
+      ],
+      "SaturationAdjustmentBlue": [
+        "0",
+        null
+      ],
+      "SaturationAdjustmentGreen": [
+        "0",
+        null
+      ],
+      "SaturationAdjustmentMagenta": [
+        "0",
+        null
+      ],
+      "SaturationAdjustmentOrange": [
+        "0",
+        null
+      ],
+      "SaturationAdjustmentPurple": [
+        "0",
+        null
+      ],
+      "SaturationAdjustmentRed": [
+        "0",
+        null
+      ],
+      "SaturationAdjustmentYellow": [
+        "0",
+        null
+      ],
+      "Vibrance": [
+        "0",
+        null
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-bw-base-GrayMixerRed-m50",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 29968,
+    "keys": [
+      "GrayMixerRed"
+    ],
+    "max": 29374,
+    "p95": 6645,
+    "p99": 21250,
+    "parent": "v2-chart-bw-base",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrayMixerRed": [
+        "0",
+        "-50"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-bw-base-GrayMixerRed-50",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 30152,
+    "keys": [
+      "GrayMixerRed"
+    ],
+    "max": 21265,
+    "p95": 5854,
+    "p99": 17403,
+    "parent": "v2-chart-bw-base",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrayMixerRed": [
+        "0",
+        "50"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-bw-base-GrayMixerOrange-m50",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 22360,
+    "keys": [
+      "GrayMixerOrange"
+    ],
+    "max": 41292,
+    "p95": 4886,
+    "p99": 23525,
+    "parent": "v2-chart-bw-base",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrayMixerOrange": [
+        "0",
+        "-50"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-bw-base-GrayMixerOrange-50",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 22356,
+    "keys": [
+      "GrayMixerOrange"
+    ],
+    "max": 15966,
+    "p95": 4063,
+    "p99": 12404,
+    "parent": "v2-chart-bw-base",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrayMixerOrange": [
+        "0",
+        "50"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-bw-base-GrayMixerYellow-m50",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 22956,
+    "keys": [
+      "GrayMixerYellow"
+    ],
+    "max": 56385,
+    "p95": 4204,
+    "p99": 29406,
+    "parent": "v2-chart-bw-base",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrayMixerYellow": [
+        "0",
+        "-50"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-bw-base-GrayMixerYellow-50",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 22952,
+    "keys": [
+      "GrayMixerYellow"
+    ],
+    "max": 14349,
+    "p95": 3163,
+    "p99": 10155,
+    "parent": "v2-chart-bw-base",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrayMixerYellow": [
+        "0",
+        "50"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-bw-base-GrayMixerGreen-m50",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 43136,
+    "keys": [
+      "GrayMixerGreen"
+    ],
+    "max": 53375,
+    "p95": 23663,
+    "p99": 42567,
+    "parent": "v2-chart-bw-base",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrayMixerGreen": [
+        "0",
+        "-50"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-bw-base-GrayMixerGreen-50",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 43144,
+    "keys": [
+      "GrayMixerGreen"
+    ],
+    "max": 13531,
+    "p95": 9051,
+    "p99": 12200,
+    "parent": "v2-chart-bw-base",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrayMixerGreen": [
+        "0",
+        "50"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-bw-base-GrayMixerAqua-m50",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 42232,
+    "keys": [
+      "GrayMixerAqua"
+    ],
+    "max": 40783,
+    "p95": 5704,
+    "p99": 20317,
+    "parent": "v2-chart-bw-base",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrayMixerAqua": [
+        "0",
+        "-50"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-bw-base-GrayMixerAqua-50",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 42284,
+    "keys": [
+      "GrayMixerAqua"
+    ],
+    "max": 10177,
+    "p95": 4175,
+    "p99": 8327,
+    "parent": "v2-chart-bw-base",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrayMixerAqua": [
+        "0",
+        "50"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-bw-base-GrayMixerBlue-m50",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 43516,
+    "keys": [
+      "GrayMixerBlue"
+    ],
+    "max": 44323,
+    "p95": 13511,
+    "p99": 30623,
+    "parent": "v2-chart-bw-base",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrayMixerBlue": [
+        "0",
+        "-50"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-bw-base-GrayMixerBlue-50",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 43512,
+    "keys": [
+      "GrayMixerBlue"
+    ],
+    "max": 29967,
+    "p95": 14188,
+    "p99": 23550,
+    "parent": "v2-chart-bw-base",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrayMixerBlue": [
+        "0",
+        "50"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-bw-base-GrayMixerPurple-m50",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 44180,
+    "keys": [
+      "GrayMixerPurple"
+    ],
+    "max": 40811,
+    "p95": 12436,
+    "p99": 27264,
+    "parent": "v2-chart-bw-base",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrayMixerPurple": [
+        "0",
+        "-50"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-bw-base-GrayMixerPurple-50",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 45068,
+    "keys": [
+      "GrayMixerPurple"
+    ],
+    "max": 27667,
+    "p95": 13907,
+    "p99": 22822,
+    "parent": "v2-chart-bw-base",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrayMixerPurple": [
+        "0",
+        "50"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-bw-base-GrayMixerMagenta-m50",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 101596,
+    "keys": [
+      "GrayMixerMagenta"
+    ],
+    "max": 28332,
+    "p95": 3029,
+    "p99": 16306,
+    "parent": "v2-chart-bw-base",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrayMixerMagenta": [
+        "0",
+        "-50"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-bw-base-GrayMixerMagenta-50",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 100512,
+    "keys": [
+      "GrayMixerMagenta"
+    ],
+    "max": 19617,
+    "p95": 2864,
+    "p99": 13834,
+    "parent": "v2-chart-bw-base",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrayMixerMagenta": [
+        "0",
+        "50"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  }
+]

@@ -1,0 +1,290 @@
+[
+  {
+    "case": "v2x-chart-curve-master-up",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 261880,
+    "keys": [
+      "ToneCurvePV2012"
+    ],
+    "max": 13282,
+    "p95": 12452,
+    "p99": 12759,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "CurveRefineSaturation": [
+        null,
+        "100"
+      ],
+      "ToneCurveName2012": [
+        "Linear",
+        "Custom"
+      ],
+      "ToneCurvePV2012": [
+        [
+          "0,0",
+          "255,255"
+        ],
+        [
+          "0,0",
+          "128,172",
+          "255,255"
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-curve-master-down",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 261880,
+    "keys": [
+      "ToneCurvePV2012"
+    ],
+    "max": 12071,
+    "p95": 11299,
+    "p99": 11571,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "CurveRefineSaturation": [
+        null,
+        "100"
+      ],
+      "ToneCurveName2012": [
+        "Linear",
+        "Custom"
+      ],
+      "ToneCurvePV2012": [
+        [
+          "0,0",
+          "255,255"
+        ],
+        [
+          "0,0",
+          "128,84",
+          "255,255"
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-curve-Red-up",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 261880,
+    "keys": [
+      "ToneCurvePV2012Red"
+    ],
+    "max": 12230,
+    "p95": 12207,
+    "p99": 12228,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "ToneCurveName2012": [
+        "Linear",
+        "Custom"
+      ],
+      "ToneCurvePV2012Red": [
+        [
+          "0,0",
+          "255,255"
+        ],
+        [
+          "0,0",
+          "128,172",
+          "255,255"
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-curve-Red-down",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 261880,
+    "keys": [
+      "ToneCurvePV2012Red"
+    ],
+    "max": 11124,
+    "p95": 11103,
+    "p99": 11122,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "ToneCurveName2012": [
+        "Linear",
+        "Custom"
+      ],
+      "ToneCurvePV2012Red": [
+        [
+          "0,0",
+          "255,255"
+        ],
+        [
+          "0,0",
+          "128,84",
+          "255,255"
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-curve-Green-up",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 261880,
+    "keys": [
+      "ToneCurvePV2012Green"
+    ],
+    "max": 12230,
+    "p95": 12189,
+    "p99": 12227,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "ToneCurveName2012": [
+        "Linear",
+        "Custom"
+      ],
+      "ToneCurvePV2012Green": [
+        [
+          "0,0",
+          "255,255"
+        ],
+        [
+          "0,0",
+          "128,172",
+          "255,255"
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-curve-Green-down",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 261880,
+    "keys": [
+      "ToneCurvePV2012Green"
+    ],
+    "max": 11124,
+    "p95": 11086,
+    "p99": 11121,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "ToneCurveName2012": [
+        "Linear",
+        "Custom"
+      ],
+      "ToneCurvePV2012Green": [
+        [
+          "0,0",
+          "255,255"
+        ],
+        [
+          "0,0",
+          "128,84",
+          "255,255"
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-curve-Blue-up",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 261404,
+    "keys": [
+      "ToneCurvePV2012Blue"
+    ],
+    "max": 12230,
+    "p95": 12177,
+    "p99": 12228,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "ToneCurveName2012": [
+        "Linear",
+        "Custom"
+      ],
+      "ToneCurvePV2012Blue": [
+        [
+          "0,0",
+          "255,255"
+        ],
+        [
+          "0,0",
+          "128,172",
+          "255,255"
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-curve-Blue-down",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 261408,
+    "keys": [
+      "ToneCurvePV2012Blue"
+    ],
+    "max": 11124,
+    "p95": 11087,
+    "p99": 11120,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "ToneCurveName2012": [
+        "Linear",
+        "Custom"
+      ],
+      "ToneCurvePV2012Blue": [
+        [
+          "0,0",
+          "255,255"
+        ],
+        [
+          "0,0",
+          "128,84",
+          "255,255"
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  }
+]

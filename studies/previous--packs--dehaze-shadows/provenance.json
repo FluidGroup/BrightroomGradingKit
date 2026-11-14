@@ -1,0 +1,8 @@
+{
+  "archive": "previous/packs/dehaze-shadows.zip",
+  "archiveSHA256": "3edbfa3d5ee2127291c23b2b16930f62578d3ecca6b85749ca1ebfa3686aacc2",
+  "originalCasesSHA256": "dc87cfddf71c1153d8484b240b307af9ca5389a6bd6aacd34ca12a11e5bca237",
+  "originalReferencesSHA256": "e41304a71cf58707f231fb38da9aee7b0425524d265c6e21bd2a8098dbbc7074",
+  "selection": "kind=chart",
+  "upstreamRegistrationSHA256": "c5defd178dd7467c5000b5114c5da05c945c72ddaeb849c6a13d79e81ecb6e0e"
+}

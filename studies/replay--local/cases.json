@@ -1,0 +1,662 @@
+{
+  "cases": [
+    {
+      "group": "neutral",
+      "id": "v2-chart-neutral",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {},
+      "role": "control",
+      "settings": "assets/b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c.xmp",
+      "settingsSHA256": "b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalBlacks2012-m",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalBlacks2012=\"-0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/58fa46d35a5b914f19695dfe1e72d8529ed4bbde79a640e77d721ea772d0f36b.xmp",
+      "settingsSHA256": "58fa46d35a5b914f19695dfe1e72d8529ed4bbde79a640e77d721ea772d0f36b",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalBlacks2012-p",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalBlacks2012=\"0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/6817ff8682501015617ba07950a7f1331fac9598fdff76f9b54a1776b33efae0.xmp",
+      "settingsSHA256": "6817ff8682501015617ba07950a7f1331fac9598fdff76f9b54a1776b33efae0",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalClarity2012-m",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalClarity2012=\"-0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/160091e68a58e55b1a5fb34039ec7b878c2369c42ec1214ea088616232d4470f.xmp",
+      "settingsSHA256": "160091e68a58e55b1a5fb34039ec7b878c2369c42ec1214ea088616232d4470f",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalClarity2012-p",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalClarity2012=\"0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/f925739c5fa5c806f164d7dd4ef7315bc961c2cf07508d83bc1ccfed9e070d77.xmp",
+      "settingsSHA256": "f925739c5fa5c806f164d7dd4ef7315bc961c2cf07508d83bc1ccfed9e070d77",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalContrast2012-m",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalContrast2012=\"-0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/cb95b5d40219c20f05545edb9d0ad29f974ed078a3ca239f844e068f93e8a83d.xmp",
+      "settingsSHA256": "cb95b5d40219c20f05545edb9d0ad29f974ed078a3ca239f844e068f93e8a83d",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalContrast2012-p",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalContrast2012=\"0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/0e287d7e21cb2ecbe74200f05c983c31290a9781b36888cd62114a7bab351745.xmp",
+      "settingsSHA256": "0e287d7e21cb2ecbe74200f05c983c31290a9781b36888cd62114a7bab351745",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalDefringe-p",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalDefringe=\"0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/68e2a0a73fe20e43d9f4bc2c31a55f3078f4927700c4b4ed6f3a2a2ebf4084d1.xmp",
+      "settingsSHA256": "68e2a0a73fe20e43d9f4bc2c31a55f3078f4927700c4b4ed6f3a2a2ebf4084d1",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalDehaze-m",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalDehaze=\"-0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/e7bb6c572e88cd6662887561ba9a59727c821ab40ea71223890f874dfa5ca800.xmp",
+      "settingsSHA256": "e7bb6c572e88cd6662887561ba9a59727c821ab40ea71223890f874dfa5ca800",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalDehaze-p",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalDehaze=\"0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/a1281aa119591aff2c8b23dee9f83bd6aabc94567335ce2051a63310cdfc554c.xmp",
+      "settingsSHA256": "a1281aa119591aff2c8b23dee9f83bd6aabc94567335ce2051a63310cdfc554c",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalExposure2012-m",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalExposure2012=\"-0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/480b8f6a1eb70c09a717bc3e0d0f4c2a557081fbaa65b4fa061d73d0f2edb2e4.xmp",
+      "settingsSHA256": "480b8f6a1eb70c09a717bc3e0d0f4c2a557081fbaa65b4fa061d73d0f2edb2e4",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalExposure2012-p",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalExposure2012=\"0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/ce0f3a3215c6aef7f4248cb34b55e18e9e002eaaa34a110e2719a95b49f77718.xmp",
+      "settingsSHA256": "ce0f3a3215c6aef7f4248cb34b55e18e9e002eaaa34a110e2719a95b49f77718",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalGrain-p",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalGrain=\"0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/5f6305a70f03662b26ffc05c38446ecb5f985ff32da489ba8cba46c8d03a4772.xmp",
+      "settingsSHA256": "5f6305a70f03662b26ffc05c38446ecb5f985ff32da489ba8cba46c8d03a4772",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalHighlights2012-m",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalHighlights2012=\"-0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/162416803ae9595d492d248b0794b2926b41cb4619a1b3b538c4746c8f4a006d.xmp",
+      "settingsSHA256": "162416803ae9595d492d248b0794b2926b41cb4619a1b3b538c4746c8f4a006d",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalHighlights2012-p",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalHighlights2012=\"0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/4c69eb394d185e7557b4768e740070e45740e55d34eecd7e7d641141d8a0e1cb.xmp",
+      "settingsSHA256": "4c69eb394d185e7557b4768e740070e45740e55d34eecd7e7d641141d8a0e1cb",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalHue-m",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalHue=\"-0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/112e8d175fff276895072578ba0009dcee408625e3ccfdd1e8e26cf12ece259c.xmp",
+      "settingsSHA256": "112e8d175fff276895072578ba0009dcee408625e3ccfdd1e8e26cf12ece259c",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalHue-p",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalHue=\"0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/98df7eaf069749e32dec69576af3a85fa8d56136fbb4256a2dd41cc58d4d53b8.xmp",
+      "settingsSHA256": "98df7eaf069749e32dec69576af3a85fa8d56136fbb4256a2dd41cc58d4d53b8",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalLuminanceNoise-p",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalLuminanceNoise=\"0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/08e93bcbda2166c54a48e22c2f8cf59af60e85561d729444ca490e5025dd410e.xmp",
+      "settingsSHA256": "08e93bcbda2166c54a48e22c2f8cf59af60e85561d729444ca490e5025dd410e",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalMoire-p",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalMoire=\"0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/71991e01140712ed57914a17a2e75a0928df84d5989d38250fed9aa1d5172d21.xmp",
+      "settingsSHA256": "71991e01140712ed57914a17a2e75a0928df84d5989d38250fed9aa1d5172d21",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalSaturation-m",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalSaturation=\"-0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/31f4778b8a3c0f628254c64ce59350b90af3752f55a58ed7422854008e478d36.xmp",
+      "settingsSHA256": "31f4778b8a3c0f628254c64ce59350b90af3752f55a58ed7422854008e478d36",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalSaturation-p",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalSaturation=\"0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/4e56917aa9b44980d0f7a49ec1045219c1a5f806d950e0e6efefbe6511897b88.xmp",
+      "settingsSHA256": "4e56917aa9b44980d0f7a49ec1045219c1a5f806d950e0e6efefbe6511897b88",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalShadows2012-m",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalShadows2012=\"-0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/6329bc7162a2dbd82e3cf854328c4e8fceb75832f3460f77e127b6d00d01b0a3.xmp",
+      "settingsSHA256": "6329bc7162a2dbd82e3cf854328c4e8fceb75832f3460f77e127b6d00d01b0a3",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalShadows2012-p",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalShadows2012=\"0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/30d62de70d645fc19792391e58c64793ee3b50dbe1230b7a90e4fa225e08cf7d.xmp",
+      "settingsSHA256": "30d62de70d645fc19792391e58c64793ee3b50dbe1230b7a90e4fa225e08cf7d",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalSharpness-m",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalSharpness=\"-0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/403275855e7af17c83d3b2d3aff4001ad07186d1f11e72c7b42b044047e1f442.xmp",
+      "settingsSHA256": "403275855e7af17c83d3b2d3aff4001ad07186d1f11e72c7b42b044047e1f442",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalSharpness-p",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalSharpness=\"0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/b9467f3df96d8e26dad4cd9f2b3441f2ae5c5b22ca4396e96404e723d8ddd616.xmp",
+      "settingsSHA256": "b9467f3df96d8e26dad4cd9f2b3441f2ae5c5b22ca4396e96404e723d8ddd616",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalTemperature-m",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalTemperature=\"-0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/37d53f524aa8a2565cecf378e5fc1baa8b9fc8674c9a957cc0debdfad95e295a.xmp",
+      "settingsSHA256": "37d53f524aa8a2565cecf378e5fc1baa8b9fc8674c9a957cc0debdfad95e295a",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalTemperature-p",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalTemperature=\"0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/ddc9c795e4a6977fb672d2ae3545c67a9c1f2bddf17e5b483f9d0d1a65791279.xmp",
+      "settingsSHA256": "ddc9c795e4a6977fb672d2ae3545c67a9c1f2bddf17e5b483f9d0d1a65791279",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalTexture-m",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalTexture=\"-0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/fa352a47474d75f8ab11231665e6478a8322913a8b01a7f657537e7b20b0745f.xmp",
+      "settingsSHA256": "fa352a47474d75f8ab11231665e6478a8322913a8b01a7f657537e7b20b0745f",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalTexture-p",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalTexture=\"0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/1e3f2019543c2ef8ad135cce86af4945cabcf2350fadc69720f037268e2fbf66.xmp",
+      "settingsSHA256": "1e3f2019543c2ef8ad135cce86af4945cabcf2350fadc69720f037268e2fbf66",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalTint-m",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalTint=\"-0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/79e7adfd96d208d8b01292f5d9b49b73a74c25eac649d46498b7c1bb62534804.xmp",
+      "settingsSHA256": "79e7adfd96d208d8b01292f5d9b49b73a74c25eac649d46498b7c1bb62534804",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalTint-p",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalTint=\"0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/4923a0da50d4d0620d8192e66499c9f653d8bc1eb16474d67b0ee681983a8e67.xmp",
+      "settingsSHA256": "4923a0da50d4d0620d8192e66499c9f653d8bc1eb16474d67b0ee681983a8e67",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalToningSaturation-p",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalToningHue=\"0.12\" crs:LocalToningSaturation=\"0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/f4d3ff70b9215060ae38919ed7ceb704e53591af23209d7a0727ce6c7a19259f.xmp",
+      "settingsSHA256": "f4d3ff70b9215060ae38919ed7ceb704e53591af23209d7a0727ce6c7a19259f",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalWhites2012-m",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalWhites2012=\"-0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/b7f53298314c9510d6f3ca3394bff39989b9838723bad26dbbe167f591e88610.xmp",
+      "settingsSHA256": "b7f53298314c9510d6f3ca3394bff39989b9838723bad26dbbe167f591e88610",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-gradient-LocalWhites2012-p",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalWhites2012=\"0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/11f5f9bee1366f2f63cb68388ddbff82fd957fb7b834d2f9d650a85eabf09d40.xmp",
+      "settingsSHA256": "11f5f9bee1366f2f63cb68388ddbff82fd957fb7b834d2f9d650a85eabf09d40",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-local-BlueCurve",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\"><crs:BlueCurve><rdf:Seq><rdf:li>0,0</rdf:li><rdf:li>128,172</rdf:li><rdf:li>255,255</rdf:li></rdf:Seq></crs:BlueCurve><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/ee1ad699b75d6239b488c58ff5acab6885dc4f8d8c915b0df18337557c29b245.xmp",
+      "settingsSHA256": "ee1ad699b75d6239b488c58ff5acab6885dc4f8d8c915b0df18337557c29b245",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-local-GreenCurve",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\"><crs:GreenCurve><rdf:Seq><rdf:li>0,0</rdf:li><rdf:li>128,172</rdf:li><rdf:li>255,255</rdf:li></rdf:Seq></crs:GreenCurve><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/4c3961c0c87d7132a79910e8d9a1af36644afb0d9422b9fc2ad3f77f66739f66.xmp",
+      "settingsSHA256": "4c3961c0c87d7132a79910e8d9a1af36644afb0d9422b9fc2ad3f77f66739f66",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-local-MainCurve",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\"><crs:MainCurve><rdf:Seq><rdf:li>0,0</rdf:li><rdf:li>128,172</rdf:li><rdf:li>255,255</rdf:li></rdf:Seq></crs:MainCurve><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/ead2b90c1608bfac3629dcc2376e5ae9a25f92cb8b5dc103e8ac97337604785f.xmp",
+      "settingsSHA256": "ead2b90c1608bfac3629dcc2376e5ae9a25f92cb8b5dc103e8ac97337604785f",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-local-RedCurve",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\"><crs:RedCurve><rdf:Seq><rdf:li>0,0</rdf:li><rdf:li>128,172</rdf:li><rdf:li>255,255</rdf:li></rdf:Seq></crs:RedCurve><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/f95f43dd06cd1ee1b15e4c6b358e72bc1c53e68f9bc631033aff25b1d3ac1a5b.xmp",
+      "settingsSHA256": "f95f43dd06cd1ee1b15e4c6b358e72bc1c53e68f9bc631033aff25b1d3ac1a5b",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-mask-add",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalExposure2012=\"0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /><rdf:li crs:What=\"Mask/CircularGradient\" crs:MaskActive=\"True\" crs:MaskName=\"CircularGradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"37AC8212F55F413A986BD53EA274E61F\" crs:Top=\"0.22\" crs:Left=\"0.22\" crs:Bottom=\"0.78\" crs:Right=\"0.78\" crs:Angle=\"0\" crs:Midpoint=\"50\" crs:Roundness=\"0\" crs:Feather=\"50\" crs:Flipped=\"True\" crs:Version=\"2\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/6e1fffee2d7e997072610206766c06460b79ae9a494fd707c5255183c9f071ed.xmp",
+      "settingsSHA256": "6e1fffee2d7e997072610206766c06460b79ae9a494fd707c5255183c9f071ed",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-mask-disabled",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"False\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalExposure2012=\"0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/6db5aa075deea729e48d710083a2e8d4bb6f7d472a575b8f469d1fe99c20fb4d.xmp",
+      "settingsSHA256": "6db5aa075deea729e48d710083a2e8d4bb6f7d472a575b8f469d1fe99c20fb4d",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-mask-half",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"0.5\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalExposure2012=\"0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/5412ecd3135b16bffe14b69212e1f50d09ae9552c93fdac3b564fff1720ee3de.xmp",
+      "settingsSHA256": "5412ecd3135b16bffe14b69212e1f50d09ae9552c93fdac3b564fff1720ee3de",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-mask-inverted",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalExposure2012=\"0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/Gradient\" crs:MaskActive=\"True\" crs:MaskName=\"Gradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"True\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:ZeroX=\"0.77\" crs:ZeroY=\"0.5\" crs:FullX=\"0.23\" crs:FullY=\"0.5\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/5a618f60056e20bca4509591f0f364ab7345dba98a7ef167e90f91434e8c179b.xmp",
+      "settingsSHA256": "5a618f60056e20bca4509591f0f364ab7345dba98a7ef167e90f91434e8c179b",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "local",
+      "id": "v2x-chart-mask-radial",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "MaskGroupBasedCorrections": "<crs:MaskGroupBasedCorrections xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><rdf:Seq><rdf:li><rdf:Description crs:What=\"Correction\" crs:CorrectionAmount=\"1\" crs:CorrectionActive=\"True\" crs:CorrectionName=\"Reference adjustment\" crs:CorrectionSyncID=\"630BE0DF277C4126BC2782791A77F3CF\" crs:LocalExposure2012=\"0.5\"><crs:CorrectionMasks><rdf:Seq><rdf:li crs:What=\"Mask/CircularGradient\" crs:MaskActive=\"True\" crs:MaskName=\"CircularGradient\" crs:MaskBlendMode=\"0\" crs:MaskInverted=\"False\" crs:MaskValue=\"1\" crs:MaskSyncID=\"65674A2A38DA4CBC8AD415B9AE055E7E\" crs:Top=\"0.22\" crs:Left=\"0.22\" crs:Bottom=\"0.78\" crs:Right=\"0.78\" crs:Angle=\"0\" crs:Midpoint=\"50\" crs:Roundness=\"0\" crs:Feather=\"50\" crs:Flipped=\"True\" crs:Version=\"2\" /></rdf:Seq></crs:CorrectionMasks></rdf:Description></rdf:li></rdf:Seq></crs:MaskGroupBasedCorrections>"
+      },
+      "role": "calibration",
+      "settings": "assets/b2c6d1612a9a744ddd30284758405f0319cc70a4ac9a7b643cd72170fb5dd432.xmp",
+      "settingsSHA256": "b2c6d1612a9a744ddd30284758405f0319cc70a4ac9a7b643cd72170fb5dd432",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "repeated-neutral",
+      "id": "v2x-chart-neutral",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {},
+      "role": "control",
+      "settings": "assets/b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c.xmp",
+      "settingsSHA256": "b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    }
+  ],
+  "packVersion": 1,
+  "registrationSHA256": "9184dcb9d65bbd4fd066bfbebe42f4832e4a566da6d43606158ed61591d236bc"
+}

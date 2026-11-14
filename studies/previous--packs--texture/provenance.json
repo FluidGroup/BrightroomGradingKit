@@ -1,0 +1,8 @@
+{
+  "archive": "previous/packs/texture.zip",
+  "archiveSHA256": "e398a684dcf2da21b5ad647273dc1d9a81e3ed6050ba43df81105cf5e792a8d8",
+  "originalCasesSHA256": "b008359d40725ea474884c27a8c0d1c063eca8635a3c3db6a9e2576dadf861b7",
+  "originalReferencesSHA256": "e70908fad295d96e93203e4882c5357f97a53e3dca75eaa3609ae1d5ea83904b",
+  "selection": "kind=chart",
+  "upstreamRegistrationSHA256": "4282a1b0e2c1bda981d198c2580936605aa13b84216ecec2a0cdcdc5f2f3077c"
+}

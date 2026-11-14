@@ -1,0 +1,8 @@
+{
+  "archive": "previous/packs/grading-wheels-v1.zip",
+  "archiveSHA256": "19f49a8ce3353bc755ca51151d5e6842ca1d7b76d584225c8c67462066397d62",
+  "originalCasesSHA256": "703e89c43f3307501650648d18cbfd2a53ebe81f77127ddd8c538e1e5daa1760",
+  "originalReferencesSHA256": "316e0c7716c2ffecd8b910a641a468bc4569746143e041e531999ed073be2beb",
+  "selection": "kind=chart",
+  "upstreamRegistrationSHA256": "c7c91afba23f99090211c8b8cceb023fdff558143142b0d1bdf713d886fe767f"
+}

@@ -1,0 +1,8 @@
+{
+  "archive": "replay/sdr-rendition.zip",
+  "archiveSHA256": "56a1d4e4eb811394601fafec2be984122057302335ace584b19a8274a73b4db4",
+  "originalCasesSHA256": "d48d96541a5cb378d1798a2a076080e74f915a96cfb0b57035aaffc9701852e1",
+  "originalReferencesSHA256": "a3a39e0714475c328877f591ebc11a52a4bf1f67cf4c246ff58b12b58d676fb8",
+  "selection": "kind=chart",
+  "upstreamRegistrationSHA256": "9184dcb9d65bbd4fd066bfbebe42f4832e4a566da6d43606158ed61591d236bc"
+}

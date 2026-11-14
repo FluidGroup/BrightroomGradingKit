@@ -1,0 +1,2231 @@
+[
+  {
+    "case": "v2x-chart-gradient-LocalTemperature-m",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 201820,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalTemperature"
+    ],
+    "max": 10653,
+    "p95": 6975,
+    "p99": 7964,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalTemperature": "-0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalTemperature-p",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 201808,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalTemperature"
+    ],
+    "max": 8537,
+    "p95": 5382,
+    "p99": 6743,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalTemperature": "0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalTint-m",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 201712,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalTint"
+    ],
+    "max": 2161,
+    "p95": 1598,
+    "p99": 1711,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalTint": "-0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalTint-p",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 201816,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalTint"
+    ],
+    "max": 2228,
+    "p95": 1668,
+    "p99": 1757,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalTint": "0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalExposure2012-m",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 201560,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalExposure2012"
+    ],
+    "max": 29147,
+    "p95": 26305,
+    "p99": 28346,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalExposure2012": "-0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalExposure2012-p",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 201584,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalExposure2012"
+    ],
+    "max": 29160,
+    "p95": 27790,
+    "p99": 28301,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalExposure2012": "0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalContrast2012-m",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 200900,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalContrast2012"
+    ],
+    "max": 5782,
+    "p95": 2185,
+    "p99": 2622,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalContrast2012": "-0.5",
+            "LocalCurveRefineSaturation": "100",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalContrast2012-p",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 200924,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalContrast2012"
+    ],
+    "max": 6769,
+    "p95": 2903,
+    "p99": 4151,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalContrast2012": "0.5",
+            "LocalCurveRefineSaturation": "100",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalHighlights2012-m",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 201084,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalHighlights2012"
+    ],
+    "max": 4054,
+    "p95": 3468,
+    "p99": 3626,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalHighlights2012": "-0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalHighlights2012-p",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 201160,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalHighlights2012"
+    ],
+    "max": 4786,
+    "p95": 3471,
+    "p99": 3620,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalHighlights2012": "0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalShadows2012-m",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 201008,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalShadows2012"
+    ],
+    "max": 11996,
+    "p95": 7525,
+    "p99": 9014,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalShadows2012": "-0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalShadows2012-p",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 201016,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalShadows2012"
+    ],
+    "max": 14721,
+    "p95": 8405,
+    "p99": 10411,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalShadows2012": "0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalWhites2012-m",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 201464,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalWhites2012"
+    ],
+    "max": 10387,
+    "p95": 7589,
+    "p99": 9513,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalWhites2012": "-0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalWhites2012-p",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 201476,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalWhites2012"
+    ],
+    "max": 10681,
+    "p95": 8436,
+    "p99": 9925,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalWhites2012": "0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalBlacks2012-m",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 201140,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalBlacks2012"
+    ],
+    "max": 7915,
+    "p95": 7205,
+    "p99": 7603,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalBlacks2012": "-0.5",
+            "LocalCurveRefineSaturation": "100",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalBlacks2012-p",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 201284,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalBlacks2012"
+    ],
+    "max": 7915,
+    "p95": 7198,
+    "p99": 7215,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalBlacks2012": "0.5",
+            "LocalCurveRefineSaturation": "100",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalHue-m",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 161252,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalHue"
+    ],
+    "max": 51282,
+    "p95": 28196,
+    "p99": 41346,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalHue": "-0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalHue-p",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 162756,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalHue"
+    ],
+    "max": 49155,
+    "p95": 26846,
+    "p99": 35910,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalHue": "0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalSaturation-m",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 134360,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalSaturation"
+    ],
+    "max": 33133,
+    "p95": 13420,
+    "p99": 22843,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalSaturation": "-0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalSaturation-p",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 127216,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalSaturation"
+    ],
+    "max": 13493,
+    "p95": 5761,
+    "p99": 9015,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalSaturation": "0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalTexture-m",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 216151,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalTexture"
+    ],
+    "max": 8875,
+    "p95": 2998,
+    "p99": 4523,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalTexture": "-0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalTexture-p",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 216129,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalTexture"
+    ],
+    "max": 8875,
+    "p95": 3512,
+    "p99": 5048,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalTexture": "0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalClarity2012-m",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 191366,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalClarity2012"
+    ],
+    "max": 5593,
+    "p95": 1620,
+    "p99": 2722,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalClarity2012": "-0.5",
+            "LocalCurveRefineSaturation": "100",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalClarity2012-p",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 200717,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalClarity2012"
+    ],
+    "max": 12649,
+    "p95": 6431,
+    "p99": 9612,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalClarity2012": "0.5",
+            "LocalCurveRefineSaturation": "100",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalDehaze-m",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 201568,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalDehaze"
+    ],
+    "max": 23804,
+    "p95": 15966,
+    "p99": 17795,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalDehaze": "-0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalDehaze-p",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 201395,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalDehaze"
+    ],
+    "max": 11605,
+    "p95": 6211,
+    "p99": 7884,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalDehaze": "0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalSharpness-m",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 84357,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalSharpness"
+    ],
+    "max": 495,
+    "p95": 2,
+    "p99": 20,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalSharpness": "-0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalSharpness-p",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 150564,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalSharpness"
+    ],
+    "max": 18057,
+    "p95": 558,
+    "p99": 5197,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalSharpness": "0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalLuminanceNoise-p",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 228718,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalLuminanceNoise"
+    ],
+    "max": 3478,
+    "p95": 199,
+    "p99": 519,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalLuminanceNoise": "0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalMoire-p",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 220864,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalMoire"
+    ],
+    "max": 26233,
+    "p95": 13257,
+    "p99": 19590,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalMoire": "0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalDefringe-p",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 198542,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalDefringe"
+    ],
+    "max": 9871,
+    "p95": 3592,
+    "p99": 5937,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalDefringe": "0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalGrain-p",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 236496,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalGrain"
+    ],
+    "max": 25020,
+    "p95": 7787,
+    "p99": 11575,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrainSeed": [
+        null,
+        "245355386"
+      ],
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalGrain": "0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-gradient-LocalToningSaturation-p",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 200892,
+    "keys": [
+      "MaskGroupBasedCorrections/LocalToningSaturation"
+    ],
+    "max": 4945,
+    "p95": 4139,
+    "p99": 4364,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalToningHue": "0.12",
+            "LocalToningSaturation": "0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-mask-inverted",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 261624,
+    "keys": [
+      "MaskGroupBasedCorrections/MaskInverted"
+    ],
+    "max": 29316,
+    "p95": 28014,
+    "p99": 28525,
+    "parent": "v2x-chart-gradient-LocalExposure2012-p",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalExposure2012": "0.5",
+            "What": "Correction"
+          }
+        ],
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "true",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalExposure2012": "0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-mask-half",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 201392,
+    "keys": [
+      "MaskGroupBasedCorrections/CorrectionAmount"
+    ],
+    "max": 15862,
+    "p95": 14569,
+    "p99": 15140,
+    "parent": "v2x-chart-gradient-LocalExposure2012-p",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalExposure2012": "0.5",
+            "What": "Correction"
+          }
+        ],
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "0.5",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalExposure2012": "0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-mask-disabled",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 201584,
+    "keys": [
+      "MaskGroupBasedCorrections/CorrectionActive"
+    ],
+    "max": 29160,
+    "p95": 27790,
+    "p99": 28301,
+    "parent": "v2x-chart-gradient-LocalExposure2012-p",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalExposure2012": "0.5",
+            "What": "Correction"
+          }
+        ],
+        [
+          {
+            "CorrectionActive": "false",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalExposure2012": "0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-mask-radial",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 214830,
+    "keys": [
+      "MaskGroupBasedCorrections/radial"
+    ],
+    "max": 29160,
+    "p95": 27347,
+    "p99": 28228,
+    "parent": "v2x-chart-gradient-LocalExposure2012-p",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalExposure2012": "0.5",
+            "What": "Correction"
+          }
+        ],
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "Angle": "0",
+                "Bottom": "0.78",
+                "Feather": "50",
+                "Flipped": "true",
+                "Left": "0.22",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "CircularGradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "Midpoint": "50",
+                "Right": "0.78",
+                "Roundness": "0",
+                "Top": "0.22",
+                "Version": "2",
+                "What": "Mask/CircularGradient"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalExposure2012": "0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-mask-add",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 115032,
+    "keys": [
+      "MaskGroupBasedCorrections/MaskBlendMode"
+    ],
+    "max": 21245,
+    "p95": 11527,
+    "p99": 18609,
+    "parent": "v2x-chart-gradient-LocalExposure2012-p",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalExposure2012": "0.5",
+            "What": "Correction"
+          }
+        ],
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              },
+              {
+                "Angle": "0",
+                "Bottom": "0.78",
+                "Feather": "50",
+                "Flipped": "true",
+                "Left": "0.22",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "CircularGradient",
+                "MaskSyncID": "37AC8212F55F413A986BD53EA274E61F",
+                "MaskValue": "1",
+                "Midpoint": "50",
+                "Right": "0.78",
+                "Roundness": "0",
+                "Top": "0.22",
+                "Version": "2",
+                "What": "Mask/CircularGradient"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "LocalExposure2012": "0.5",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-local-MainCurve",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 201288,
+    "keys": [
+      "MaskGroupBasedCorrections/MainCurve"
+    ],
+    "max": 13199,
+    "p95": 11966,
+    "p99": 12486,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "MainCurve": [
+              "0,0",
+              "128,172",
+              "255,255"
+            ],
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-local-RedCurve",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 200920,
+    "keys": [
+      "MaskGroupBasedCorrections/RedCurve"
+    ],
+    "max": 12230,
+    "p95": 11852,
+    "p99": 12194,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "RedCurve": [
+              "0,0",
+              "128,172",
+              "255,255"
+            ],
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-local-GreenCurve",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 201176,
+    "keys": [
+      "MaskGroupBasedCorrections/GreenCurve"
+    ],
+    "max": 12201,
+    "p95": 10722,
+    "p99": 12124,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "GreenCurve": [
+              "0,0",
+              "128,172",
+              "255,255"
+            ],
+            "LocalCurveRefineSaturation": "100",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2x-chart-local-BlueCurve",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 200688,
+    "keys": [
+      "MaskGroupBasedCorrections/BlueCurve"
+    ],
+    "max": 12229,
+    "p95": 11693,
+    "p99": 12177,
+    "parent": "v2x-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "MaskGroupBasedCorrections": [
+        null,
+        [
+          {
+            "BlueCurve": [
+              "0,0",
+              "128,172",
+              "255,255"
+            ],
+            "CorrectionActive": "true",
+            "CorrectionAmount": "1",
+            "CorrectionMasks": [
+              {
+                "FullX": "0.23",
+                "FullY": "0.5",
+                "MaskActive": "true",
+                "MaskBlendMode": "0",
+                "MaskInverted": "false",
+                "MaskName": "Gradient",
+                "MaskSyncID": "65674A2A38DA4CBC8AD415B9AE055E7E",
+                "MaskValue": "1",
+                "What": "Mask/Gradient",
+                "ZeroX": "0.77",
+                "ZeroY": "0.5"
+              }
+            ],
+            "CorrectionName": "Reference adjustment",
+            "CorrectionSyncID": "630BE0DF277C4126BC2782791A77F3CF",
+            "LocalCurveRefineSaturation": "100",
+            "What": "Correction"
+          }
+        ]
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  }
+]

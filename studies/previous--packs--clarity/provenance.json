@@ -1,0 +1,8 @@
+{
+  "archive": "previous/packs/clarity.zip",
+  "archiveSHA256": "91a4be33100ee0568afb5e76aa92951238dc47de9aa9accc72af324ab2d2323c",
+  "originalCasesSHA256": "da53bfd38dd8cd429c07a0bc132d52c4defd436c64740f6d1cccff5d732d6b46",
+  "originalReferencesSHA256": "aeb5af3ccad9bfaef338fbc578cbc2d2deeb630863749cdc5a9552767384ad55",
+  "selection": "kind=chart",
+  "upstreamRegistrationSHA256": "e5f0a1d46401c9351594a9e56382eb8bc3f3ac6a99095048b0bc791005dcad0d"
+}

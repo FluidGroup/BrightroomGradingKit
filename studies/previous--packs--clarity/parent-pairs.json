@@ -1,0 +1,107 @@
+[
+  {
+    "case": "clarity-chart-Clarity2012--100",
+    "caseStatus": "v1-registered",
+    "changedPixels": 255975,
+    "historicalRole": "fit",
+    "keys": [
+      "Clarity2012"
+    ],
+    "kind": "single",
+    "max": 14191,
+    "p95": 5241,
+    "p99": 8244,
+    "pack": "previous/packs/clarity.zip",
+    "parameterValue": -100,
+    "parent": "clarity-chart-neutral",
+    "pixels": 262144,
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "clarity-chart-Clarity2012--50",
+    "caseStatus": "v1-registered",
+    "changedPixels": 254912,
+    "historicalRole": "fit",
+    "keys": [
+      "Clarity2012"
+    ],
+    "kind": "single",
+    "max": 7556,
+    "p95": 3082,
+    "p99": 4877,
+    "pack": "previous/packs/clarity.zip",
+    "parameterValue": -50,
+    "parent": "clarity-chart-neutral",
+    "pixels": 262144,
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "clarity-chart-Clarity2012-100",
+    "caseStatus": "v1-registered",
+    "changedPixels": 261611,
+    "historicalRole": "fit",
+    "keys": [
+      "Clarity2012"
+    ],
+    "kind": "single",
+    "max": 18929,
+    "p95": 11626,
+    "p99": 15053,
+    "pack": "previous/packs/clarity.zip",
+    "parameterValue": 100,
+    "parent": "clarity-chart-neutral",
+    "pixels": 262144,
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "clarity-chart-Clarity2012-4",
+    "caseStatus": "v1-registered",
+    "changedPixels": 261213,
+    "historicalRole": "fit",
+    "keys": [
+      "Clarity2012"
+    ],
+    "kind": "single",
+    "max": 1255,
+    "p95": 574,
+    "p99": 750,
+    "pack": "previous/packs/clarity.zip",
+    "parameterValue": 4,
+    "parent": "clarity-chart-neutral",
+    "pixels": 262144,
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "clarity-chart-Clarity2012-50",
+    "caseStatus": "v1-registered",
+    "changedPixels": 261602,
+    "historicalRole": "fit",
+    "keys": [
+      "Clarity2012"
+    ],
+    "kind": "single",
+    "max": 11117,
+    "p95": 6462,
+    "p99": 8438,
+    "pack": "previous/packs/clarity.zip",
+    "parameterValue": 50,
+    "parent": "clarity-chart-neutral",
+    "pixels": 262144,
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  }
+]

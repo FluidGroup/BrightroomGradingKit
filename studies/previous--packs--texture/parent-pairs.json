@@ -1,0 +1,233 @@
+[
+  {
+    "case": "texture-chart-Texture--100",
+    "caseStatus": "v1-registered",
+    "changedPixels": 260277,
+    "historicalRole": "fit",
+    "keys": [
+      "Texture"
+    ],
+    "kind": "single",
+    "max": 17017,
+    "p95": 8141,
+    "p99": 10522,
+    "pack": "previous/packs/texture.zip",
+    "parameterValue": -100,
+    "parent": "texture-chart-neutral",
+    "pixels": 262144,
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "texture-chart-Texture--50",
+    "caseStatus": "v1-registered",
+    "changedPixels": 259323,
+    "historicalRole": "fit",
+    "keys": [
+      "Texture"
+    ],
+    "kind": "single",
+    "max": 9064,
+    "p95": 4858,
+    "p99": 6258,
+    "pack": "previous/packs/texture.zip",
+    "parameterValue": -50,
+    "parent": "texture-chart-neutral",
+    "pixels": 262144,
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "texture-chart-Texture-100",
+    "caseStatus": "v1-registered",
+    "changedPixels": 260322,
+    "historicalRole": "fit",
+    "keys": [
+      "Texture"
+    ],
+    "kind": "single",
+    "max": 13180,
+    "p95": 7828,
+    "p99": 9156,
+    "pack": "previous/packs/texture.zip",
+    "parameterValue": 100,
+    "parent": "texture-chart-neutral",
+    "pixels": 262144,
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "texture-chart-Texture-4",
+    "caseStatus": "v1-registered",
+    "changedPixels": 252411,
+    "historicalRole": "fit",
+    "keys": [
+      "Texture"
+    ],
+    "kind": "single",
+    "max": 1939,
+    "p95": 579,
+    "p99": 732,
+    "pack": "previous/packs/texture.zip",
+    "parameterValue": 4,
+    "parent": "texture-chart-neutral",
+    "pixels": 262144,
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "texture-chart-Texture-50",
+    "caseStatus": "v1-registered",
+    "changedPixels": 259248,
+    "historicalRole": "fit",
+    "keys": [
+      "Texture"
+    ],
+    "kind": "single",
+    "max": 9355,
+    "p95": 5275,
+    "p99": 6360,
+    "pack": "previous/packs/texture.zip",
+    "parameterValue": 50,
+    "parent": "texture-chart-neutral",
+    "pixels": 262144,
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "texture-wave1536-Texture-50",
+    "caseStatus": "v1-registered",
+    "changedPixels": 589711,
+    "historicalRole": "evaluate",
+    "keys": [
+      "Texture"
+    ],
+    "kind": "single",
+    "max": 6506,
+    "p95": 2619,
+    "p99": 5577,
+    "pack": "previous/packs/texture.zip",
+    "parameterValue": 50,
+    "parent": "texture-wave1536-neutral",
+    "pixels": 589824,
+    "response": "pixel-change",
+    "source": "wave1536",
+    "split": "validation",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "texture-wave768-Texture--100",
+    "caseStatus": "v1-registered",
+    "changedPixels": 294899,
+    "historicalRole": "fit",
+    "keys": [
+      "Texture"
+    ],
+    "kind": "single",
+    "max": 9290,
+    "p95": 3687,
+    "p99": 7963,
+    "pack": "previous/packs/texture.zip",
+    "parameterValue": -100,
+    "parent": "texture-wave768-neutral",
+    "pixels": 294912,
+    "response": "pixel-change",
+    "source": "wave768",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "texture-wave768-Texture--50",
+    "caseStatus": "v1-registered",
+    "changedPixels": 294889,
+    "historicalRole": "fit",
+    "keys": [
+      "Texture"
+    ],
+    "kind": "single",
+    "max": 5618,
+    "p95": 2232,
+    "p99": 4812,
+    "pack": "previous/packs/texture.zip",
+    "parameterValue": -50,
+    "parent": "texture-wave768-neutral",
+    "pixels": 294912,
+    "response": "pixel-change",
+    "source": "wave768",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "texture-wave768-Texture-100",
+    "caseStatus": "v1-registered",
+    "changedPixels": 294877,
+    "historicalRole": "fit",
+    "keys": [
+      "Texture"
+    ],
+    "kind": "single",
+    "max": 9979,
+    "p95": 4119,
+    "p99": 8651,
+    "pack": "previous/packs/texture.zip",
+    "parameterValue": 100,
+    "parent": "texture-wave768-neutral",
+    "pixels": 294912,
+    "response": "pixel-change",
+    "source": "wave768",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "texture-wave768-Texture-4",
+    "caseStatus": "v1-registered",
+    "changedPixels": 293898,
+    "historicalRole": "fit",
+    "keys": [
+      "Texture"
+    ],
+    "kind": "single",
+    "max": 687,
+    "p95": 275,
+    "p99": 590,
+    "pack": "previous/packs/texture.zip",
+    "parameterValue": 4,
+    "parent": "texture-wave768-neutral",
+    "pixels": 294912,
+    "response": "pixel-change",
+    "source": "wave768",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "texture-wave768-Texture-50",
+    "caseStatus": "v1-registered",
+    "changedPixels": 294855,
+    "historicalRole": "fit",
+    "keys": [
+      "Texture"
+    ],
+    "kind": "single",
+    "max": 6506,
+    "p95": 2639,
+    "p99": 5612,
+    "pack": "previous/packs/texture.zip",
+    "parameterValue": 50,
+    "parent": "texture-wave768-neutral",
+    "pixels": 294912,
+    "response": "pixel-change",
+    "source": "wave768",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  }
+]

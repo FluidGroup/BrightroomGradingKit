@@ -1,0 +1,8 @@
+{
+  "archive": "replay/crop.zip",
+  "archiveSHA256": "3af8672a2dde0b95d180221869b26dd7f346a3b9c7ce7d74d195312247541505",
+  "originalCasesSHA256": "521bcd65fb5223e32ea277a68cacedb93d4ccc84dcc0d60223097fe2fa327b48",
+  "originalReferencesSHA256": "2ba52e6c1eb1e0f778b7b1e703bebd91214f1eeef43aef72802973cac23bf40a",
+  "selection": "kind=chart",
+  "upstreamRegistrationSHA256": "9184dcb9d65bbd4fd066bfbebe42f4832e4a566da6d43606158ed61591d236bc"
+}

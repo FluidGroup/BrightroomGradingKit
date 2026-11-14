@@ -1,0 +1,8 @@
+{
+  "archive": "replay/pointcurve.zip",
+  "archiveSHA256": "ccd20e5c11f295e31d49e63bc4bf28926833d52144daf3a1902bf53c10066693",
+  "originalCasesSHA256": "56882466befb743dda5c28bf4ac5d33d6afd853cef3b5b4caa6f1ebcf23b64a4",
+  "originalReferencesSHA256": "ce217c88320d91f6905f46fe9556048e35f64c9a3f9431a5adaa1a72f98a49f2",
+  "selection": "kind=chart",
+  "upstreamRegistrationSHA256": "9184dcb9d65bbd4fd066bfbebe42f4832e4a566da6d43606158ed61591d236bc"
+}

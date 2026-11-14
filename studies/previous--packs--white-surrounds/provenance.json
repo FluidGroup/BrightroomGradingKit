@@ -1,0 +1,8 @@
+{
+  "archive": "previous/packs/white-surrounds.zip",
+  "archiveSHA256": "f5f9dae5762fabbf9ea805b56370a18ef7f390513e1045797960ea90043cf0ff",
+  "originalCasesSHA256": "865af31f163d7073fbe17720e91624035d4d14c12b1028bd6a0f49e36ae5b31f",
+  "originalReferencesSHA256": "b552df7edf6ed0efc067272f9f11d5cfd6083db4fdd21baf352421d6c8c3d6d7",
+  "selection": "kind=chart",
+  "upstreamRegistrationSHA256": "914b3999d3a734c7d0e1e577f941bf6a572255aff132e7a09f2ed6ecb875920b"
+}

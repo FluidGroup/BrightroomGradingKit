@@ -1,0 +1,8 @@
+{
+  "archive": "replay/calibration.zip",
+  "archiveSHA256": "e2eff781c8cb86603829622b3bb7bb1fc6e5679a815ff3a16b1f3cefcd73b6d1",
+  "originalCasesSHA256": "3b54a1ac2a2df657b486d04f59e4065522ea088cb73dfaec1748ddc30a65c9c9",
+  "originalReferencesSHA256": "08d77299f848b3c06532d0311a6d48d8a82227ab7d7831a8a6c0461b2dff6fe6",
+  "selection": "kind=chart",
+  "upstreamRegistrationSHA256": "9184dcb9d65bbd4fd066bfbebe42f4832e4a566da6d43606158ed61591d236bc"
+}

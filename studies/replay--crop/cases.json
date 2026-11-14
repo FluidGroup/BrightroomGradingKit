@@ -1,0 +1,112 @@
+{
+  "cases": [
+    {
+      "group": "neutral",
+      "id": "v2-chart-neutral",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {},
+      "role": "control",
+      "settings": "assets/b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c.xmp",
+      "settingsSHA256": "b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "crop",
+      "id": "v2x-chart-crop-CropAngle",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "CropAngle": 4,
+        "HasCrop": true
+      },
+      "role": "calibration",
+      "settings": "assets/21e11278ecdb842ea9b0cd448ee307c983499f7f3b645dc01928187be7b87267.xmp",
+      "settingsSHA256": "21e11278ecdb842ea9b0cd448ee307c983499f7f3b645dc01928187be7b87267",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "crop",
+      "id": "v2x-chart-crop-CropBottom",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "CropBottom": 0.88,
+        "HasCrop": true
+      },
+      "role": "calibration",
+      "settings": "assets/5b5c446d70d8d0fdd21ac75286706393c08663da8bafe01d72ad6a515bbadfed.xmp",
+      "settingsSHA256": "5b5c446d70d8d0fdd21ac75286706393c08663da8bafe01d72ad6a515bbadfed",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "crop",
+      "id": "v2x-chart-crop-CropLeft",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "CropLeft": 0.12,
+        "HasCrop": true
+      },
+      "role": "calibration",
+      "settings": "assets/7a3ae92291d31efcfbff7667cd8819c6bdc3eb161683594bd3b4bd76b1fa04b1.xmp",
+      "settingsSHA256": "7a3ae92291d31efcfbff7667cd8819c6bdc3eb161683594bd3b4bd76b1fa04b1",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "crop",
+      "id": "v2x-chart-crop-CropRight",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "CropRight": 0.83,
+        "HasCrop": true
+      },
+      "role": "calibration",
+      "settings": "assets/c33c65ea1c817b6d3a8e30669f635baa037e1a04bf0e53cded08c48e3042d990.xmp",
+      "settingsSHA256": "c33c65ea1c817b6d3a8e30669f635baa037e1a04bf0e53cded08c48e3042d990",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "crop",
+      "id": "v2x-chart-crop-CropTop",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "CropTop": 0.14,
+        "HasCrop": true
+      },
+      "role": "calibration",
+      "settings": "assets/9d34a0104f231ba0717fa103b0a870ca1cd395bf9e7b8c293a9b8fd8b2c2a89f.xmp",
+      "settingsSHA256": "9d34a0104f231ba0717fa103b0a870ca1cd395bf9e7b8c293a9b8fd8b2c2a89f",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "repeated-neutral",
+      "id": "v2x-chart-neutral",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {},
+      "role": "control",
+      "settings": "assets/b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c.xmp",
+      "settingsSHA256": "b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    }
+  ],
+  "packVersion": 1,
+  "registrationSHA256": "9184dcb9d65bbd4fd066bfbebe42f4832e4a566da6d43606158ed61591d236bc"
+}

@@ -1,0 +1,2353 @@
+{
+  "export": {
+    "HDR": false,
+    "bits": 16,
+    "format": "TIFF",
+    "outputSharpening": false,
+    "profile": "ProPhoto RGB",
+    "resize": false,
+    "watermark": false
+  },
+  "packVersion": 1,
+  "references": [
+    {
+      "group": "curve-endpoints",
+      "id": "prophoto-curve-endpoints",
+      "kind": "chart",
+      "omittedInactiveSettings": [
+        "ColorNoiseReductionDetail",
+        "ColorNoiseReductionSmoothness",
+        "LuminanceNoiseReductionContrast",
+        "LuminanceNoiseReductionDetail",
+        "PostCropVignetteFeather",
+        "PostCropVignetteHighlightContrast",
+        "PostCropVignetteMidpoint",
+        "PostCropVignetteRoundness",
+        "PostCropVignetteStyle",
+        "SharpenDetail",
+        "SharpenEdgeMasking",
+        "SharpenRadius"
+      ],
+      "reference": "assets/1512bb965b35080ed6de477b5274e9ece31b375e7a80876f779c9e8c7626c49e.tif",
+      "referenceSHA256": "1512bb965b35080ed6de477b5274e9ece31b375e7a80876f779c9e8c7626c49e",
+      "resolvedSettings": {
+        "AlreadyApplied": "True",
+        "AutoLateralCA": "0",
+        "Blacks2012": "0",
+        "BlueHue": "0",
+        "BlueSaturation": "0",
+        "CameraProfile": "Embedded",
+        "CameraProfileDigest": "594D92DCABEEABABE349C650F31FA89C",
+        "Clarity2012": "0",
+        "ColorGradeBlending": "5E+1",
+        "ColorGradeGlobalHue": "0",
+        "ColorGradeGlobalLum": "0",
+        "ColorGradeGlobalSat": "0",
+        "ColorGradeHighlightLum": "0",
+        "ColorGradeMidtoneHue": "0",
+        "ColorGradeMidtoneLum": "0",
+        "ColorGradeMidtoneSat": "0",
+        "ColorGradeShadowLum": "0",
+        "ColorNoiseReduction": "0",
+        "ColorVariance": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "-5E+1"
+              ]
+            ]
+          ]
+        ],
+        "Contrast2012": "0",
+        "ConvertToGrayscale": "False",
+        "CropAngle": "0",
+        "CropBottom": "1",
+        "CropConstrainToUnitSquare": "1",
+        "CropConstrainToWarp": "0",
+        "CropLeft": "0",
+        "CropRight": "1",
+        "CropTop": "0",
+        "CurveRefineSaturation": "1E+2",
+        "DefringeGreenAmount": "0",
+        "DefringeGreenHueHi": "6E+1",
+        "DefringeGreenHueLo": "4E+1",
+        "DefringePurpleAmount": "0",
+        "DefringePurpleHueHi": "7E+1",
+        "DefringePurpleHueLo": "3E+1",
+        "Dehaze": "0",
+        "Exposure2012": "0",
+        "Glow": "0",
+        "GrainAmount": "0",
+        "GrainFrequency": "7E+1",
+        "GrainSize": "42",
+        "GreenHue": "0",
+        "GreenSaturation": "0",
+        "HDREditMode": "0",
+        "HasCrop": "False",
+        "HasSettings": "True",
+        "Highlights2012": "0",
+        "HueAdjustmentAqua": "0",
+        "HueAdjustmentBlue": "0",
+        "HueAdjustmentGreen": "0",
+        "HueAdjustmentMagenta": "0",
+        "HueAdjustmentOrange": "0",
+        "HueAdjustmentPurple": "0",
+        "HueAdjustmentRed": "0",
+        "HueAdjustmentYellow": "0",
+        "IncrementalTemperature": "0",
+        "IncrementalTint": "0",
+        "LensManualDistortionAmount": "0",
+        "LensProfileEnable": "0",
+        "LuminanceAdjustmentAqua": "0",
+        "LuminanceAdjustmentBlue": "0",
+        "LuminanceAdjustmentGreen": "0",
+        "LuminanceAdjustmentMagenta": "0",
+        "LuminanceAdjustmentOrange": "0",
+        "LuminanceAdjustmentPurple": "0",
+        "LuminanceAdjustmentRed": "0",
+        "LuminanceAdjustmentYellow": "0",
+        "LuminanceSmoothing": "0",
+        "OverrideLookVignette": "False",
+        "ParametricDarks": "0",
+        "ParametricHighlightSplit": "75",
+        "ParametricHighlights": "0",
+        "ParametricLights": "0",
+        "ParametricMidtoneSplit": "5E+1",
+        "ParametricShadowSplit": "25",
+        "ParametricShadows": "0",
+        "PerspectiveAspect": "0",
+        "PerspectiveHorizontal": "0",
+        "PerspectiveRotate": "0",
+        "PerspectiveScale": "1E+2",
+        "PerspectiveUpright": "0",
+        "PerspectiveVertical": "0",
+        "PerspectiveX": "0",
+        "PerspectiveY": "0",
+        "PointColors": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "-1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000"
+              ]
+            ]
+          ]
+        ],
+        "PostCropVignetteAmount": "0",
+        "ProcessVersion": "15.4",
+        "RawFileName": "prophoto-curve-endpoints.tiff",
+        "RedHue": "0",
+        "RedSaturation": "0",
+        "Saturation": "0",
+        "SaturationAdjustmentAqua": "0",
+        "SaturationAdjustmentBlue": "0",
+        "SaturationAdjustmentGreen": "0",
+        "SaturationAdjustmentMagenta": "0",
+        "SaturationAdjustmentOrange": "0",
+        "SaturationAdjustmentPurple": "0",
+        "SaturationAdjustmentRed": "0",
+        "SaturationAdjustmentYellow": "0",
+        "ShadowTint": "0",
+        "Shadows2012": "0",
+        "Sharpness": "0",
+        "SplitToningBalance": "0",
+        "SplitToningHighlightHue": "0",
+        "SplitToningHighlightSaturation": "0",
+        "SplitToningShadowHue": "0",
+        "SplitToningShadowSaturation": "0",
+        "Texture": "0",
+        "ToneCurveName2012": "Custom",
+        "ToneCurvePV2012": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 32"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 224"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Blue": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Green": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Red": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "Version": "18.7",
+        "Vibrance": "0",
+        "VignetteAmount": "0",
+        "WhiteBalance": "As Shot",
+        "Whites2012": "0"
+      },
+      "settingsSHA256": "e0c4782e9a2206c70348299dbc9d8e63b0a52c4310b11242e91decf5a413c094"
+    },
+    {
+      "group": "curve-master",
+      "id": "prophoto-curve-master",
+      "kind": "chart",
+      "omittedInactiveSettings": [
+        "ColorNoiseReductionDetail",
+        "ColorNoiseReductionSmoothness",
+        "LuminanceNoiseReductionContrast",
+        "LuminanceNoiseReductionDetail",
+        "PostCropVignetteFeather",
+        "PostCropVignetteHighlightContrast",
+        "PostCropVignetteMidpoint",
+        "PostCropVignetteRoundness",
+        "PostCropVignetteStyle",
+        "SharpenDetail",
+        "SharpenEdgeMasking",
+        "SharpenRadius"
+      ],
+      "reference": "assets/61bce257c4f2e7652fbcc6ae84c1c81b3c9eb05eaffeb717b98582bfa5958f73.tif",
+      "referenceSHA256": "61bce257c4f2e7652fbcc6ae84c1c81b3c9eb05eaffeb717b98582bfa5958f73",
+      "resolvedSettings": {
+        "AlreadyApplied": "True",
+        "AutoLateralCA": "0",
+        "Blacks2012": "0",
+        "BlueHue": "0",
+        "BlueSaturation": "0",
+        "CameraProfile": "Embedded",
+        "CameraProfileDigest": "594D92DCABEEABABE349C650F31FA89C",
+        "Clarity2012": "0",
+        "ColorGradeBlending": "5E+1",
+        "ColorGradeGlobalHue": "0",
+        "ColorGradeGlobalLum": "0",
+        "ColorGradeGlobalSat": "0",
+        "ColorGradeHighlightLum": "0",
+        "ColorGradeMidtoneHue": "0",
+        "ColorGradeMidtoneLum": "0",
+        "ColorGradeMidtoneSat": "0",
+        "ColorGradeShadowLum": "0",
+        "ColorNoiseReduction": "0",
+        "ColorVariance": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "-5E+1"
+              ]
+            ]
+          ]
+        ],
+        "Contrast2012": "0",
+        "ConvertToGrayscale": "False",
+        "CropAngle": "0",
+        "CropBottom": "1",
+        "CropConstrainToUnitSquare": "1",
+        "CropConstrainToWarp": "0",
+        "CropLeft": "0",
+        "CropRight": "1",
+        "CropTop": "0",
+        "CurveRefineSaturation": "1E+2",
+        "DefringeGreenAmount": "0",
+        "DefringeGreenHueHi": "6E+1",
+        "DefringeGreenHueLo": "4E+1",
+        "DefringePurpleAmount": "0",
+        "DefringePurpleHueHi": "7E+1",
+        "DefringePurpleHueLo": "3E+1",
+        "Dehaze": "0",
+        "Exposure2012": "0",
+        "Glow": "0",
+        "GrainAmount": "0",
+        "GrainFrequency": "7E+1",
+        "GrainSize": "42",
+        "GreenHue": "0",
+        "GreenSaturation": "0",
+        "HDREditMode": "0",
+        "HasCrop": "False",
+        "HasSettings": "True",
+        "Highlights2012": "0",
+        "HueAdjustmentAqua": "0",
+        "HueAdjustmentBlue": "0",
+        "HueAdjustmentGreen": "0",
+        "HueAdjustmentMagenta": "0",
+        "HueAdjustmentOrange": "0",
+        "HueAdjustmentPurple": "0",
+        "HueAdjustmentRed": "0",
+        "HueAdjustmentYellow": "0",
+        "IncrementalTemperature": "0",
+        "IncrementalTint": "0",
+        "LensManualDistortionAmount": "0",
+        "LensProfileEnable": "0",
+        "LuminanceAdjustmentAqua": "0",
+        "LuminanceAdjustmentBlue": "0",
+        "LuminanceAdjustmentGreen": "0",
+        "LuminanceAdjustmentMagenta": "0",
+        "LuminanceAdjustmentOrange": "0",
+        "LuminanceAdjustmentPurple": "0",
+        "LuminanceAdjustmentRed": "0",
+        "LuminanceAdjustmentYellow": "0",
+        "LuminanceSmoothing": "0",
+        "OverrideLookVignette": "False",
+        "ParametricDarks": "0",
+        "ParametricHighlightSplit": "75",
+        "ParametricHighlights": "0",
+        "ParametricLights": "0",
+        "ParametricMidtoneSplit": "5E+1",
+        "ParametricShadowSplit": "25",
+        "ParametricShadows": "0",
+        "PerspectiveAspect": "0",
+        "PerspectiveHorizontal": "0",
+        "PerspectiveRotate": "0",
+        "PerspectiveScale": "1E+2",
+        "PerspectiveUpright": "0",
+        "PerspectiveVertical": "0",
+        "PerspectiveX": "0",
+        "PerspectiveY": "0",
+        "PointColors": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "-1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000"
+              ]
+            ]
+          ]
+        ],
+        "PostCropVignetteAmount": "0",
+        "ProcessVersion": "15.4",
+        "RawFileName": "prophoto-curve-master.tiff",
+        "RedHue": "0",
+        "RedSaturation": "0",
+        "Saturation": "0",
+        "SaturationAdjustmentAqua": "0",
+        "SaturationAdjustmentBlue": "0",
+        "SaturationAdjustmentGreen": "0",
+        "SaturationAdjustmentMagenta": "0",
+        "SaturationAdjustmentOrange": "0",
+        "SaturationAdjustmentPurple": "0",
+        "SaturationAdjustmentRed": "0",
+        "SaturationAdjustmentYellow": "0",
+        "ShadowTint": "0",
+        "Shadows2012": "0",
+        "Sharpness": "0",
+        "SplitToningBalance": "0",
+        "SplitToningHighlightHue": "0",
+        "SplitToningHighlightSaturation": "0",
+        "SplitToningShadowHue": "0",
+        "SplitToningShadowSaturation": "0",
+        "Texture": "0",
+        "ToneCurveName2012": "Custom",
+        "ToneCurvePV2012": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 28"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "31, 42"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "63, 64"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "128, 132"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "192, 195"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 236"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Blue": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Green": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Red": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "Version": "18.7",
+        "Vibrance": "0",
+        "VignetteAmount": "0",
+        "WhiteBalance": "As Shot",
+        "Whites2012": "0"
+      },
+      "settingsSHA256": "045f404b86052d6c3aa19856406563a9c7ef8d797771696c9142c04133b3be88"
+    },
+    {
+      "group": "curve-mid-down",
+      "id": "prophoto-curve-mid-down",
+      "kind": "chart",
+      "omittedInactiveSettings": [
+        "ColorNoiseReductionDetail",
+        "ColorNoiseReductionSmoothness",
+        "LuminanceNoiseReductionContrast",
+        "LuminanceNoiseReductionDetail",
+        "PostCropVignetteFeather",
+        "PostCropVignetteHighlightContrast",
+        "PostCropVignetteMidpoint",
+        "PostCropVignetteRoundness",
+        "PostCropVignetteStyle",
+        "SharpenDetail",
+        "SharpenEdgeMasking",
+        "SharpenRadius"
+      ],
+      "reference": "assets/ffbdc2b2a2ab739fdb7283b32181329b65902eb9ff8d353ce2bb5687c9656d66.tif",
+      "referenceSHA256": "ffbdc2b2a2ab739fdb7283b32181329b65902eb9ff8d353ce2bb5687c9656d66",
+      "resolvedSettings": {
+        "AlreadyApplied": "True",
+        "AutoLateralCA": "0",
+        "Blacks2012": "0",
+        "BlueHue": "0",
+        "BlueSaturation": "0",
+        "CameraProfile": "Embedded",
+        "CameraProfileDigest": "594D92DCABEEABABE349C650F31FA89C",
+        "Clarity2012": "0",
+        "ColorGradeBlending": "5E+1",
+        "ColorGradeGlobalHue": "0",
+        "ColorGradeGlobalLum": "0",
+        "ColorGradeGlobalSat": "0",
+        "ColorGradeHighlightLum": "0",
+        "ColorGradeMidtoneHue": "0",
+        "ColorGradeMidtoneLum": "0",
+        "ColorGradeMidtoneSat": "0",
+        "ColorGradeShadowLum": "0",
+        "ColorNoiseReduction": "0",
+        "ColorVariance": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "-5E+1"
+              ]
+            ]
+          ]
+        ],
+        "Contrast2012": "0",
+        "ConvertToGrayscale": "False",
+        "CropAngle": "0",
+        "CropBottom": "1",
+        "CropConstrainToUnitSquare": "1",
+        "CropConstrainToWarp": "0",
+        "CropLeft": "0",
+        "CropRight": "1",
+        "CropTop": "0",
+        "CurveRefineSaturation": "1E+2",
+        "DefringeGreenAmount": "0",
+        "DefringeGreenHueHi": "6E+1",
+        "DefringeGreenHueLo": "4E+1",
+        "DefringePurpleAmount": "0",
+        "DefringePurpleHueHi": "7E+1",
+        "DefringePurpleHueLo": "3E+1",
+        "Dehaze": "0",
+        "Exposure2012": "0",
+        "Glow": "0",
+        "GrainAmount": "0",
+        "GrainFrequency": "7E+1",
+        "GrainSize": "42",
+        "GreenHue": "0",
+        "GreenSaturation": "0",
+        "HDREditMode": "0",
+        "HasCrop": "False",
+        "HasSettings": "True",
+        "Highlights2012": "0",
+        "HueAdjustmentAqua": "0",
+        "HueAdjustmentBlue": "0",
+        "HueAdjustmentGreen": "0",
+        "HueAdjustmentMagenta": "0",
+        "HueAdjustmentOrange": "0",
+        "HueAdjustmentPurple": "0",
+        "HueAdjustmentRed": "0",
+        "HueAdjustmentYellow": "0",
+        "IncrementalTemperature": "0",
+        "IncrementalTint": "0",
+        "LensManualDistortionAmount": "0",
+        "LensProfileEnable": "0",
+        "LuminanceAdjustmentAqua": "0",
+        "LuminanceAdjustmentBlue": "0",
+        "LuminanceAdjustmentGreen": "0",
+        "LuminanceAdjustmentMagenta": "0",
+        "LuminanceAdjustmentOrange": "0",
+        "LuminanceAdjustmentPurple": "0",
+        "LuminanceAdjustmentRed": "0",
+        "LuminanceAdjustmentYellow": "0",
+        "LuminanceSmoothing": "0",
+        "OverrideLookVignette": "False",
+        "ParametricDarks": "0",
+        "ParametricHighlightSplit": "75",
+        "ParametricHighlights": "0",
+        "ParametricLights": "0",
+        "ParametricMidtoneSplit": "5E+1",
+        "ParametricShadowSplit": "25",
+        "ParametricShadows": "0",
+        "PerspectiveAspect": "0",
+        "PerspectiveHorizontal": "0",
+        "PerspectiveRotate": "0",
+        "PerspectiveScale": "1E+2",
+        "PerspectiveUpright": "0",
+        "PerspectiveVertical": "0",
+        "PerspectiveX": "0",
+        "PerspectiveY": "0",
+        "PointColors": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "-1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000"
+              ]
+            ]
+          ]
+        ],
+        "PostCropVignetteAmount": "0",
+        "ProcessVersion": "15.4",
+        "RawFileName": "prophoto-curve-mid-down.tiff",
+        "RedHue": "0",
+        "RedSaturation": "0",
+        "Saturation": "0",
+        "SaturationAdjustmentAqua": "0",
+        "SaturationAdjustmentBlue": "0",
+        "SaturationAdjustmentGreen": "0",
+        "SaturationAdjustmentMagenta": "0",
+        "SaturationAdjustmentOrange": "0",
+        "SaturationAdjustmentPurple": "0",
+        "SaturationAdjustmentRed": "0",
+        "SaturationAdjustmentYellow": "0",
+        "ShadowTint": "0",
+        "Shadows2012": "0",
+        "Sharpness": "0",
+        "SplitToningBalance": "0",
+        "SplitToningHighlightHue": "0",
+        "SplitToningHighlightSaturation": "0",
+        "SplitToningShadowHue": "0",
+        "SplitToningShadowSaturation": "0",
+        "Texture": "0",
+        "ToneCurveName2012": "Custom",
+        "ToneCurvePV2012": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "128, 96"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Blue": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Green": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Red": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "Version": "18.7",
+        "Vibrance": "0",
+        "VignetteAmount": "0",
+        "WhiteBalance": "As Shot",
+        "Whites2012": "0"
+      },
+      "settingsSHA256": "9a30505b1b65062ed5d15d5acc5094afaf743626ed7c21def751ca06d46e2a9a"
+    },
+    {
+      "group": "curve-mid-up",
+      "id": "prophoto-curve-mid-up-refine0",
+      "kind": "chart",
+      "omittedInactiveSettings": [
+        "ColorNoiseReductionDetail",
+        "ColorNoiseReductionSmoothness",
+        "LuminanceNoiseReductionContrast",
+        "LuminanceNoiseReductionDetail",
+        "PostCropVignetteFeather",
+        "PostCropVignetteHighlightContrast",
+        "PostCropVignetteMidpoint",
+        "PostCropVignetteRoundness",
+        "PostCropVignetteStyle",
+        "SharpenDetail",
+        "SharpenEdgeMasking",
+        "SharpenRadius"
+      ],
+      "reference": "assets/9aa372ce756eda35abce9654639c665fd6a7f6f94fd0e3bd4d90ff5cf99842e6.tif",
+      "referenceSHA256": "9aa372ce756eda35abce9654639c665fd6a7f6f94fd0e3bd4d90ff5cf99842e6",
+      "resolvedSettings": {
+        "AlreadyApplied": "True",
+        "AutoLateralCA": "0",
+        "Blacks2012": "0",
+        "BlueHue": "0",
+        "BlueSaturation": "0",
+        "CameraProfile": "Embedded",
+        "CameraProfileDigest": "594D92DCABEEABABE349C650F31FA89C",
+        "Clarity2012": "0",
+        "ColorGradeBlending": "5E+1",
+        "ColorGradeGlobalHue": "0",
+        "ColorGradeGlobalLum": "0",
+        "ColorGradeGlobalSat": "0",
+        "ColorGradeHighlightLum": "0",
+        "ColorGradeMidtoneHue": "0",
+        "ColorGradeMidtoneLum": "0",
+        "ColorGradeMidtoneSat": "0",
+        "ColorGradeShadowLum": "0",
+        "ColorNoiseReduction": "0",
+        "ColorVariance": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "-5E+1"
+              ]
+            ]
+          ]
+        ],
+        "CompatibleVersion": "251920384",
+        "Contrast2012": "0",
+        "ConvertToGrayscale": "False",
+        "CropAngle": "0",
+        "CropBottom": "1",
+        "CropConstrainToUnitSquare": "1",
+        "CropConstrainToWarp": "0",
+        "CropLeft": "0",
+        "CropRight": "1",
+        "CropTop": "0",
+        "CurveRefineSaturation": "0",
+        "DefringeGreenAmount": "0",
+        "DefringeGreenHueHi": "6E+1",
+        "DefringeGreenHueLo": "4E+1",
+        "DefringePurpleAmount": "0",
+        "DefringePurpleHueHi": "7E+1",
+        "DefringePurpleHueLo": "3E+1",
+        "Dehaze": "0",
+        "Exposure2012": "0",
+        "Glow": "0",
+        "GrainAmount": "0",
+        "GrainFrequency": "7E+1",
+        "GrainSize": "42",
+        "GreenHue": "0",
+        "GreenSaturation": "0",
+        "HDREditMode": "0",
+        "HasCrop": "False",
+        "HasSettings": "True",
+        "Highlights2012": "0",
+        "HueAdjustmentAqua": "0",
+        "HueAdjustmentBlue": "0",
+        "HueAdjustmentGreen": "0",
+        "HueAdjustmentMagenta": "0",
+        "HueAdjustmentOrange": "0",
+        "HueAdjustmentPurple": "0",
+        "HueAdjustmentRed": "0",
+        "HueAdjustmentYellow": "0",
+        "IncrementalTemperature": "0",
+        "IncrementalTint": "0",
+        "LensManualDistortionAmount": "0",
+        "LensProfileEnable": "0",
+        "LuminanceAdjustmentAqua": "0",
+        "LuminanceAdjustmentBlue": "0",
+        "LuminanceAdjustmentGreen": "0",
+        "LuminanceAdjustmentMagenta": "0",
+        "LuminanceAdjustmentOrange": "0",
+        "LuminanceAdjustmentPurple": "0",
+        "LuminanceAdjustmentRed": "0",
+        "LuminanceAdjustmentYellow": "0",
+        "LuminanceSmoothing": "0",
+        "OverrideLookVignette": "False",
+        "ParametricDarks": "0",
+        "ParametricHighlightSplit": "75",
+        "ParametricHighlights": "0",
+        "ParametricLights": "0",
+        "ParametricMidtoneSplit": "5E+1",
+        "ParametricShadowSplit": "25",
+        "ParametricShadows": "0",
+        "PerspectiveAspect": "0",
+        "PerspectiveHorizontal": "0",
+        "PerspectiveRotate": "0",
+        "PerspectiveScale": "1E+2",
+        "PerspectiveUpright": "0",
+        "PerspectiveVertical": "0",
+        "PerspectiveX": "0",
+        "PerspectiveY": "0",
+        "PointColors": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "-1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000"
+              ]
+            ]
+          ]
+        ],
+        "PostCropVignetteAmount": "0",
+        "ProcessVersion": "15.4",
+        "RawFileName": "prophoto-curve-mid-up-refine0.tiff",
+        "RedHue": "0",
+        "RedSaturation": "0",
+        "Saturation": "0",
+        "SaturationAdjustmentAqua": "0",
+        "SaturationAdjustmentBlue": "0",
+        "SaturationAdjustmentGreen": "0",
+        "SaturationAdjustmentMagenta": "0",
+        "SaturationAdjustmentOrange": "0",
+        "SaturationAdjustmentPurple": "0",
+        "SaturationAdjustmentRed": "0",
+        "SaturationAdjustmentYellow": "0",
+        "ShadowTint": "0",
+        "Shadows2012": "0",
+        "Sharpness": "0",
+        "SplitToningBalance": "0",
+        "SplitToningHighlightHue": "0",
+        "SplitToningHighlightSaturation": "0",
+        "SplitToningShadowHue": "0",
+        "SplitToningShadowSaturation": "0",
+        "Texture": "0",
+        "ToneCurveName2012": "Custom",
+        "ToneCurvePV2012": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "128, 160"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Blue": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Green": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Red": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "Version": "18.7",
+        "Vibrance": "0",
+        "VignetteAmount": "0",
+        "WhiteBalance": "As Shot",
+        "Whites2012": "0"
+      },
+      "settingsSHA256": "334125635377e8a6f63a71dc24cfc197abc590d75de9fcf74ca5e6151f64484c"
+    },
+    {
+      "group": "curve-mid-up",
+      "id": "prophoto-curve-mid-up-refine100",
+      "kind": "chart",
+      "omittedInactiveSettings": [
+        "ColorNoiseReductionDetail",
+        "ColorNoiseReductionSmoothness",
+        "LuminanceNoiseReductionContrast",
+        "LuminanceNoiseReductionDetail",
+        "PostCropVignetteFeather",
+        "PostCropVignetteHighlightContrast",
+        "PostCropVignetteMidpoint",
+        "PostCropVignetteRoundness",
+        "PostCropVignetteStyle",
+        "SharpenDetail",
+        "SharpenEdgeMasking",
+        "SharpenRadius"
+      ],
+      "reference": "assets/49b9101352eacf12ad81a57ce938aa372a9425c3cf349c26feaa487853e993da.tif",
+      "referenceSHA256": "49b9101352eacf12ad81a57ce938aa372a9425c3cf349c26feaa487853e993da",
+      "resolvedSettings": {
+        "AlreadyApplied": "True",
+        "AutoLateralCA": "0",
+        "Blacks2012": "0",
+        "BlueHue": "0",
+        "BlueSaturation": "0",
+        "CameraProfile": "Embedded",
+        "CameraProfileDigest": "594D92DCABEEABABE349C650F31FA89C",
+        "Clarity2012": "0",
+        "ColorGradeBlending": "5E+1",
+        "ColorGradeGlobalHue": "0",
+        "ColorGradeGlobalLum": "0",
+        "ColorGradeGlobalSat": "0",
+        "ColorGradeHighlightLum": "0",
+        "ColorGradeMidtoneHue": "0",
+        "ColorGradeMidtoneLum": "0",
+        "ColorGradeMidtoneSat": "0",
+        "ColorGradeShadowLum": "0",
+        "ColorNoiseReduction": "0",
+        "ColorVariance": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "-5E+1"
+              ]
+            ]
+          ]
+        ],
+        "Contrast2012": "0",
+        "ConvertToGrayscale": "False",
+        "CropAngle": "0",
+        "CropBottom": "1",
+        "CropConstrainToUnitSquare": "1",
+        "CropConstrainToWarp": "0",
+        "CropLeft": "0",
+        "CropRight": "1",
+        "CropTop": "0",
+        "CurveRefineSaturation": "1E+2",
+        "DefringeGreenAmount": "0",
+        "DefringeGreenHueHi": "6E+1",
+        "DefringeGreenHueLo": "4E+1",
+        "DefringePurpleAmount": "0",
+        "DefringePurpleHueHi": "7E+1",
+        "DefringePurpleHueLo": "3E+1",
+        "Dehaze": "0",
+        "Exposure2012": "0",
+        "Glow": "0",
+        "GrainAmount": "0",
+        "GrainFrequency": "7E+1",
+        "GrainSize": "42",
+        "GreenHue": "0",
+        "GreenSaturation": "0",
+        "HDREditMode": "0",
+        "HasCrop": "False",
+        "HasSettings": "True",
+        "Highlights2012": "0",
+        "HueAdjustmentAqua": "0",
+        "HueAdjustmentBlue": "0",
+        "HueAdjustmentGreen": "0",
+        "HueAdjustmentMagenta": "0",
+        "HueAdjustmentOrange": "0",
+        "HueAdjustmentPurple": "0",
+        "HueAdjustmentRed": "0",
+        "HueAdjustmentYellow": "0",
+        "IncrementalTemperature": "0",
+        "IncrementalTint": "0",
+        "LensManualDistortionAmount": "0",
+        "LensProfileEnable": "0",
+        "LuminanceAdjustmentAqua": "0",
+        "LuminanceAdjustmentBlue": "0",
+        "LuminanceAdjustmentGreen": "0",
+        "LuminanceAdjustmentMagenta": "0",
+        "LuminanceAdjustmentOrange": "0",
+        "LuminanceAdjustmentPurple": "0",
+        "LuminanceAdjustmentRed": "0",
+        "LuminanceAdjustmentYellow": "0",
+        "LuminanceSmoothing": "0",
+        "OverrideLookVignette": "False",
+        "ParametricDarks": "0",
+        "ParametricHighlightSplit": "75",
+        "ParametricHighlights": "0",
+        "ParametricLights": "0",
+        "ParametricMidtoneSplit": "5E+1",
+        "ParametricShadowSplit": "25",
+        "ParametricShadows": "0",
+        "PerspectiveAspect": "0",
+        "PerspectiveHorizontal": "0",
+        "PerspectiveRotate": "0",
+        "PerspectiveScale": "1E+2",
+        "PerspectiveUpright": "0",
+        "PerspectiveVertical": "0",
+        "PerspectiveX": "0",
+        "PerspectiveY": "0",
+        "PointColors": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "-1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000"
+              ]
+            ]
+          ]
+        ],
+        "PostCropVignetteAmount": "0",
+        "ProcessVersion": "15.4",
+        "RawFileName": "prophoto-curve-mid-up-refine100.tiff",
+        "RedHue": "0",
+        "RedSaturation": "0",
+        "Saturation": "0",
+        "SaturationAdjustmentAqua": "0",
+        "SaturationAdjustmentBlue": "0",
+        "SaturationAdjustmentGreen": "0",
+        "SaturationAdjustmentMagenta": "0",
+        "SaturationAdjustmentOrange": "0",
+        "SaturationAdjustmentPurple": "0",
+        "SaturationAdjustmentRed": "0",
+        "SaturationAdjustmentYellow": "0",
+        "ShadowTint": "0",
+        "Shadows2012": "0",
+        "Sharpness": "0",
+        "SplitToningBalance": "0",
+        "SplitToningHighlightHue": "0",
+        "SplitToningHighlightSaturation": "0",
+        "SplitToningShadowHue": "0",
+        "SplitToningShadowSaturation": "0",
+        "Texture": "0",
+        "ToneCurveName2012": "Custom",
+        "ToneCurvePV2012": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "128, 160"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Blue": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Green": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Red": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "Version": "18.7",
+        "Vibrance": "0",
+        "VignetteAmount": "0",
+        "WhiteBalance": "As Shot",
+        "Whites2012": "0"
+      },
+      "settingsSHA256": "c12d6da64e9e8c11f59a378543f7e55fd72eb0f28890f116349d70eacdaefbb5"
+    },
+    {
+      "group": "curve-mid-up",
+      "id": "prophoto-curve-mid-up-refine50",
+      "kind": "chart",
+      "omittedInactiveSettings": [
+        "ColorNoiseReductionDetail",
+        "ColorNoiseReductionSmoothness",
+        "LuminanceNoiseReductionContrast",
+        "LuminanceNoiseReductionDetail",
+        "PostCropVignetteFeather",
+        "PostCropVignetteHighlightContrast",
+        "PostCropVignetteMidpoint",
+        "PostCropVignetteRoundness",
+        "PostCropVignetteStyle",
+        "SharpenDetail",
+        "SharpenEdgeMasking",
+        "SharpenRadius"
+      ],
+      "reference": "assets/cfe91c758d861f159a737a01ac01ae80646db4ed429c6d52854cf249fd2ab587.tif",
+      "referenceSHA256": "cfe91c758d861f159a737a01ac01ae80646db4ed429c6d52854cf249fd2ab587",
+      "resolvedSettings": {
+        "AlreadyApplied": "True",
+        "AutoLateralCA": "0",
+        "Blacks2012": "0",
+        "BlueHue": "0",
+        "BlueSaturation": "0",
+        "CameraProfile": "Embedded",
+        "CameraProfileDigest": "594D92DCABEEABABE349C650F31FA89C",
+        "Clarity2012": "0",
+        "ColorGradeBlending": "5E+1",
+        "ColorGradeGlobalHue": "0",
+        "ColorGradeGlobalLum": "0",
+        "ColorGradeGlobalSat": "0",
+        "ColorGradeHighlightLum": "0",
+        "ColorGradeMidtoneHue": "0",
+        "ColorGradeMidtoneLum": "0",
+        "ColorGradeMidtoneSat": "0",
+        "ColorGradeShadowLum": "0",
+        "ColorNoiseReduction": "0",
+        "ColorVariance": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "-5E+1"
+              ]
+            ]
+          ]
+        ],
+        "CompatibleVersion": "251920384",
+        "Contrast2012": "0",
+        "ConvertToGrayscale": "False",
+        "CropAngle": "0",
+        "CropBottom": "1",
+        "CropConstrainToUnitSquare": "1",
+        "CropConstrainToWarp": "0",
+        "CropLeft": "0",
+        "CropRight": "1",
+        "CropTop": "0",
+        "CurveRefineSaturation": "5E+1",
+        "DefringeGreenAmount": "0",
+        "DefringeGreenHueHi": "6E+1",
+        "DefringeGreenHueLo": "4E+1",
+        "DefringePurpleAmount": "0",
+        "DefringePurpleHueHi": "7E+1",
+        "DefringePurpleHueLo": "3E+1",
+        "Dehaze": "0",
+        "Exposure2012": "0",
+        "Glow": "0",
+        "GrainAmount": "0",
+        "GrainFrequency": "7E+1",
+        "GrainSize": "42",
+        "GreenHue": "0",
+        "GreenSaturation": "0",
+        "HDREditMode": "0",
+        "HasCrop": "False",
+        "HasSettings": "True",
+        "Highlights2012": "0",
+        "HueAdjustmentAqua": "0",
+        "HueAdjustmentBlue": "0",
+        "HueAdjustmentGreen": "0",
+        "HueAdjustmentMagenta": "0",
+        "HueAdjustmentOrange": "0",
+        "HueAdjustmentPurple": "0",
+        "HueAdjustmentRed": "0",
+        "HueAdjustmentYellow": "0",
+        "IncrementalTemperature": "0",
+        "IncrementalTint": "0",
+        "LensManualDistortionAmount": "0",
+        "LensProfileEnable": "0",
+        "LuminanceAdjustmentAqua": "0",
+        "LuminanceAdjustmentBlue": "0",
+        "LuminanceAdjustmentGreen": "0",
+        "LuminanceAdjustmentMagenta": "0",
+        "LuminanceAdjustmentOrange": "0",
+        "LuminanceAdjustmentPurple": "0",
+        "LuminanceAdjustmentRed": "0",
+        "LuminanceAdjustmentYellow": "0",
+        "LuminanceSmoothing": "0",
+        "OverrideLookVignette": "False",
+        "ParametricDarks": "0",
+        "ParametricHighlightSplit": "75",
+        "ParametricHighlights": "0",
+        "ParametricLights": "0",
+        "ParametricMidtoneSplit": "5E+1",
+        "ParametricShadowSplit": "25",
+        "ParametricShadows": "0",
+        "PerspectiveAspect": "0",
+        "PerspectiveHorizontal": "0",
+        "PerspectiveRotate": "0",
+        "PerspectiveScale": "1E+2",
+        "PerspectiveUpright": "0",
+        "PerspectiveVertical": "0",
+        "PerspectiveX": "0",
+        "PerspectiveY": "0",
+        "PointColors": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "-1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000"
+              ]
+            ]
+          ]
+        ],
+        "PostCropVignetteAmount": "0",
+        "ProcessVersion": "15.4",
+        "RawFileName": "prophoto-curve-mid-up-refine50.tiff",
+        "RedHue": "0",
+        "RedSaturation": "0",
+        "Saturation": "0",
+        "SaturationAdjustmentAqua": "0",
+        "SaturationAdjustmentBlue": "0",
+        "SaturationAdjustmentGreen": "0",
+        "SaturationAdjustmentMagenta": "0",
+        "SaturationAdjustmentOrange": "0",
+        "SaturationAdjustmentPurple": "0",
+        "SaturationAdjustmentRed": "0",
+        "SaturationAdjustmentYellow": "0",
+        "ShadowTint": "0",
+        "Shadows2012": "0",
+        "Sharpness": "0",
+        "SplitToningBalance": "0",
+        "SplitToningHighlightHue": "0",
+        "SplitToningHighlightSaturation": "0",
+        "SplitToningShadowHue": "0",
+        "SplitToningShadowSaturation": "0",
+        "Texture": "0",
+        "ToneCurveName2012": "Custom",
+        "ToneCurvePV2012": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "128, 160"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Blue": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Green": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Red": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "Version": "18.7",
+        "Vibrance": "0",
+        "VignetteAmount": "0",
+        "WhiteBalance": "As Shot",
+        "Whites2012": "0"
+      },
+      "settingsSHA256": "09229acd8b7ece31401c9ea58f0bf43b7ee24fba767d00ad1a74f1dffca3d9f6"
+    },
+    {
+      "group": "curve-point",
+      "id": "prophoto-curve-point",
+      "kind": "chart",
+      "omittedInactiveSettings": [
+        "ColorNoiseReductionDetail",
+        "ColorNoiseReductionSmoothness",
+        "LuminanceNoiseReductionContrast",
+        "LuminanceNoiseReductionDetail",
+        "PostCropVignetteFeather",
+        "PostCropVignetteHighlightContrast",
+        "PostCropVignetteMidpoint",
+        "PostCropVignetteRoundness",
+        "PostCropVignetteStyle",
+        "SharpenDetail",
+        "SharpenEdgeMasking",
+        "SharpenRadius"
+      ],
+      "reference": "assets/4a21b2030adc7ed3b15d5bf3b76700dec48d2ac38eade6731cb7478886318ea7.tif",
+      "referenceSHA256": "4a21b2030adc7ed3b15d5bf3b76700dec48d2ac38eade6731cb7478886318ea7",
+      "resolvedSettings": {
+        "AlreadyApplied": "True",
+        "AutoLateralCA": "0",
+        "Blacks2012": "0",
+        "BlueHue": "0",
+        "BlueSaturation": "0",
+        "CameraProfile": "Embedded",
+        "CameraProfileDigest": "594D92DCABEEABABE349C650F31FA89C",
+        "Clarity2012": "0",
+        "ColorGradeBlending": "5E+1",
+        "ColorGradeGlobalHue": "0",
+        "ColorGradeGlobalLum": "0",
+        "ColorGradeGlobalSat": "0",
+        "ColorGradeHighlightLum": "0",
+        "ColorGradeMidtoneHue": "0",
+        "ColorGradeMidtoneLum": "0",
+        "ColorGradeMidtoneSat": "0",
+        "ColorGradeShadowLum": "0",
+        "ColorNoiseReduction": "0",
+        "ColorVariance": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "-5E+1"
+              ]
+            ]
+          ]
+        ],
+        "Contrast2012": "0",
+        "ConvertToGrayscale": "False",
+        "CropAngle": "0",
+        "CropBottom": "1",
+        "CropConstrainToUnitSquare": "1",
+        "CropConstrainToWarp": "0",
+        "CropLeft": "0",
+        "CropRight": "1",
+        "CropTop": "0",
+        "CurveRefineSaturation": "1E+2",
+        "DefringeGreenAmount": "0",
+        "DefringeGreenHueHi": "6E+1",
+        "DefringeGreenHueLo": "4E+1",
+        "DefringePurpleAmount": "0",
+        "DefringePurpleHueHi": "7E+1",
+        "DefringePurpleHueLo": "3E+1",
+        "Dehaze": "0",
+        "Exposure2012": "0",
+        "Glow": "0",
+        "GrainAmount": "0",
+        "GrainFrequency": "7E+1",
+        "GrainSize": "42",
+        "GreenHue": "0",
+        "GreenSaturation": "0",
+        "HDREditMode": "0",
+        "HasCrop": "False",
+        "HasSettings": "True",
+        "Highlights2012": "0",
+        "HueAdjustmentAqua": "0",
+        "HueAdjustmentBlue": "0",
+        "HueAdjustmentGreen": "0",
+        "HueAdjustmentMagenta": "0",
+        "HueAdjustmentOrange": "0",
+        "HueAdjustmentPurple": "0",
+        "HueAdjustmentRed": "0",
+        "HueAdjustmentYellow": "0",
+        "IncrementalTemperature": "0",
+        "IncrementalTint": "0",
+        "LensManualDistortionAmount": "0",
+        "LensProfileEnable": "0",
+        "LuminanceAdjustmentAqua": "0",
+        "LuminanceAdjustmentBlue": "0",
+        "LuminanceAdjustmentGreen": "0",
+        "LuminanceAdjustmentMagenta": "0",
+        "LuminanceAdjustmentOrange": "0",
+        "LuminanceAdjustmentPurple": "0",
+        "LuminanceAdjustmentRed": "0",
+        "LuminanceAdjustmentYellow": "0",
+        "LuminanceSmoothing": "0",
+        "OverrideLookVignette": "False",
+        "ParametricDarks": "0",
+        "ParametricHighlightSplit": "75",
+        "ParametricHighlights": "0",
+        "ParametricLights": "0",
+        "ParametricMidtoneSplit": "5E+1",
+        "ParametricShadowSplit": "25",
+        "ParametricShadows": "0",
+        "PerspectiveAspect": "0",
+        "PerspectiveHorizontal": "0",
+        "PerspectiveRotate": "0",
+        "PerspectiveScale": "1E+2",
+        "PerspectiveUpright": "0",
+        "PerspectiveVertical": "0",
+        "PerspectiveX": "0",
+        "PerspectiveY": "0",
+        "PointColors": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "-1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000"
+              ]
+            ]
+          ]
+        ],
+        "PostCropVignetteAmount": "0",
+        "ProcessVersion": "15.4",
+        "RawFileName": "prophoto-curve-point.tiff",
+        "RedHue": "0",
+        "RedSaturation": "0",
+        "Saturation": "0",
+        "SaturationAdjustmentAqua": "0",
+        "SaturationAdjustmentBlue": "0",
+        "SaturationAdjustmentGreen": "0",
+        "SaturationAdjustmentMagenta": "0",
+        "SaturationAdjustmentOrange": "0",
+        "SaturationAdjustmentPurple": "0",
+        "SaturationAdjustmentRed": "0",
+        "SaturationAdjustmentYellow": "0",
+        "ShadowTint": "0",
+        "Shadows2012": "0",
+        "Sharpness": "0",
+        "SplitToningBalance": "0",
+        "SplitToningHighlightHue": "0",
+        "SplitToningHighlightSaturation": "0",
+        "SplitToningShadowHue": "0",
+        "SplitToningShadowSaturation": "0",
+        "Texture": "0",
+        "ToneCurveName2012": "Custom",
+        "ToneCurvePV2012": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 28"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "31, 42"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "63, 64"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "128, 132"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "192, 195"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 236"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Blue": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "32, 16"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "64, 49"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "130, 130"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "181, 185"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "219, 225"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Green": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "25, 11"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "53, 36"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "128, 128"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "186, 196"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Red": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "27, 11"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "58, 39"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "121, 118"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "185, 195"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "Version": "18.7",
+        "Vibrance": "0",
+        "VignetteAmount": "0",
+        "WhiteBalance": "As Shot",
+        "Whites2012": "0"
+      },
+      "settingsSHA256": "279ec5a489d30666799dd3fe34b6e3e7aea44693f59e728254d168d115315850"
+    },
+    {
+      "group": "curve-quarter-up",
+      "id": "prophoto-curve-quarter-up",
+      "kind": "chart",
+      "omittedInactiveSettings": [
+        "ColorNoiseReductionDetail",
+        "ColorNoiseReductionSmoothness",
+        "LuminanceNoiseReductionContrast",
+        "LuminanceNoiseReductionDetail",
+        "PostCropVignetteFeather",
+        "PostCropVignetteHighlightContrast",
+        "PostCropVignetteMidpoint",
+        "PostCropVignetteRoundness",
+        "PostCropVignetteStyle",
+        "SharpenDetail",
+        "SharpenEdgeMasking",
+        "SharpenRadius"
+      ],
+      "reference": "assets/91eb2684a3dbf74979b979796dc8bbd9239f552e55b0445161c750d9af091c79.tif",
+      "referenceSHA256": "91eb2684a3dbf74979b979796dc8bbd9239f552e55b0445161c750d9af091c79",
+      "resolvedSettings": {
+        "AlreadyApplied": "True",
+        "AutoLateralCA": "0",
+        "Blacks2012": "0",
+        "BlueHue": "0",
+        "BlueSaturation": "0",
+        "CameraProfile": "Embedded",
+        "CameraProfileDigest": "594D92DCABEEABABE349C650F31FA89C",
+        "Clarity2012": "0",
+        "ColorGradeBlending": "5E+1",
+        "ColorGradeGlobalHue": "0",
+        "ColorGradeGlobalLum": "0",
+        "ColorGradeGlobalSat": "0",
+        "ColorGradeHighlightLum": "0",
+        "ColorGradeMidtoneHue": "0",
+        "ColorGradeMidtoneLum": "0",
+        "ColorGradeMidtoneSat": "0",
+        "ColorGradeShadowLum": "0",
+        "ColorNoiseReduction": "0",
+        "ColorVariance": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "-5E+1"
+              ]
+            ]
+          ]
+        ],
+        "Contrast2012": "0",
+        "ConvertToGrayscale": "False",
+        "CropAngle": "0",
+        "CropBottom": "1",
+        "CropConstrainToUnitSquare": "1",
+        "CropConstrainToWarp": "0",
+        "CropLeft": "0",
+        "CropRight": "1",
+        "CropTop": "0",
+        "CurveRefineSaturation": "1E+2",
+        "DefringeGreenAmount": "0",
+        "DefringeGreenHueHi": "6E+1",
+        "DefringeGreenHueLo": "4E+1",
+        "DefringePurpleAmount": "0",
+        "DefringePurpleHueHi": "7E+1",
+        "DefringePurpleHueLo": "3E+1",
+        "Dehaze": "0",
+        "Exposure2012": "0",
+        "Glow": "0",
+        "GrainAmount": "0",
+        "GrainFrequency": "7E+1",
+        "GrainSize": "42",
+        "GreenHue": "0",
+        "GreenSaturation": "0",
+        "HDREditMode": "0",
+        "HasCrop": "False",
+        "HasSettings": "True",
+        "Highlights2012": "0",
+        "HueAdjustmentAqua": "0",
+        "HueAdjustmentBlue": "0",
+        "HueAdjustmentGreen": "0",
+        "HueAdjustmentMagenta": "0",
+        "HueAdjustmentOrange": "0",
+        "HueAdjustmentPurple": "0",
+        "HueAdjustmentRed": "0",
+        "HueAdjustmentYellow": "0",
+        "IncrementalTemperature": "0",
+        "IncrementalTint": "0",
+        "LensManualDistortionAmount": "0",
+        "LensProfileEnable": "0",
+        "LuminanceAdjustmentAqua": "0",
+        "LuminanceAdjustmentBlue": "0",
+        "LuminanceAdjustmentGreen": "0",
+        "LuminanceAdjustmentMagenta": "0",
+        "LuminanceAdjustmentOrange": "0",
+        "LuminanceAdjustmentPurple": "0",
+        "LuminanceAdjustmentRed": "0",
+        "LuminanceAdjustmentYellow": "0",
+        "LuminanceSmoothing": "0",
+        "OverrideLookVignette": "False",
+        "ParametricDarks": "0",
+        "ParametricHighlightSplit": "75",
+        "ParametricHighlights": "0",
+        "ParametricLights": "0",
+        "ParametricMidtoneSplit": "5E+1",
+        "ParametricShadowSplit": "25",
+        "ParametricShadows": "0",
+        "PerspectiveAspect": "0",
+        "PerspectiveHorizontal": "0",
+        "PerspectiveRotate": "0",
+        "PerspectiveScale": "1E+2",
+        "PerspectiveUpright": "0",
+        "PerspectiveVertical": "0",
+        "PerspectiveX": "0",
+        "PerspectiveY": "0",
+        "PointColors": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "-1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000"
+              ]
+            ]
+          ]
+        ],
+        "PostCropVignetteAmount": "0",
+        "ProcessVersion": "15.4",
+        "RawFileName": "prophoto-curve-quarter-up.tiff",
+        "RedHue": "0",
+        "RedSaturation": "0",
+        "Saturation": "0",
+        "SaturationAdjustmentAqua": "0",
+        "SaturationAdjustmentBlue": "0",
+        "SaturationAdjustmentGreen": "0",
+        "SaturationAdjustmentMagenta": "0",
+        "SaturationAdjustmentOrange": "0",
+        "SaturationAdjustmentPurple": "0",
+        "SaturationAdjustmentRed": "0",
+        "SaturationAdjustmentYellow": "0",
+        "ShadowTint": "0",
+        "Shadows2012": "0",
+        "Sharpness": "0",
+        "SplitToningBalance": "0",
+        "SplitToningHighlightHue": "0",
+        "SplitToningHighlightSaturation": "0",
+        "SplitToningShadowHue": "0",
+        "SplitToningShadowSaturation": "0",
+        "Texture": "0",
+        "ToneCurveName2012": "Custom",
+        "ToneCurvePV2012": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "64, 100"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Blue": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Green": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Red": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "Version": "18.7",
+        "Vibrance": "0",
+        "VignetteAmount": "0",
+        "WhiteBalance": "As Shot",
+        "Whites2012": "0"
+      },
+      "settingsSHA256": "7ba792bec59b4fc72b90979da6198584ce508bd03a86846cd370cb1df6bc7332"
+    },
+    {
+      "group": "curve-rgb",
+      "id": "prophoto-curve-rgb",
+      "kind": "chart",
+      "omittedInactiveSettings": [
+        "ColorNoiseReductionDetail",
+        "ColorNoiseReductionSmoothness",
+        "CurveRefineSaturation",
+        "LuminanceNoiseReductionContrast",
+        "LuminanceNoiseReductionDetail",
+        "PostCropVignetteFeather",
+        "PostCropVignetteHighlightContrast",
+        "PostCropVignetteMidpoint",
+        "PostCropVignetteRoundness",
+        "PostCropVignetteStyle",
+        "SharpenDetail",
+        "SharpenEdgeMasking",
+        "SharpenRadius"
+      ],
+      "reference": "assets/c726a03623738839eeae4025b7aa4962e01dd7d1fb1bf53bd3454aa5af39512d.tif",
+      "referenceSHA256": "c726a03623738839eeae4025b7aa4962e01dd7d1fb1bf53bd3454aa5af39512d",
+      "resolvedSettings": {
+        "AlreadyApplied": "True",
+        "AutoLateralCA": "0",
+        "Blacks2012": "0",
+        "BlueHue": "0",
+        "BlueSaturation": "0",
+        "CameraProfile": "Embedded",
+        "CameraProfileDigest": "594D92DCABEEABABE349C650F31FA89C",
+        "Clarity2012": "0",
+        "ColorGradeBlending": "5E+1",
+        "ColorGradeGlobalHue": "0",
+        "ColorGradeGlobalLum": "0",
+        "ColorGradeGlobalSat": "0",
+        "ColorGradeHighlightLum": "0",
+        "ColorGradeMidtoneHue": "0",
+        "ColorGradeMidtoneLum": "0",
+        "ColorGradeMidtoneSat": "0",
+        "ColorGradeShadowLum": "0",
+        "ColorNoiseReduction": "0",
+        "ColorVariance": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "-5E+1"
+              ]
+            ]
+          ]
+        ],
+        "Contrast2012": "0",
+        "ConvertToGrayscale": "False",
+        "CropAngle": "0",
+        "CropBottom": "1",
+        "CropConstrainToUnitSquare": "1",
+        "CropConstrainToWarp": "0",
+        "CropLeft": "0",
+        "CropRight": "1",
+        "CropTop": "0",
+        "DefringeGreenAmount": "0",
+        "DefringeGreenHueHi": "6E+1",
+        "DefringeGreenHueLo": "4E+1",
+        "DefringePurpleAmount": "0",
+        "DefringePurpleHueHi": "7E+1",
+        "DefringePurpleHueLo": "3E+1",
+        "Dehaze": "0",
+        "Exposure2012": "0",
+        "Glow": "0",
+        "GrainAmount": "0",
+        "GrainFrequency": "7E+1",
+        "GrainSize": "42",
+        "GreenHue": "0",
+        "GreenSaturation": "0",
+        "HDREditMode": "0",
+        "HasCrop": "False",
+        "HasSettings": "True",
+        "Highlights2012": "0",
+        "HueAdjustmentAqua": "0",
+        "HueAdjustmentBlue": "0",
+        "HueAdjustmentGreen": "0",
+        "HueAdjustmentMagenta": "0",
+        "HueAdjustmentOrange": "0",
+        "HueAdjustmentPurple": "0",
+        "HueAdjustmentRed": "0",
+        "HueAdjustmentYellow": "0",
+        "IncrementalTemperature": "0",
+        "IncrementalTint": "0",
+        "LensManualDistortionAmount": "0",
+        "LensProfileEnable": "0",
+        "LuminanceAdjustmentAqua": "0",
+        "LuminanceAdjustmentBlue": "0",
+        "LuminanceAdjustmentGreen": "0",
+        "LuminanceAdjustmentMagenta": "0",
+        "LuminanceAdjustmentOrange": "0",
+        "LuminanceAdjustmentPurple": "0",
+        "LuminanceAdjustmentRed": "0",
+        "LuminanceAdjustmentYellow": "0",
+        "LuminanceSmoothing": "0",
+        "OverrideLookVignette": "False",
+        "ParametricDarks": "0",
+        "ParametricHighlightSplit": "75",
+        "ParametricHighlights": "0",
+        "ParametricLights": "0",
+        "ParametricMidtoneSplit": "5E+1",
+        "ParametricShadowSplit": "25",
+        "ParametricShadows": "0",
+        "PerspectiveAspect": "0",
+        "PerspectiveHorizontal": "0",
+        "PerspectiveRotate": "0",
+        "PerspectiveScale": "1E+2",
+        "PerspectiveUpright": "0",
+        "PerspectiveVertical": "0",
+        "PerspectiveX": "0",
+        "PerspectiveY": "0",
+        "PointColors": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "-1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000"
+              ]
+            ]
+          ]
+        ],
+        "PostCropVignetteAmount": "0",
+        "ProcessVersion": "15.4",
+        "RawFileName": "prophoto-curve-rgb.tiff",
+        "RedHue": "0",
+        "RedSaturation": "0",
+        "Saturation": "0",
+        "SaturationAdjustmentAqua": "0",
+        "SaturationAdjustmentBlue": "0",
+        "SaturationAdjustmentGreen": "0",
+        "SaturationAdjustmentMagenta": "0",
+        "SaturationAdjustmentOrange": "0",
+        "SaturationAdjustmentPurple": "0",
+        "SaturationAdjustmentRed": "0",
+        "SaturationAdjustmentYellow": "0",
+        "ShadowTint": "0",
+        "Shadows2012": "0",
+        "Sharpness": "0",
+        "SplitToningBalance": "0",
+        "SplitToningHighlightHue": "0",
+        "SplitToningHighlightSaturation": "0",
+        "SplitToningShadowHue": "0",
+        "SplitToningShadowSaturation": "0",
+        "Texture": "0",
+        "ToneCurveName2012": "Custom",
+        "ToneCurvePV2012": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Blue": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "32, 16"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "64, 49"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "130, 130"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "181, 185"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "219, 225"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Green": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "25, 11"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "53, 36"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "128, 128"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "186, 196"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Red": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "27, 11"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "58, 39"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "121, 118"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "185, 195"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "Version": "18.7",
+        "Vibrance": "0",
+        "VignetteAmount": "0",
+        "WhiteBalance": "As Shot",
+        "Whites2012": "0"
+      },
+      "settingsSHA256": "81d6a64e879c47f830efc8a0511e004a0c99a690f29626058aa94aa4aa44b0e3"
+    },
+    {
+      "group": "neutral",
+      "id": "prophoto-neutral",
+      "kind": "chart",
+      "omittedInactiveSettings": [
+        "ColorNoiseReductionDetail",
+        "ColorNoiseReductionSmoothness",
+        "CurveRefineSaturation",
+        "LuminanceNoiseReductionContrast",
+        "LuminanceNoiseReductionDetail",
+        "PostCropVignetteFeather",
+        "PostCropVignetteHighlightContrast",
+        "PostCropVignetteMidpoint",
+        "PostCropVignetteRoundness",
+        "PostCropVignetteStyle",
+        "SharpenDetail",
+        "SharpenEdgeMasking",
+        "SharpenRadius"
+      ],
+      "reference": "assets/b7d644edc82ef07a12872a9a4b42adc7f31e943e662e4ad0d040527f76a0f517.tif",
+      "referenceSHA256": "b7d644edc82ef07a12872a9a4b42adc7f31e943e662e4ad0d040527f76a0f517",
+      "resolvedSettings": {
+        "AlreadyApplied": "True",
+        "AutoLateralCA": "0",
+        "Blacks2012": "0",
+        "BlueHue": "0",
+        "BlueSaturation": "0",
+        "CameraProfile": "Embedded",
+        "CameraProfileDigest": "594D92DCABEEABABE349C650F31FA89C",
+        "Clarity2012": "0",
+        "ColorGradeBlending": "5E+1",
+        "ColorGradeGlobalHue": "0",
+        "ColorGradeGlobalLum": "0",
+        "ColorGradeGlobalSat": "0",
+        "ColorGradeHighlightLum": "0",
+        "ColorGradeMidtoneHue": "0",
+        "ColorGradeMidtoneLum": "0",
+        "ColorGradeMidtoneSat": "0",
+        "ColorGradeShadowLum": "0",
+        "ColorNoiseReduction": "0",
+        "ColorVariance": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "-5E+1"
+              ]
+            ]
+          ]
+        ],
+        "Contrast2012": "0",
+        "ConvertToGrayscale": "False",
+        "CropAngle": "0",
+        "CropBottom": "1",
+        "CropConstrainToUnitSquare": "1",
+        "CropConstrainToWarp": "0",
+        "CropLeft": "0",
+        "CropRight": "1",
+        "CropTop": "0",
+        "DefringeGreenAmount": "0",
+        "DefringeGreenHueHi": "6E+1",
+        "DefringeGreenHueLo": "4E+1",
+        "DefringePurpleAmount": "0",
+        "DefringePurpleHueHi": "7E+1",
+        "DefringePurpleHueLo": "3E+1",
+        "Dehaze": "0",
+        "Exposure2012": "0",
+        "Glow": "0",
+        "GrainAmount": "0",
+        "GrainFrequency": "7E+1",
+        "GrainSize": "42",
+        "GreenHue": "0",
+        "GreenSaturation": "0",
+        "HDREditMode": "0",
+        "HasCrop": "False",
+        "HasSettings": "True",
+        "Highlights2012": "0",
+        "HueAdjustmentAqua": "0",
+        "HueAdjustmentBlue": "0",
+        "HueAdjustmentGreen": "0",
+        "HueAdjustmentMagenta": "0",
+        "HueAdjustmentOrange": "0",
+        "HueAdjustmentPurple": "0",
+        "HueAdjustmentRed": "0",
+        "HueAdjustmentYellow": "0",
+        "IncrementalTemperature": "0",
+        "IncrementalTint": "0",
+        "LensManualDistortionAmount": "0",
+        "LensProfileEnable": "0",
+        "LuminanceAdjustmentAqua": "0",
+        "LuminanceAdjustmentBlue": "0",
+        "LuminanceAdjustmentGreen": "0",
+        "LuminanceAdjustmentMagenta": "0",
+        "LuminanceAdjustmentOrange": "0",
+        "LuminanceAdjustmentPurple": "0",
+        "LuminanceAdjustmentRed": "0",
+        "LuminanceAdjustmentYellow": "0",
+        "LuminanceSmoothing": "0",
+        "OverrideLookVignette": "False",
+        "ParametricDarks": "0",
+        "ParametricHighlightSplit": "75",
+        "ParametricHighlights": "0",
+        "ParametricLights": "0",
+        "ParametricMidtoneSplit": "5E+1",
+        "ParametricShadowSplit": "25",
+        "ParametricShadows": "0",
+        "PerspectiveAspect": "0",
+        "PerspectiveHorizontal": "0",
+        "PerspectiveRotate": "0",
+        "PerspectiveScale": "1E+2",
+        "PerspectiveUpright": "0",
+        "PerspectiveVertical": "0",
+        "PerspectiveX": "0",
+        "PerspectiveY": "0",
+        "PointColors": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "-1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000"
+              ]
+            ]
+          ]
+        ],
+        "PostCropVignetteAmount": "0",
+        "ProcessVersion": "15.4",
+        "RawFileName": "prophoto-neutral.tiff",
+        "RedHue": "0",
+        "RedSaturation": "0",
+        "Saturation": "0",
+        "SaturationAdjustmentAqua": "0",
+        "SaturationAdjustmentBlue": "0",
+        "SaturationAdjustmentGreen": "0",
+        "SaturationAdjustmentMagenta": "0",
+        "SaturationAdjustmentOrange": "0",
+        "SaturationAdjustmentPurple": "0",
+        "SaturationAdjustmentRed": "0",
+        "SaturationAdjustmentYellow": "0",
+        "ShadowTint": "0",
+        "Shadows2012": "0",
+        "Sharpness": "0",
+        "SplitToningBalance": "0",
+        "SplitToningHighlightHue": "0",
+        "SplitToningHighlightSaturation": "0",
+        "SplitToningShadowHue": "0",
+        "SplitToningShadowSaturation": "0",
+        "Texture": "0",
+        "ToneCurveName2012": "Linear",
+        "ToneCurvePV2012": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Blue": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Green": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "ToneCurvePV2012Red": [
+          [
+            "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}Seq",
+            [
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "0, 0"
+              ],
+              [
+                "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}li",
+                "255, 255"
+              ]
+            ]
+          ]
+        ],
+        "Version": "18.7",
+        "Vibrance": "0",
+        "VignetteAmount": "0",
+        "WhiteBalance": "As Shot",
+        "Whites2012": "0"
+      },
+      "settingsSHA256": "b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c"
+    }
+  ],
+  "registrationSHA256": "eb1efc6904c6517798fd593521585e82d9dbaa5ea37fcd551acc5bf43a45e8ae"
+}

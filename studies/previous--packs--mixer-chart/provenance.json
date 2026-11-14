@@ -1,0 +1,8 @@
+{
+  "archive": "previous/packs/mixer-chart.zip",
+  "archiveSHA256": "1d3e3b41232bba9384a77a46d6b8b7dc903f882666e7c37d998c081216293244",
+  "originalCasesSHA256": "f23c96edb7c7a981afbadc2db4457c273eae45f59f37f0d43fa9f19a1fd35742",
+  "originalReferencesSHA256": "f76e6e5fc1fe0cc1b10e9aa5c5aff0c60648270854abd4efe8d569c10a2c67ab",
+  "selection": "kind=chart",
+  "upstreamRegistrationSHA256": "9dd22971c32e039bbe83e390b68c1fa20d69c76807f33f7df04ad58a13fc08a2"
+}

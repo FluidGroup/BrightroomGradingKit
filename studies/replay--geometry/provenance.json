@@ -1,0 +1,8 @@
+{
+  "archive": "replay/geometry.zip",
+  "archiveSHA256": "0e3ae5815d641b69545ebe78acdcb86ce2d93d6e44012fbc3e10c63d09b7e506",
+  "originalCasesSHA256": "565198fc1d9be74cbac8bd1048e5459eef9590bafff962cf5bcabd1ef7c75fa0",
+  "originalReferencesSHA256": "ba2c1056fe08f62294386e22d785dfb34d45934b56981df47f5bd26cec7feb2f",
+  "selection": "kind=chart",
+  "upstreamRegistrationSHA256": "9184dcb9d65bbd4fd066bfbebe42f4832e4a566da6d43606158ed61591d236bc"
+}

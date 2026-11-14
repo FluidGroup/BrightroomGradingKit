@@ -1,0 +1,8 @@
+{
+  "archive": "replay/legacy.zip",
+  "archiveSHA256": "64beeae089e9e5606980cab623217e2b67379bd31d3c985e4b4cd7915a8b5866",
+  "originalCasesSHA256": "6c7891630df272ed8048171aa533710f47062cacb141578db992eb5e9460999b",
+  "originalReferencesSHA256": "ecc036b4107add54b660f7f6c148b38ec75dc0b0d8cd961602999355109ab6ef",
+  "selection": "kind=chart",
+  "upstreamRegistrationSHA256": "9184dcb9d65bbd4fd066bfbebe42f4832e4a566da6d43606158ed61591d236bc"
+}

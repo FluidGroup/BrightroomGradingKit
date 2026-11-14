@@ -1,0 +1,96 @@
+{
+  "cases": [
+    {
+      "group": "curve-endpoints",
+      "id": "prophoto-curve-endpoints",
+      "input": "assets/86d5c25c02e8c98cf060bbb6451be811ad148655a1a5d78bccf4736d445d4331.tif",
+      "inputSHA256": "86d5c25c02e8c98cf060bbb6451be811ad148655a1a5d78bccf4736d445d4331",
+      "kind": "chart",
+      "settings": "assets/e0c4782e9a2206c70348299dbc9d8e63b0a52c4310b11242e91decf5a413c094.xmp",
+      "settingsSHA256": "e0c4782e9a2206c70348299dbc9d8e63b0a52c4310b11242e91decf5a413c094"
+    },
+    {
+      "group": "curve-master",
+      "id": "prophoto-curve-master",
+      "input": "assets/86d5c25c02e8c98cf060bbb6451be811ad148655a1a5d78bccf4736d445d4331.tif",
+      "inputSHA256": "86d5c25c02e8c98cf060bbb6451be811ad148655a1a5d78bccf4736d445d4331",
+      "kind": "chart",
+      "settings": "assets/045f404b86052d6c3aa19856406563a9c7ef8d797771696c9142c04133b3be88.xmp",
+      "settingsSHA256": "045f404b86052d6c3aa19856406563a9c7ef8d797771696c9142c04133b3be88"
+    },
+    {
+      "group": "curve-mid-down",
+      "id": "prophoto-curve-mid-down",
+      "input": "assets/86d5c25c02e8c98cf060bbb6451be811ad148655a1a5d78bccf4736d445d4331.tif",
+      "inputSHA256": "86d5c25c02e8c98cf060bbb6451be811ad148655a1a5d78bccf4736d445d4331",
+      "kind": "chart",
+      "settings": "assets/9a30505b1b65062ed5d15d5acc5094afaf743626ed7c21def751ca06d46e2a9a.xmp",
+      "settingsSHA256": "9a30505b1b65062ed5d15d5acc5094afaf743626ed7c21def751ca06d46e2a9a"
+    },
+    {
+      "group": "curve-mid-up",
+      "id": "prophoto-curve-mid-up-refine0",
+      "input": "assets/86d5c25c02e8c98cf060bbb6451be811ad148655a1a5d78bccf4736d445d4331.tif",
+      "inputSHA256": "86d5c25c02e8c98cf060bbb6451be811ad148655a1a5d78bccf4736d445d4331",
+      "kind": "chart",
+      "settings": "assets/334125635377e8a6f63a71dc24cfc197abc590d75de9fcf74ca5e6151f64484c.xmp",
+      "settingsSHA256": "334125635377e8a6f63a71dc24cfc197abc590d75de9fcf74ca5e6151f64484c"
+    },
+    {
+      "group": "curve-mid-up",
+      "id": "prophoto-curve-mid-up-refine100",
+      "input": "assets/86d5c25c02e8c98cf060bbb6451be811ad148655a1a5d78bccf4736d445d4331.tif",
+      "inputSHA256": "86d5c25c02e8c98cf060bbb6451be811ad148655a1a5d78bccf4736d445d4331",
+      "kind": "chart",
+      "settings": "assets/c12d6da64e9e8c11f59a378543f7e55fd72eb0f28890f116349d70eacdaefbb5.xmp",
+      "settingsSHA256": "c12d6da64e9e8c11f59a378543f7e55fd72eb0f28890f116349d70eacdaefbb5"
+    },
+    {
+      "group": "curve-mid-up",
+      "id": "prophoto-curve-mid-up-refine50",
+      "input": "assets/86d5c25c02e8c98cf060bbb6451be811ad148655a1a5d78bccf4736d445d4331.tif",
+      "inputSHA256": "86d5c25c02e8c98cf060bbb6451be811ad148655a1a5d78bccf4736d445d4331",
+      "kind": "chart",
+      "settings": "assets/09229acd8b7ece31401c9ea58f0bf43b7ee24fba767d00ad1a74f1dffca3d9f6.xmp",
+      "settingsSHA256": "09229acd8b7ece31401c9ea58f0bf43b7ee24fba767d00ad1a74f1dffca3d9f6"
+    },
+    {
+      "group": "curve-point",
+      "id": "prophoto-curve-point",
+      "input": "assets/86d5c25c02e8c98cf060bbb6451be811ad148655a1a5d78bccf4736d445d4331.tif",
+      "inputSHA256": "86d5c25c02e8c98cf060bbb6451be811ad148655a1a5d78bccf4736d445d4331",
+      "kind": "chart",
+      "settings": "assets/279ec5a489d30666799dd3fe34b6e3e7aea44693f59e728254d168d115315850.xmp",
+      "settingsSHA256": "279ec5a489d30666799dd3fe34b6e3e7aea44693f59e728254d168d115315850"
+    },
+    {
+      "group": "curve-quarter-up",
+      "id": "prophoto-curve-quarter-up",
+      "input": "assets/86d5c25c02e8c98cf060bbb6451be811ad148655a1a5d78bccf4736d445d4331.tif",
+      "inputSHA256": "86d5c25c02e8c98cf060bbb6451be811ad148655a1a5d78bccf4736d445d4331",
+      "kind": "chart",
+      "settings": "assets/7ba792bec59b4fc72b90979da6198584ce508bd03a86846cd370cb1df6bc7332.xmp",
+      "settingsSHA256": "7ba792bec59b4fc72b90979da6198584ce508bd03a86846cd370cb1df6bc7332"
+    },
+    {
+      "group": "curve-rgb",
+      "id": "prophoto-curve-rgb",
+      "input": "assets/86d5c25c02e8c98cf060bbb6451be811ad148655a1a5d78bccf4736d445d4331.tif",
+      "inputSHA256": "86d5c25c02e8c98cf060bbb6451be811ad148655a1a5d78bccf4736d445d4331",
+      "kind": "chart",
+      "settings": "assets/81d6a64e879c47f830efc8a0511e004a0c99a690f29626058aa94aa4aa44b0e3.xmp",
+      "settingsSHA256": "81d6a64e879c47f830efc8a0511e004a0c99a690f29626058aa94aa4aa44b0e3"
+    },
+    {
+      "group": "neutral",
+      "id": "prophoto-neutral",
+      "input": "assets/86d5c25c02e8c98cf060bbb6451be811ad148655a1a5d78bccf4736d445d4331.tif",
+      "inputSHA256": "86d5c25c02e8c98cf060bbb6451be811ad148655a1a5d78bccf4736d445d4331",
+      "kind": "chart",
+      "settings": "assets/b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c.xmp",
+      "settingsSHA256": "b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c"
+    }
+  ],
+  "packVersion": 1,
+  "registrationSHA256": "0d635e24073c264f450ddae397a5f59642e658d4bd6d6859066c328ba7f314d8"
+}

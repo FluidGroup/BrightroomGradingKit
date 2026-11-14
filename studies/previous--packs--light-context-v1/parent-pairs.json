@@ -1,0 +1,128 @@
+[
+  {
+    "case": "adaptive-near-dark-Shadows2012-50",
+    "caseStatus": "v1-registered",
+    "changedPixels": 261952,
+    "historicalRole": "validation",
+    "keys": [
+      "Shadows2012"
+    ],
+    "kind": "single",
+    "max": 3166,
+    "p95": 2196,
+    "p99": 2640,
+    "pack": "previous/packs/light-context-v1.zip",
+    "parameterValue": 50,
+    "parent": "adaptive-near-dark-neutral",
+    "pixels": 262144,
+    "response": "pixel-change",
+    "source": "adaptive-near-dark-neutral",
+    "split": "validation",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "adaptive-near-light-Shadows2012-50",
+    "caseStatus": "v1-registered",
+    "changedPixels": 261952,
+    "historicalRole": "validation",
+    "keys": [
+      "Shadows2012"
+    ],
+    "kind": "single",
+    "max": 2805,
+    "p95": 1957,
+    "p99": 2386,
+    "pack": "previous/packs/light-context-v1.zip",
+    "parameterValue": 50,
+    "parent": "adaptive-near-light-neutral",
+    "pixels": 262144,
+    "response": "pixel-change",
+    "source": "adaptive-near-light-neutral",
+    "split": "validation",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "adaptive-near-dark-Highlights2012--50",
+    "caseStatus": "v1-registered",
+    "changedPixels": 261952,
+    "historicalRole": "validation",
+    "keys": [
+      "Highlights2012"
+    ],
+    "kind": "single",
+    "max": 36521,
+    "p95": 36130,
+    "p99": 36387,
+    "pack": "previous/packs/light-context-v1.zip",
+    "parameterValue": -50,
+    "parent": "adaptive-near-dark-neutral",
+    "pixels": 262144,
+    "response": "pixel-change",
+    "source": "adaptive-near-dark-neutral",
+    "split": "validation",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "adaptive-near-light-Highlights2012--50",
+    "caseStatus": "v1-registered",
+    "changedPixels": 261920,
+    "historicalRole": "validation",
+    "keys": [
+      "Highlights2012"
+    ],
+    "kind": "single",
+    "max": 22674,
+    "p95": 21323,
+    "p99": 22283,
+    "pack": "previous/packs/light-context-v1.zip",
+    "parameterValue": -50,
+    "parent": "adaptive-near-light-neutral",
+    "pixels": 262144,
+    "response": "pixel-change",
+    "source": "adaptive-near-light-neutral",
+    "split": "validation",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "adaptive-near-dark-Whites2012-25",
+    "caseStatus": "v1-registered",
+    "changedPixels": 145952,
+    "historicalRole": "validation",
+    "keys": [
+      "Whites2012"
+    ],
+    "kind": "single",
+    "max": 1989,
+    "p95": 1367,
+    "p99": 1939,
+    "pack": "previous/packs/light-context-v1.zip",
+    "parameterValue": 25,
+    "parent": "adaptive-near-dark-neutral",
+    "pixels": 262144,
+    "response": "pixel-change",
+    "source": "adaptive-near-dark-neutral",
+    "split": "validation",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "adaptive-near-light-Whites2012-25",
+    "caseStatus": "v1-registered",
+    "changedPixels": 145952,
+    "historicalRole": "validation",
+    "keys": [
+      "Whites2012"
+    ],
+    "kind": "single",
+    "max": 1989,
+    "p95": 1367,
+    "p99": 1939,
+    "pack": "previous/packs/light-context-v1.zip",
+    "parameterValue": 25,
+    "parent": "adaptive-near-light-neutral",
+    "pixels": 262144,
+    "response": "pixel-change",
+    "source": "adaptive-near-light-neutral",
+    "split": "validation",
+    "unit": "16-bit ProPhoto RGB code value"
+  }
+]

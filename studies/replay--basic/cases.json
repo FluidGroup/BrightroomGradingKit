@@ -1,0 +1,353 @@
+{
+  "cases": [
+    {
+      "group": "basic",
+      "id": "v2-chart-Blacks2012-11",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Blacks2012": 11
+      },
+      "role": "calibration",
+      "settings": "assets/142be9fcf946475d857288166f1b33e027bc18f6912699e32f0b37ca77c6fa27.xmp",
+      "settingsSHA256": "142be9fcf946475d857288166f1b33e027bc18f6912699e32f0b37ca77c6fa27",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "basic",
+      "id": "v2-chart-Blacks2012-50",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Blacks2012": 50
+      },
+      "role": "calibration",
+      "settings": "assets/ccce787720ac7d7a0e48e4bada976b159c21dcefa5e1e757ef2bcbf0a3557d54.xmp",
+      "settingsSHA256": "ccce787720ac7d7a0e48e4bada976b159c21dcefa5e1e757ef2bcbf0a3557d54",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "basic",
+      "id": "v2-chart-Blacks2012-m50",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Blacks2012": -50
+      },
+      "role": "calibration",
+      "settings": "assets/ff9d0047db474fb8b59c048aabe5a8668d79dd3c72ca848a446375b97c8045cb.xmp",
+      "settingsSHA256": "ff9d0047db474fb8b59c048aabe5a8668d79dd3c72ca848a446375b97c8045cb",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "basic",
+      "id": "v2-chart-Contrast2012-100",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Contrast2012": 100
+      },
+      "role": "calibration",
+      "settings": "assets/75491981620583f9f9fa09f8d47af4219a8f09e69a968fe752c7543d341f3489.xmp",
+      "settingsSHA256": "75491981620583f9f9fa09f8d47af4219a8f09e69a968fe752c7543d341f3489",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "basic",
+      "id": "v2-chart-Contrast2012-50",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Contrast2012": 50
+      },
+      "role": "calibration",
+      "settings": "assets/7724b7886b7322efa93c6203f01587a44bbc8f80900eb1d974284e9137850386.xmp",
+      "settingsSHA256": "7724b7886b7322efa93c6203f01587a44bbc8f80900eb1d974284e9137850386",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "basic",
+      "id": "v2-chart-Contrast2012-m100",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Contrast2012": -100
+      },
+      "role": "calibration",
+      "settings": "assets/6e8e93b9e5f7899c18fe8fc101b3041dac2e0a54f4beb4ea937bee3dadcfdee6.xmp",
+      "settingsSHA256": "6e8e93b9e5f7899c18fe8fc101b3041dac2e0a54f4beb4ea937bee3dadcfdee6",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "basic",
+      "id": "v2-chart-Contrast2012-m50",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Contrast2012": -50
+      },
+      "role": "calibration",
+      "settings": "assets/e19bc6575f3a84bd77aafca5f44f66c1e76a2d9058e235a79a03e6abe33fa7f0.xmp",
+      "settingsSHA256": "e19bc6575f3a84bd77aafca5f44f66c1e76a2d9058e235a79a03e6abe33fa7f0",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "basic",
+      "id": "v2-chart-Exposure2012-1",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Exposure2012": 1
+      },
+      "role": "calibration",
+      "settings": "assets/7a2f70ff0613a5755e2c35f99117e79d063f2382877f587dfb5bad286e755bb1.xmp",
+      "settingsSHA256": "7a2f70ff0613a5755e2c35f99117e79d063f2382877f587dfb5bad286e755bb1",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "basic",
+      "id": "v2-chart-Exposure2012-2",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Exposure2012": 2
+      },
+      "role": "calibration",
+      "settings": "assets/dc2e16d185a8a438203438159ef7e89266ebb4a9fa08c07d0f15a8efb4cfc6c4.xmp",
+      "settingsSHA256": "dc2e16d185a8a438203438159ef7e89266ebb4a9fa08c07d0f15a8efb4cfc6c4",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "basic",
+      "id": "v2-chart-Exposure2012-m1",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Exposure2012": -1
+      },
+      "role": "calibration",
+      "settings": "assets/b3b5c17941f9687812d80e909b0f18a0d9987ce48521b38c29712ab9bb86678a.xmp",
+      "settingsSHA256": "b3b5c17941f9687812d80e909b0f18a0d9987ce48521b38c29712ab9bb86678a",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "basic",
+      "id": "v2-chart-Exposure2012-m2",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Exposure2012": -2
+      },
+      "role": "calibration",
+      "settings": "assets/db78957cffb71d73db178d27ffa74b236d039f55f6d3ab0cde88098d67046e69.xmp",
+      "settingsSHA256": "db78957cffb71d73db178d27ffa74b236d039f55f6d3ab0cde88098d67046e69",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "basic",
+      "id": "v2-chart-IncrementalTemperature-50",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "IncrementalTemperature": 50,
+        "WhiteBalance": "Custom"
+      },
+      "role": "calibration",
+      "settings": "assets/3bd551b7c4619fbe4b42a38f64030892ee19f112224e024ae26d8a8228d40d64.xmp",
+      "settingsSHA256": "3bd551b7c4619fbe4b42a38f64030892ee19f112224e024ae26d8a8228d40d64",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "basic",
+      "id": "v2-chart-IncrementalTemperature-m50",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "IncrementalTemperature": -50,
+        "WhiteBalance": "Custom"
+      },
+      "role": "calibration",
+      "settings": "assets/a0379f5aace06ee8a664dafbd2f5b88b90bbb04e029be300f1afb3a4fecd6d4f.xmp",
+      "settingsSHA256": "a0379f5aace06ee8a664dafbd2f5b88b90bbb04e029be300f1afb3a4fecd6d4f",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "basic",
+      "id": "v2-chart-IncrementalTint-50",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "IncrementalTint": 50,
+        "WhiteBalance": "Custom"
+      },
+      "role": "calibration",
+      "settings": "assets/a73fdfa836e00050ed26efa187a2c95b6a19f98d83ae5fdcdeb2a8553703b0ba.xmp",
+      "settingsSHA256": "a73fdfa836e00050ed26efa187a2c95b6a19f98d83ae5fdcdeb2a8553703b0ba",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "basic",
+      "id": "v2-chart-IncrementalTint-m50",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "IncrementalTint": -50,
+        "WhiteBalance": "Custom"
+      },
+      "role": "calibration",
+      "settings": "assets/e79dbcc4f7448f16aa23152e3ac4b12a988d87fd134c0cc90856ef3722f843f0.xmp",
+      "settingsSHA256": "e79dbcc4f7448f16aa23152e3ac4b12a988d87fd134c0cc90856ef3722f843f0",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "basic",
+      "id": "v2-chart-Saturation-5",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Saturation": 5
+      },
+      "role": "calibration",
+      "settings": "assets/6da253bf26cfb3d9fed393da3e98b1172d10e7ee4afe304f5775849e2b146d0d.xmp",
+      "settingsSHA256": "6da253bf26cfb3d9fed393da3e98b1172d10e7ee4afe304f5775849e2b146d0d",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "basic",
+      "id": "v2-chart-Saturation-50",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Saturation": 50
+      },
+      "role": "calibration",
+      "settings": "assets/cd8f4814e31c7e0a1085bb9624e28f99b455e89de13c8d3e1ad30a51a56e4099.xmp",
+      "settingsSHA256": "cd8f4814e31c7e0a1085bb9624e28f99b455e89de13c8d3e1ad30a51a56e4099",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "basic",
+      "id": "v2-chart-Saturation-m50",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Saturation": -50
+      },
+      "role": "calibration",
+      "settings": "assets/00ee6612c22d8c5f45c9143bb06d4dbbea858449728de564ff2ee40abd39e4cb.xmp",
+      "settingsSHA256": "00ee6612c22d8c5f45c9143bb06d4dbbea858449728de564ff2ee40abd39e4cb",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "basic",
+      "id": "v2-chart-Vibrance-100",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Vibrance": 100
+      },
+      "role": "calibration",
+      "settings": "assets/c8394d6bb5d7b6bac6fd0a5dacf3a559e853983854174314b236809bdbdf3916.xmp",
+      "settingsSHA256": "c8394d6bb5d7b6bac6fd0a5dacf3a559e853983854174314b236809bdbdf3916",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "basic",
+      "id": "v2-chart-Vibrance-50",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Vibrance": 50
+      },
+      "role": "calibration",
+      "settings": "assets/47ffee0749b90d1e4697fd22481b14881275a04be97b94f4680a325321f8bd38.xmp",
+      "settingsSHA256": "47ffee0749b90d1e4697fd22481b14881275a04be97b94f4680a325321f8bd38",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "basic",
+      "id": "v2-chart-Vibrance-m100",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Vibrance": -100
+      },
+      "role": "calibration",
+      "settings": "assets/edc4b6e852ff043f2e48e38e4355704c9d1babda74fd24252d6a09589d7a00c7.xmp",
+      "settingsSHA256": "edc4b6e852ff043f2e48e38e4355704c9d1babda74fd24252d6a09589d7a00c7",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "basic",
+      "id": "v2-chart-Vibrance-m50",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Vibrance": -50
+      },
+      "role": "calibration",
+      "settings": "assets/3da89fdc6a0215768953a68a88cdb1caa763a9081741d71567c8b74953a5ea3f.xmp",
+      "settingsSHA256": "3da89fdc6a0215768953a68a88cdb1caa763a9081741d71567c8b74953a5ea3f",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "neutral",
+      "id": "v2-chart-neutral",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {},
+      "role": "control",
+      "settings": "assets/b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c.xmp",
+      "settingsSHA256": "b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    }
+  ],
+  "packVersion": 1,
+  "registrationSHA256": "9184dcb9d65bbd4fd066bfbebe42f4832e4a566da6d43606158ed61591d236bc"
+}

@@ -1,0 +1,255 @@
+{
+  "cases": [
+    {
+      "group": "neutral",
+      "id": "v2-chart-neutral",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {},
+      "role": "control",
+      "settings": "assets/b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c.xmp",
+      "settingsSHA256": "b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "sdr-rendition",
+      "id": "v2x-chart-hdr-sdr",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "HDREditMode": 1
+      },
+      "role": "calibration",
+      "settings": "assets/997bc98dc4ccea71040720b49ab4006922201383c52e822c6af30110ad4a0b0b.xmp",
+      "settingsSHA256": "997bc98dc4ccea71040720b49ab4006922201383c52e822c6af30110ad4a0b0b",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "repeated-neutral",
+      "id": "v2x-chart-neutral",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {},
+      "role": "control",
+      "settings": "assets/b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c.xmp",
+      "settingsSHA256": "b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "sdr-rendition",
+      "id": "v2x-chart-sdr-HDRMaxValue-2",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "HDREditMode": 1,
+        "HDRMaxValue": 2
+      },
+      "role": "calibration",
+      "settings": "assets/15afaffc8c6a1a47d508db9849f3bf544714332ae3ce24c968179cbddd78e0e6.xmp",
+      "settingsSHA256": "15afaffc8c6a1a47d508db9849f3bf544714332ae3ce24c968179cbddd78e0e6",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "sdr-rendition",
+      "id": "v2x-chart-sdr-SDRBlend-30",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "HDREditMode": 1,
+        "SDRBlend": 30
+      },
+      "role": "calibration",
+      "settings": "assets/4e1666364cb8af7ed23b3399cc0cb13390ffb1cf6878b6815ae331a6d36edeb6.xmp",
+      "settingsSHA256": "4e1666364cb8af7ed23b3399cc0cb13390ffb1cf6878b6815ae331a6d36edeb6",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "sdr-rendition",
+      "id": "v2x-chart-sdr-SDRBrightness--35",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "HDREditMode": 1,
+        "SDRBrightness": -35
+      },
+      "role": "calibration",
+      "settings": "assets/6893f80f5c34bc49751ca6b3ed5a2dad8ddaf1b55e2fb9b167418c16233ef34c.xmp",
+      "settingsSHA256": "6893f80f5c34bc49751ca6b3ed5a2dad8ddaf1b55e2fb9b167418c16233ef34c",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "sdr-rendition",
+      "id": "v2x-chart-sdr-SDRBrightness-35",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "HDREditMode": 1,
+        "SDRBrightness": 35
+      },
+      "role": "calibration",
+      "settings": "assets/0548e5ac049ecf8e098987f9a1d0761d926344fb562410f85c8c02496cd15f7e.xmp",
+      "settingsSHA256": "0548e5ac049ecf8e098987f9a1d0761d926344fb562410f85c8c02496cd15f7e",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "sdr-rendition",
+      "id": "v2x-chart-sdr-SDRClarity-40",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "HDREditMode": 1,
+        "SDRClarity": 40
+      },
+      "role": "calibration",
+      "settings": "assets/6a30a2b2783f52b95e71ff47e97d1c2091afbcac439c11b8db025aa63d0609f4.xmp",
+      "settingsSHA256": "6a30a2b2783f52b95e71ff47e97d1c2091afbcac439c11b8db025aa63d0609f4",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "sdr-rendition",
+      "id": "v2x-chart-sdr-SDRContrast--40",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "HDREditMode": 1,
+        "SDRContrast": -40
+      },
+      "role": "calibration",
+      "settings": "assets/bbc81f52180237c8e76f38261066c6f27cb548a829557fc3ccc79a4185661ab9.xmp",
+      "settingsSHA256": "bbc81f52180237c8e76f38261066c6f27cb548a829557fc3ccc79a4185661ab9",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "sdr-rendition",
+      "id": "v2x-chart-sdr-SDRContrast-40",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "HDREditMode": 1,
+        "SDRContrast": 40
+      },
+      "role": "calibration",
+      "settings": "assets/eb67fb920df901d540e8ccbfe820fc001195ff58f6317d13765a686a2df69409.xmp",
+      "settingsSHA256": "eb67fb920df901d540e8ccbfe820fc001195ff58f6317d13765a686a2df69409",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "sdr-rendition",
+      "id": "v2x-chart-sdr-SDRHighlights--50",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "HDREditMode": 1,
+        "SDRHighlights": -50
+      },
+      "role": "calibration",
+      "settings": "assets/f393a5c9a32cf8f1dd3c75fb3f22816f736d2b8a1dd2f4614f9437ba705b99ca.xmp",
+      "settingsSHA256": "f393a5c9a32cf8f1dd3c75fb3f22816f736d2b8a1dd2f4614f9437ba705b99ca",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "sdr-rendition",
+      "id": "v2x-chart-sdr-SDRHighlights-50",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "HDREditMode": 1,
+        "SDRHighlights": 50
+      },
+      "role": "calibration",
+      "settings": "assets/d12818b97589e30240f523bcf668c8e58fd0f19801747c5eaafc04009bb189a5.xmp",
+      "settingsSHA256": "d12818b97589e30240f523bcf668c8e58fd0f19801747c5eaafc04009bb189a5",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "sdr-rendition",
+      "id": "v2x-chart-sdr-SDRShadows--50",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "HDREditMode": 1,
+        "SDRShadows": -50
+      },
+      "role": "calibration",
+      "settings": "assets/1c5e1c6e48accc9adb16ec7a6042ee1e7153cb1895edbd8fde2245f4759b729f.xmp",
+      "settingsSHA256": "1c5e1c6e48accc9adb16ec7a6042ee1e7153cb1895edbd8fde2245f4759b729f",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "sdr-rendition",
+      "id": "v2x-chart-sdr-SDRShadows-50",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "HDREditMode": 1,
+        "SDRShadows": 50
+      },
+      "role": "calibration",
+      "settings": "assets/36727dca99726dd8d0eed075427a216c1a0bdaf96a87bdd0bf6e1bfd0fcda14e.xmp",
+      "settingsSHA256": "36727dca99726dd8d0eed075427a216c1a0bdaf96a87bdd0bf6e1bfd0fcda14e",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "sdr-rendition",
+      "id": "v2x-chart-sdr-SDRWhites--40",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "HDREditMode": 1,
+        "SDRWhites": -40
+      },
+      "role": "calibration",
+      "settings": "assets/1691959503707957fc2f4646a7474d59fe9cc02621101d625307113a609e3ae4.xmp",
+      "settingsSHA256": "1691959503707957fc2f4646a7474d59fe9cc02621101d625307113a609e3ae4",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "sdr-rendition",
+      "id": "v2x-chart-sdr-SDRWhites-40",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "HDREditMode": 1,
+        "SDRWhites": 40
+      },
+      "role": "calibration",
+      "settings": "assets/9ecb8e29bbb343a13cb329547ce148a7f34e1263e8c16cdd34fd3204a5325736.xmp",
+      "settingsSHA256": "9ecb8e29bbb343a13cb329547ce148a7f34e1263e8c16cdd34fd3204a5325736",
+      "sourceID": "rgb-chart",
+      "split": "calibration"
+    }
+  ],
+  "packVersion": 1,
+  "registrationSHA256": "9184dcb9d65bbd4fd066bfbebe42f4832e4a566da6d43606158ed61591d236bc"
+}

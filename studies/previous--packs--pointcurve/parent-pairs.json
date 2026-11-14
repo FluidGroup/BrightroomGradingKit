@@ -1,0 +1,42 @@
+[
+  {
+    "case": "prophoto-curve-mid-up-refine0",
+    "caseStatus": "v1-registered",
+    "changedPixels": 130296,
+    "keys": [
+      "CurveRefineSaturation"
+    ],
+    "kind": "single",
+    "max": 8101,
+    "p95": 4247,
+    "p99": 5585,
+    "pack": "previous/packs/pointcurve.zip",
+    "parameterValue": "0",
+    "parent": "prophoto-curve-mid-up-refine100",
+    "pixels": 262144,
+    "response": "pixel-change",
+    "source": "prophoto-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "prophoto-curve-mid-up-refine50",
+    "caseStatus": "v1-registered",
+    "changedPixels": 130144,
+    "keys": [
+      "CurveRefineSaturation"
+    ],
+    "kind": "single",
+    "max": 3979,
+    "p95": 2179,
+    "p99": 2857,
+    "pack": "previous/packs/pointcurve.zip",
+    "parameterValue": "50",
+    "parent": "prophoto-curve-mid-up-refine100",
+    "pixels": 262144,
+    "response": "pixel-change",
+    "source": "prophoto-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  }
+]

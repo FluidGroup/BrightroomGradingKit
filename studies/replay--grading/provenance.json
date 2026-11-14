@@ -1,0 +1,8 @@
+{
+  "archive": "replay/grading.zip",
+  "archiveSHA256": "704cdb8957627caba09cfaaf7a76f97b64d2f335422bfd90cd11c7fd3f58e146",
+  "originalCasesSHA256": "49b921adb59e35144febc85950f337a36b2b8f8dbd6a980e3ee7d9f9fa2dfcf8",
+  "originalReferencesSHA256": "544f4b2c7b7a5f193e53c307bc7f26da5711f8a061085f58c22965c3d30acae4",
+  "selection": "kind=chart",
+  "upstreamRegistrationSHA256": "9184dcb9d65bbd4fd066bfbebe42f4832e4a566da6d43606158ed61591d236bc"
+}

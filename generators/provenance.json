@@ -1,0 +1,26 @@
+[
+  {
+    "path": "generators/context-inputs.swift",
+    "upstreamPath": "Tools/LightroomComparison/Light/context-inputs.swift",
+    "commit": "041bcbcf54dfe582d34c3479fb2d3afe23ba3f32",
+    "sha256": "13cb3e444c4efb8aab785930f48a3cc49f44d8030efc162922e395d323634191"
+  },
+  {
+    "path": "generators/adaptive-inputs.swift",
+    "upstreamPath": "Tools/LightroomComparison/Light/adaptive-inputs.swift",
+    "commit": "041bcbcf54dfe582d34c3479fb2d3afe23ba3f32",
+    "sha256": "0eb4de57a0363b7c4a87f184237bb71cfc6666954829f0f67a89a75248b412f0"
+  },
+  {
+    "path": "generators/calibration-inputs.swift",
+    "upstreamPath": "Tools/LightroomComparison/Light/calibration-inputs.swift",
+    "commit": "041bcbcf54dfe582d34c3479fb2d3afe23ba3f32",
+    "sha256": "ce8b158e8cfcee4aa53635b499c451f83f26ff420e5a5902259fb7cde275f36c"
+  },
+  {
+    "path": "generators/frequency-chart.swift",
+    "upstreamPath": "Tools/LightroomComparison/Texture/frequency-chart.swift",
+    "commit": "041bcbcf54dfe582d34c3479fb2d3afe23ba3f32",
+    "sha256": "d5b04ae0e541ea310886b503309f57c661d6be371edf93e45246f885dd716139"
+  }
+]

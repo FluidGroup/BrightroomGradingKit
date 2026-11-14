@@ -1,0 +1,183 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="XMP Core 6.0.0">
+   <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+      <rdf:Description rdf:about=""
+            xmlns:xmp="http://ns.adobe.com/xap/1.0/"
+            xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+            xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/"
+            xmlns:stRef="http://ns.adobe.com/xap/1.0/sType/ResourceRef#"
+            xmlns:stEvt="http://ns.adobe.com/xap/1.0/sType/ResourceEvent#"
+            xmlns:exif="http://ns.adobe.com/exif/1.0/"
+            xmlns:tiff="http://ns.adobe.com/tiff/1.0/"
+            xmlns:dc="http://purl.org/dc/elements/1.1/"
+            xmlns:xmpDM="http://ns.adobe.com/xmp/1.0/DynamicMedia/">
+         <xmp:MetadataDate>2026-11-14T02:52:32+09:00</xmp:MetadataDate>
+         <xmp:CreatorTool>Adobe Photoshop Lightroom Classic 15.6 (Macintosh)</xmp:CreatorTool>
+         <xmp:ModifyDate>2026-11-14T02:52:32+09:00</xmp:ModifyDate>
+         <crs:ColorVariance>
+            <rdf:Seq>
+               <rdf:li>-50.000000</rdf:li>
+            </rdf:Seq>
+         </crs:ColorVariance>
+         <crs:LuminanceAdjustmentOrange>0</crs:LuminanceAdjustmentOrange>
+         <crs:OverrideLookVignette>False</crs:OverrideLookVignette>
+         <crs:GreenHue>0</crs:GreenHue>
+         <crs:HasSettings>True</crs:HasSettings>
+         <crs:Clarity>0</crs:Clarity>
+         <crs:PerspectiveY>0.00</crs:PerspectiveY>
+         <crs:Contrast>+60</crs:Contrast>
+         <crs:ToneCurveBlue>
+            <rdf:Seq>
+               <rdf:li>0, 0</rdf:li>
+               <rdf:li>255, 255</rdf:li>
+            </rdf:Seq>
+         </crs:ToneCurveBlue>
+         <crs:DefringePurpleHueHi>70</crs:DefringePurpleHueHi>
+         <crs:SaturationAdjustmentOrange>0</crs:SaturationAdjustmentOrange>
+         <crs:ParametricShadowSplit>25</crs:ParametricShadowSplit>
+         <crs:SaturationAdjustmentYellow>0</crs:SaturationAdjustmentYellow>
+         <crs:LensManualDistortionAmount>0</crs:LensManualDistortionAmount>
+         <crs:BlueSaturation>0</crs:BlueSaturation>
+         <crs:CropConstrainToWarp>0</crs:CropConstrainToWarp>
+         <crs:CropAngle>0</crs:CropAngle>
+         <crs:FillLight>0</crs:FillLight>
+         <crs:SplitToningBalance>0</crs:SplitToningBalance>
+         <crs:ToneCurveGreen>
+            <rdf:Seq>
+               <rdf:li>0, 0</rdf:li>
+               <rdf:li>255, 255</rdf:li>
+            </rdf:Seq>
+         </crs:ToneCurveGreen>
+         <crs:LuminanceSmoothing>0</crs:LuminanceSmoothing>
+         <crs:ToneCurve>
+            <rdf:Seq>
+               <rdf:li>0, 0</rdf:li>
+               <rdf:li>255, 255</rdf:li>
+            </rdf:Seq>
+         </crs:ToneCurve>
+         <crs:PointColors>
+            <rdf:Seq>
+               <rdf:li>-1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000</rdf:li>
+            </rdf:Seq>
+         </crs:PointColors>
+         <crs:RedHue>0</crs:RedHue>
+         <crs:DefringeGreenAmount>0</crs:DefringeGreenAmount>
+         <crs:HueAdjustmentRed>0</crs:HueAdjustmentRed>
+         <crs:DefringeGreenHueLo>40</crs:DefringeGreenHueLo>
+         <crs:ShadowTint>0</crs:ShadowTint>
+         <crs:IncrementalTint>0</crs:IncrementalTint>
+         <crs:PerspectiveX>0.00</crs:PerspectiveX>
+         <crs:SaturationAdjustmentMagenta>0</crs:SaturationAdjustmentMagenta>
+         <crs:HueAdjustmentGreen>0</crs:HueAdjustmentGreen>
+         <crs:DefringeGreenHueHi>60</crs:DefringeGreenHueHi>
+         <crs:LuminanceAdjustmentGreen>0</crs:LuminanceAdjustmentGreen>
+         <crs:ParametricMidtoneSplit>50</crs:ParametricMidtoneSplit>
+         <crs:LensProfileEnable>0</crs:LensProfileEnable>
+         <crs:CropTop>0</crs:CropTop>
+         <crs:LuminanceAdjustmentAqua>0</crs:LuminanceAdjustmentAqua>
+         <crs:CropLeft>0</crs:CropLeft>
+         <crs:PerspectiveVertical>0</crs:PerspectiveVertical>
+         <crs:CropRight>1</crs:CropRight>
+         <crs:SplitToningHighlightSaturation>0</crs:SplitToningHighlightSaturation>
+         <crs:Brightness>0</crs:Brightness>
+         <crs:Version>18.7</crs:Version>
+         <crs:HueAdjustmentYellow>0</crs:HueAdjustmentYellow>
+         <crs:WhiteBalance>As Shot</crs:WhiteBalance>
+         <crs:IncrementalTemperature>0</crs:IncrementalTemperature>
+         <crs:PerspectiveUpright>0</crs:PerspectiveUpright>
+         <crs:CropConstrainToUnitSquare>1</crs:CropConstrainToUnitSquare>
+         <crs:CameraProfile>Embedded</crs:CameraProfile>
+         <crs:PerspectiveAspect>0</crs:PerspectiveAspect>
+         <crs:RedSaturation>0</crs:RedSaturation>
+         <crs:LuminanceAdjustmentMagenta>0</crs:LuminanceAdjustmentMagenta>
+         <crs:AutoLateralCA>0</crs:AutoLateralCA>
+         <crs:Sharpness>0</crs:Sharpness>
+         <crs:SaturationAdjustmentAqua>0</crs:SaturationAdjustmentAqua>
+         <crs:HighlightRecovery>0</crs:HighlightRecovery>
+         <crs:SplitToningHighlightHue>0</crs:SplitToningHighlightHue>
+         <crs:GreenSaturation>0</crs:GreenSaturation>
+         <crs:HueAdjustmentBlue>0</crs:HueAdjustmentBlue>
+         <crs:HueAdjustmentOrange>0</crs:HueAdjustmentOrange>
+         <crs:SplitToningShadowSaturation>0</crs:SplitToningShadowSaturation>
+         <crs:ParametricDarks>0</crs:ParametricDarks>
+         <crs:HueAdjustmentPurple>0</crs:HueAdjustmentPurple>
+         <crs:PerspectiveRotate>0.0</crs:PerspectiveRotate>
+         <crs:ParametricShadows>0</crs:ParametricShadows>
+         <crs:PerspectiveHorizontal>0</crs:PerspectiveHorizontal>
+         <crs:AlreadyApplied>True</crs:AlreadyApplied>
+         <crs:PerspectiveScale>100</crs:PerspectiveScale>
+         <crs:SaturationAdjustmentPurple>0</crs:SaturationAdjustmentPurple>
+         <crs:LuminanceAdjustmentRed>0</crs:LuminanceAdjustmentRed>
+         <crs:RawFileName>v2s-chart-legacy-Contrast60.tiff</crs:RawFileName>
+         <crs:PostCropVignetteAmount>0</crs:PostCropVignetteAmount>
+         <crs:ParametricLights>0</crs:ParametricLights>
+         <crs:ParametricHighlights>0</crs:ParametricHighlights>
+         <crs:LuminanceAdjustmentYellow>0</crs:LuminanceAdjustmentYellow>
+         <crs:VignetteAmount>0</crs:VignetteAmount>
+         <crs:HueAdjustmentMagenta>0</crs:HueAdjustmentMagenta>
+         <crs:ToneCurveRed>
+            <rdf:Seq>
+               <rdf:li>0, 0</rdf:li>
+               <rdf:li>255, 255</rdf:li>
+            </rdf:Seq>
+         </crs:ToneCurveRed>
+         <crs:CropBottom>1</crs:CropBottom>
+         <crs:GrainAmount>0</crs:GrainAmount>
+         <crs:GrainSize>42</crs:GrainSize>
+         <crs:GrainFrequency>70</crs:GrainFrequency>
+         <crs:Exposure>0.00</crs:Exposure>
+         <crs:DefringePurpleHueLo>30</crs:DefringePurpleHueLo>
+         <crs:ParametricHighlightSplit>75</crs:ParametricHighlightSplit>
+         <crs:SaturationAdjustmentBlue>0</crs:SaturationAdjustmentBlue>
+         <crs:ColorNoiseReduction>0</crs:ColorNoiseReduction>
+         <crs:ConvertToGrayscale>False</crs:ConvertToGrayscale>
+         <crs:SplitToningShadowHue>0</crs:SplitToningShadowHue>
+         <crs:DefringePurpleAmount>0</crs:DefringePurpleAmount>
+         <crs:Vibrance>0</crs:Vibrance>
+         <crs:Saturation>0</crs:Saturation>
+         <crs:HasCrop>False</crs:HasCrop>
+         <crs:SaturationAdjustmentGreen>0</crs:SaturationAdjustmentGreen>
+         <crs:BlueHue>0</crs:BlueHue>
+         <crs:HueAdjustmentAqua>0</crs:HueAdjustmentAqua>
+         <crs:SaturationAdjustmentRed>0</crs:SaturationAdjustmentRed>
+         <crs:Shadows>0</crs:Shadows>
+         <crs:ProcessVersion>5.7</crs:ProcessVersion>
+         <crs:LuminanceAdjustmentPurple>0</crs:LuminanceAdjustmentPurple>
+         <crs:LuminanceAdjustmentBlue>0</crs:LuminanceAdjustmentBlue>
+         <crs:ToneCurveName>Linear</crs:ToneCurveName>
+         <crs:CameraProfileDigest>594D92DCABEEABABE349C650F31FA89C</crs:CameraProfileDigest>
+         <xmpMM:PreservedFileName>v2s-chart-legacy-Contrast60.tiff</xmpMM:PreservedFileName>
+         <xmpMM:DerivedFrom rdf:parseType="Resource">
+            <stRef:originalDocumentID>BA4A758B6C63858DC88D101061AF1C34</stRef:originalDocumentID>
+            <stRef:documentID>BA4A758B6C63858DC88D101061AF1C34</stRef:documentID>
+         </xmpMM:DerivedFrom>
+         <xmpMM:OriginalDocumentID>BA4A758B6C63858DC88D101061AF1C34</xmpMM:OriginalDocumentID>
+         <xmpMM:InstanceID>xmp.iid:e4aa6a16-5558-4888-989d-e578bb23ff93</xmpMM:InstanceID>
+         <xmpMM:DocumentID>xmp.did:e4aa6a16-5558-4888-989d-e578bb23ff93</xmpMM:DocumentID>
+         <xmpMM:History>
+            <rdf:Seq>
+               <rdf:li rdf:parseType="Resource">
+                  <stEvt:action>derived</stEvt:action>
+                  <stEvt:parameters>saved to new location</stEvt:parameters>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <stEvt:softwareAgent>Adobe Photoshop Lightroom Classic 15.6 (Macintosh)</stEvt:softwareAgent>
+                  <stEvt:changed>/</stEvt:changed>
+                  <stEvt:when>2026-11-14T02:52:32+09:00</stEvt:when>
+                  <stEvt:instanceID>xmp.iid:e4aa6a16-5558-4888-989d-e578bb23ff93</stEvt:instanceID>
+                  <stEvt:action>saved</stEvt:action>
+               </rdf:li>
+            </rdf:Seq>
+         </xmpMM:History>
+         <exif:ExifVersion>0231</exif:ExifVersion>
+         <exif:ColorSpace>65535</exif:ColorSpace>
+         <exif:OffsetTime>+09:00</exif:OffsetTime>
+         <tiff:Compression>1</tiff:Compression>
+         <tiff:PhotometricInterpretation>2</tiff:PhotometricInterpretation>
+         <tiff:ResolutionUnit>2</tiff:ResolutionUnit>
+         <tiff:YResolution>240/1</tiff:YResolution>
+         <tiff:XResolution>240/1</tiff:XResolution>
+         <dc:format>image/tiff</dc:format>
+         <xmpDM:pick>0</xmpDM:pick>
+      </rdf:Description>
+   </rdf:RDF>
+</x:xmpmeta>

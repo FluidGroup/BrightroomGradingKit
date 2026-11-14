@@ -1,0 +1,8 @@
+{
+  "archive": "replay/optics.zip",
+  "archiveSHA256": "cdf68711d0567f56d6843d46d0b4ac78911fe2618288b4b9a063e44ad470ddbf",
+  "originalCasesSHA256": "91d3acccc99cf4bff78746c843a4c71d2dbbf0c2d2505fbddc598ac873318d8b",
+  "originalReferencesSHA256": "6d994aa68ecf8f93c471e76909564a20846ed52d23e456c64f6fb9006bde8384",
+  "selection": "kind=chart",
+  "upstreamRegistrationSHA256": "9184dcb9d65bbd4fd066bfbebe42f4832e4a566da6d43606158ed61591d236bc"
+}

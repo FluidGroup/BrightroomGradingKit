@@ -1,0 +1,538 @@
+[
+  {
+    "case": "v2-chart-PostCropVignetteAmount-m60",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 259866,
+    "keys": [
+      "PostCropVignetteAmount"
+    ],
+    "max": 39303,
+    "p95": 31824,
+    "p99": 36413,
+    "parent": "v2-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "PostCropVignetteAmount": [
+        "0",
+        "-60"
+      ],
+      "PostCropVignetteFeather": [
+        null,
+        "50"
+      ],
+      "PostCropVignetteHighlightContrast": [
+        null,
+        "0"
+      ],
+      "PostCropVignetteMidpoint": [
+        null,
+        "50"
+      ],
+      "PostCropVignetteRoundness": [
+        null,
+        "0"
+      ],
+      "PostCropVignetteStyle": [
+        null,
+        "1"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-PostCropVignetteAmount-m2",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 254388,
+    "keys": [
+      "PostCropVignetteAmount"
+    ],
+    "max": 1050,
+    "p95": 757,
+    "p99": 890,
+    "parent": "v2-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "PostCropVignetteAmount": [
+        "0",
+        "-2"
+      ],
+      "PostCropVignetteFeather": [
+        null,
+        "50"
+      ],
+      "PostCropVignetteHighlightContrast": [
+        null,
+        "0"
+      ],
+      "PostCropVignetteMidpoint": [
+        null,
+        "50"
+      ],
+      "PostCropVignetteRoundness": [
+        null,
+        "0"
+      ],
+      "PostCropVignetteStyle": [
+        null,
+        "1"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-PostCropVignetteAmount-50",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 254858,
+    "keys": [
+      "PostCropVignetteAmount"
+    ],
+    "max": 42398,
+    "p95": 22855,
+    "p99": 34812,
+    "parent": "v2-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "PostCropVignetteAmount": [
+        "0",
+        "50"
+      ],
+      "PostCropVignetteFeather": [
+        null,
+        "50"
+      ],
+      "PostCropVignetteMidpoint": [
+        null,
+        "50"
+      ],
+      "PostCropVignetteRoundness": [
+        null,
+        "0"
+      ],
+      "PostCropVignetteStyle": [
+        null,
+        "1"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-PostCropVignetteAmount-m60-PostCropVignetteStyle-2",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 0,
+    "keys": [
+      "PostCropVignetteStyle"
+    ],
+    "max": 0,
+    "p95": 0,
+    "p99": 0,
+    "parent": "v2-chart-PostCropVignetteAmount-m60",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "PostCropVignetteStyle": [
+        "1",
+        "2"
+      ]
+    },
+    "response": "same-pixels",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-PostCropVignetteAmount-m60-PostCropVignetteMidpoint-10",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 261399,
+    "keys": [
+      "PostCropVignetteMidpoint"
+    ],
+    "max": 20596,
+    "p95": 18719,
+    "p99": 19798,
+    "parent": "v2-chart-PostCropVignetteAmount-m60",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "PostCropVignetteMidpoint": [
+        "50",
+        "10"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-PostCropVignetteAmount-m60-PostCropVignetteMidpoint-90",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 259703,
+    "keys": [
+      "PostCropVignetteMidpoint"
+    ],
+    "max": 26830,
+    "p95": 23594,
+    "p99": 25672,
+    "parent": "v2-chart-PostCropVignetteAmount-m60",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "PostCropVignetteMidpoint": [
+        "50",
+        "90"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-PostCropVignetteAmount-m60-PostCropVignetteFeather-0",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 259473,
+    "keys": [
+      "PostCropVignetteFeather"
+    ],
+    "max": 19352,
+    "p95": 15206,
+    "p99": 17627,
+    "parent": "v2-chart-PostCropVignetteAmount-m60",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "PostCropVignetteFeather": [
+        "50",
+        "0"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-PostCropVignetteAmount-m60-PostCropVignetteFeather-100",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 259635,
+    "keys": [
+      "PostCropVignetteFeather"
+    ],
+    "max": 11517,
+    "p95": 9987,
+    "p99": 11025,
+    "parent": "v2-chart-PostCropVignetteAmount-m60",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "PostCropVignetteFeather": [
+        "50",
+        "100"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-PostCropVignetteAmount-m60-PostCropVignetteRoundness-m75",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 257968,
+    "keys": [
+      "PostCropVignetteRoundness"
+    ],
+    "max": 22351,
+    "p95": 16581,
+    "p99": 20663,
+    "parent": "v2-chart-PostCropVignetteAmount-m60",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "PostCropVignetteRoundness": [
+        "0",
+        "-75"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-PostCropVignetteAmount-m60-PostCropVignetteRoundness-75",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 258731,
+    "keys": [
+      "PostCropVignetteRoundness"
+    ],
+    "max": 24533,
+    "p95": 18655,
+    "p99": 22324,
+    "parent": "v2-chart-PostCropVignetteAmount-m60",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "PostCropVignetteRoundness": [
+        "0",
+        "75"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-PostCropVignetteAmount-m60-PostCropVignetteHighlightContrast-75",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 144493,
+    "keys": [
+      "PostCropVignetteHighlightContrast"
+    ],
+    "max": 34505,
+    "p95": 17786,
+    "p99": 27126,
+    "parent": "v2-chart-PostCropVignetteAmount-m60",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "PostCropVignetteHighlightContrast": [
+        "0",
+        "75"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-GrainAmount-20",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 261781,
+    "keys": [
+      "GrainAmount"
+    ],
+    "max": 9529,
+    "p95": 3884,
+    "p99": 5187,
+    "parent": "v2-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrainAmount": [
+        "0",
+        "20"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-GrainAmount-50",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 261987,
+    "keys": [
+      "GrainAmount"
+    ],
+    "max": 21861,
+    "p95": 9557,
+    "p99": 12723,
+    "parent": "v2-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrainAmount": [
+        "0",
+        "50"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-GrainAmount-100",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 262023,
+    "keys": [
+      "GrainAmount"
+    ],
+    "max": 42512,
+    "p95": 18655,
+    "p99": 24690,
+    "parent": "v2-chart-neutral",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrainAmount": [
+        "0",
+        "100"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-GrainAmount-20-GrainSize-10",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 260286,
+    "keys": [
+      "GrainSize"
+    ],
+    "max": 1306,
+    "p95": 466,
+    "p99": 624,
+    "parent": "v2-chart-GrainAmount-20",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrainSize": [
+        "42",
+        "10"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-GrainAmount-20-GrainSize-65",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 260226,
+    "keys": [
+      "GrainSize"
+    ],
+    "max": 979,
+    "p95": 342,
+    "p99": 457,
+    "parent": "v2-chart-GrainAmount-20",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrainSize": [
+        "42",
+        "65"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-GrainAmount-20-GrainSize-90",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 261034,
+    "keys": [
+      "GrainSize"
+    ],
+    "max": 1957,
+    "p95": 704,
+    "p99": 942,
+    "parent": "v2-chart-GrainAmount-20",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrainSize": [
+        "42",
+        "90"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-GrainAmount-20-GrainFrequency-10",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 261315,
+    "keys": [
+      "GrainFrequency"
+    ],
+    "max": 12992,
+    "p95": 5357,
+    "p99": 7111,
+    "parent": "v2-chart-GrainAmount-20",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrainFrequency": [
+        "70",
+        "10"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-GrainAmount-20-GrainFrequency-50",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 261088,
+    "keys": [
+      "GrainFrequency"
+    ],
+    "max": 4735,
+    "p95": 1799,
+    "p99": 2392,
+    "parent": "v2-chart-GrainAmount-20",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrainFrequency": [
+        "70",
+        "50"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  },
+  {
+    "case": "v2-chart-GrainAmount-20-GrainFrequency-90",
+    "caseStatus": "authored-target-confirmed",
+    "changedPixels": 261204,
+    "keys": [
+      "GrainFrequency"
+    ],
+    "max": 4643,
+    "p95": 1801,
+    "p99": 2397,
+    "parent": "v2-chart-GrainAmount-20",
+    "parentStatus": "authored-target-confirmed",
+    "pixels": 262144,
+    "resolvedRootChanges": {
+      "GrainFrequency": [
+        "70",
+        "90"
+      ]
+    },
+    "response": "pixel-change",
+    "source": "rgb-chart",
+    "split": "calibration",
+    "unit": "16-bit ProPhoto RGB code value"
+  }
+]

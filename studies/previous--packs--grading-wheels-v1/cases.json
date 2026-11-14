@@ -1,0 +1,77 @@
+{
+  "cases": [
+    {
+      "group": "grading",
+      "id": "grading-heldout-combined-0",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "ColorGradeBlending": "50",
+        "ColorGradeGlobalHue": "310",
+        "ColorGradeGlobalLum": "3",
+        "ColorGradeGlobalSat": "9",
+        "ColorGradeHighlightLum": "-17",
+        "ColorGradeMidtoneHue": "37",
+        "ColorGradeMidtoneLum": "-8",
+        "ColorGradeMidtoneSat": "22",
+        "ColorGradeShadowLum": "12",
+        "SplitToningBalance": "0",
+        "SplitToningHighlightHue": "52",
+        "SplitToningHighlightSaturation": "44",
+        "SplitToningShadowHue": "225",
+        "SplitToningShadowSaturation": "35"
+      },
+      "role": "validation",
+      "settings": "assets/55e3955996c24c3b792cc639797468346d3fa5cb702e94fb97b1dfb96b559c8a.xmp",
+      "settingsSHA256": "55e3955996c24c3b792cc639797468346d3fa5cb702e94fb97b1dfb96b559c8a"
+    },
+    {
+      "group": "grading",
+      "id": "grading-heldout-highlights-0",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "ColorGradeBlending": "50",
+        "ColorGradeHighlightLum": "0",
+        "SplitToningBalance": "0",
+        "SplitToningHighlightHue": "37",
+        "SplitToningHighlightSaturation": "33"
+      },
+      "role": "validation",
+      "settings": "assets/16f670341d152819335c178c0223c640b8a5e60cadee9f1751ef0809a7c40221.xmp",
+      "settingsSHA256": "16f670341d152819335c178c0223c640b8a5e60cadee9f1751ef0809a7c40221"
+    },
+    {
+      "group": "grading",
+      "id": "grading-heldout-shadows-0",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "ColorGradeBlending": "50",
+        "ColorGradeShadowLum": "0",
+        "SplitToningBalance": "0",
+        "SplitToningShadowHue": "37",
+        "SplitToningShadowSaturation": "33"
+      },
+      "role": "validation",
+      "settings": "assets/9ea65f9a4a050685c5cf433462b9cda4e33feaff347b49da84828ec659f9d50d.xmp",
+      "settingsSHA256": "9ea65f9a4a050685c5cf433462b9cda4e33feaff347b49da84828ec659f9d50d"
+    },
+    {
+      "group": "neutral",
+      "id": "grading-neutral",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {},
+      "role": "control",
+      "settings": "assets/8a24440e57e8fde5016028c6a0f3012e3e427155919b92fd487a84355b37828d.xmp",
+      "settingsSHA256": "8a24440e57e8fde5016028c6a0f3012e3e427155919b92fd487a84355b37828d"
+    }
+  ],
+  "packVersion": 1,
+  "registrationSHA256": "c7c91afba23f99090211c8b8cceb023fdff558143142b0d1bdf713d886fe767f"
+}

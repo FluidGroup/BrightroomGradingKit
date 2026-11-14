@@ -1,0 +1,106 @@
+{
+  "cases": [
+    {
+      "group": "light",
+      "id": "adaptive-near-dark-Highlights2012--50",
+      "input": "assets/44a36a4e584ead9f344396eda7890f48cb4e339a3c2b729677c257f34f9f7c5f.tif",
+      "inputSHA256": "44a36a4e584ead9f344396eda7890f48cb4e339a3c2b729677c257f34f9f7c5f",
+      "kind": "chart",
+      "parameters": {
+        "Highlights2012": -50
+      },
+      "role": "validation",
+      "settings": "assets/447b288d3c9a41c47fb97bd47cb3799214cce0a0dcbc1679e2d83d0dd71a72fa.xmp",
+      "settingsSHA256": "447b288d3c9a41c47fb97bd47cb3799214cce0a0dcbc1679e2d83d0dd71a72fa"
+    },
+    {
+      "group": "light",
+      "id": "adaptive-near-dark-Shadows2012-50",
+      "input": "assets/44a36a4e584ead9f344396eda7890f48cb4e339a3c2b729677c257f34f9f7c5f.tif",
+      "inputSHA256": "44a36a4e584ead9f344396eda7890f48cb4e339a3c2b729677c257f34f9f7c5f",
+      "kind": "chart",
+      "parameters": {
+        "Shadows2012": 50
+      },
+      "role": "validation",
+      "settings": "assets/2fafd1ab459cc6b8af7e93aaeefa2dd1f8cc4925f9ed8f0d722fd6dde48b9af5.xmp",
+      "settingsSHA256": "2fafd1ab459cc6b8af7e93aaeefa2dd1f8cc4925f9ed8f0d722fd6dde48b9af5"
+    },
+    {
+      "group": "light",
+      "id": "adaptive-near-dark-Whites2012-25",
+      "input": "assets/44a36a4e584ead9f344396eda7890f48cb4e339a3c2b729677c257f34f9f7c5f.tif",
+      "inputSHA256": "44a36a4e584ead9f344396eda7890f48cb4e339a3c2b729677c257f34f9f7c5f",
+      "kind": "chart",
+      "parameters": {
+        "Whites2012": 25
+      },
+      "role": "validation",
+      "settings": "assets/07c52e9b2d6f0e4fe5dbeef9db9e824b9618b45edbfed04fc2873d89e0d3a249.xmp",
+      "settingsSHA256": "07c52e9b2d6f0e4fe5dbeef9db9e824b9618b45edbfed04fc2873d89e0d3a249"
+    },
+    {
+      "group": "neutral",
+      "id": "adaptive-near-dark-neutral",
+      "input": "assets/44a36a4e584ead9f344396eda7890f48cb4e339a3c2b729677c257f34f9f7c5f.tif",
+      "inputSHA256": "44a36a4e584ead9f344396eda7890f48cb4e339a3c2b729677c257f34f9f7c5f",
+      "kind": "chart",
+      "parameters": {},
+      "role": "control",
+      "settings": "assets/8a24440e57e8fde5016028c6a0f3012e3e427155919b92fd487a84355b37828d.xmp",
+      "settingsSHA256": "8a24440e57e8fde5016028c6a0f3012e3e427155919b92fd487a84355b37828d"
+    },
+    {
+      "group": "light",
+      "id": "adaptive-near-light-Highlights2012--50",
+      "input": "assets/6c6e7c8940747225de4b88755e3ca8e32cd9dffa166cddee948c52f27e47dd0b.tif",
+      "inputSHA256": "6c6e7c8940747225de4b88755e3ca8e32cd9dffa166cddee948c52f27e47dd0b",
+      "kind": "chart",
+      "parameters": {
+        "Highlights2012": -50
+      },
+      "role": "validation",
+      "settings": "assets/447b288d3c9a41c47fb97bd47cb3799214cce0a0dcbc1679e2d83d0dd71a72fa.xmp",
+      "settingsSHA256": "447b288d3c9a41c47fb97bd47cb3799214cce0a0dcbc1679e2d83d0dd71a72fa"
+    },
+    {
+      "group": "light",
+      "id": "adaptive-near-light-Shadows2012-50",
+      "input": "assets/6c6e7c8940747225de4b88755e3ca8e32cd9dffa166cddee948c52f27e47dd0b.tif",
+      "inputSHA256": "6c6e7c8940747225de4b88755e3ca8e32cd9dffa166cddee948c52f27e47dd0b",
+      "kind": "chart",
+      "parameters": {
+        "Shadows2012": 50
+      },
+      "role": "validation",
+      "settings": "assets/2fafd1ab459cc6b8af7e93aaeefa2dd1f8cc4925f9ed8f0d722fd6dde48b9af5.xmp",
+      "settingsSHA256": "2fafd1ab459cc6b8af7e93aaeefa2dd1f8cc4925f9ed8f0d722fd6dde48b9af5"
+    },
+    {
+      "group": "light",
+      "id": "adaptive-near-light-Whites2012-25",
+      "input": "assets/6c6e7c8940747225de4b88755e3ca8e32cd9dffa166cddee948c52f27e47dd0b.tif",
+      "inputSHA256": "6c6e7c8940747225de4b88755e3ca8e32cd9dffa166cddee948c52f27e47dd0b",
+      "kind": "chart",
+      "parameters": {
+        "Whites2012": 25
+      },
+      "role": "validation",
+      "settings": "assets/07c52e9b2d6f0e4fe5dbeef9db9e824b9618b45edbfed04fc2873d89e0d3a249.xmp",
+      "settingsSHA256": "07c52e9b2d6f0e4fe5dbeef9db9e824b9618b45edbfed04fc2873d89e0d3a249"
+    },
+    {
+      "group": "neutral",
+      "id": "adaptive-near-light-neutral",
+      "input": "assets/6c6e7c8940747225de4b88755e3ca8e32cd9dffa166cddee948c52f27e47dd0b.tif",
+      "inputSHA256": "6c6e7c8940747225de4b88755e3ca8e32cd9dffa166cddee948c52f27e47dd0b",
+      "kind": "chart",
+      "parameters": {},
+      "role": "control",
+      "settings": "assets/8a24440e57e8fde5016028c6a0f3012e3e427155919b92fd487a84355b37828d.xmp",
+      "settingsSHA256": "8a24440e57e8fde5016028c6a0f3012e3e427155919b92fd487a84355b37828d"
+    }
+  ],
+  "packVersion": 1,
+  "registrationSHA256": "f9c9af79c93e77e0974686d98f962eb3b5aeadfdfe0706dc5609c025a8cbb73d"
+}

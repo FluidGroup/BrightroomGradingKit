@@ -1,0 +1,88 @@
+{
+  "cases": [
+    {
+      "group": "presence-dehaze",
+      "id": "atmosphere-chart-Dehaze--100",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Dehaze": -100
+      },
+      "role": "calibration",
+      "settings": "assets/a20d2f9a5fb8e9db77919f1640a5b86ba8a1f5e05c83879d9f2a7c40fb779310.xmp",
+      "settingsSHA256": "a20d2f9a5fb8e9db77919f1640a5b86ba8a1f5e05c83879d9f2a7c40fb779310",
+      "sourceID": "chart"
+    },
+    {
+      "group": "presence-dehaze",
+      "id": "atmosphere-chart-Dehaze--50",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Dehaze": -50
+      },
+      "role": "calibration",
+      "settings": "assets/baad4add304bc2d8dc4540541b83f369ec722cf9ab6d020aa046e6d09f861eed.xmp",
+      "settingsSHA256": "baad4add304bc2d8dc4540541b83f369ec722cf9ab6d020aa046e6d09f861eed",
+      "sourceID": "chart"
+    },
+    {
+      "group": "presence-dehaze",
+      "id": "atmosphere-chart-Dehaze-100",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Dehaze": 100
+      },
+      "role": "calibration",
+      "settings": "assets/2fb76b9cf121f54ceadee6bd011caba640a0d078c3f39e6b5529dde441fb1215.xmp",
+      "settingsSHA256": "2fb76b9cf121f54ceadee6bd011caba640a0d078c3f39e6b5529dde441fb1215",
+      "sourceID": "chart"
+    },
+    {
+      "group": "presence-dehaze",
+      "id": "atmosphere-chart-Dehaze-50",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Dehaze": 50
+      },
+      "role": "calibration",
+      "settings": "assets/242c5bbac1877206cc8a1572cbe3890e6e1abfef58ed39ceee859c10294e8555.xmp",
+      "settingsSHA256": "242c5bbac1877206cc8a1572cbe3890e6e1abfef58ed39ceee859c10294e8555",
+      "sourceID": "chart"
+    },
+    {
+      "group": "presence-dehaze",
+      "id": "atmosphere-chart-Dehaze-9",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Dehaze": 9
+      },
+      "role": "calibration",
+      "settings": "assets/530fd292211e7f5aad50e540b3eb9b8afb61be781903736ea641ac9c39b414bc.xmp",
+      "settingsSHA256": "530fd292211e7f5aad50e540b3eb9b8afb61be781903736ea641ac9c39b414bc",
+      "sourceID": "chart"
+    },
+    {
+      "group": "neutral",
+      "id": "atmosphere-chart-neutral",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {},
+      "role": "control",
+      "settings": "assets/b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c.xmp",
+      "settingsSHA256": "b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c",
+      "sourceID": "chart"
+    }
+  ],
+  "packVersion": 1,
+  "registrationSHA256": "c5defd178dd7467c5000b5114c5da05c945c72ddaeb849c6a13d79e81ecb6e0e"
+}

@@ -1,0 +1,8 @@
+{
+  "archive": "replay/interaction.zip",
+  "archiveSHA256": "2306afcf921cd91a79a3b0e67c15094250335f585e656051be86a1507c3ddaa4",
+  "originalCasesSHA256": "525cffff98b19fc81ec79ccf30a491d430f736c7638d113cd608a54c2703bd37",
+  "originalReferencesSHA256": "dca2ebf42d63ae213f232e9aaf4afec6d0b29dd16bd079ed68cfd4b4ec21fb96",
+  "selection": "kind=chart",
+  "upstreamRegistrationSHA256": "9184dcb9d65bbd4fd066bfbebe42f4832e4a566da6d43606158ed61591d236bc"
+}

@@ -1,0 +1,8 @@
+{
+  "archive": "replay/effects.zip",
+  "archiveSHA256": "62b8a8390d405531434fc2d595201265f497825d1ac7bae8de46805051ae10ca",
+  "originalCasesSHA256": "e78cecc23a782335c0d0068944b9fdb1c30269deeced9b9b07b89d569ccfd869",
+  "originalReferencesSHA256": "294243a571409488138a2e56ae5da04f7c7207ca8ed2f9d45726123a455286f9",
+  "selection": "kind=chart",
+  "upstreamRegistrationSHA256": "9184dcb9d65bbd4fd066bfbebe42f4832e4a566da6d43606158ed61591d236bc"
+}

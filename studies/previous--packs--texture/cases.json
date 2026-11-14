@@ -1,0 +1,196 @@
+{
+  "cases": [
+    {
+      "group": "presence-texture",
+      "id": "texture-chart-Texture--100",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Texture": -100
+      },
+      "role": "fit",
+      "settings": "assets/676c85651b8e12f96742865c46410ff2b5aec53f5a2238de5cb29a2e48ea5b0b.xmp",
+      "settingsSHA256": "676c85651b8e12f96742865c46410ff2b5aec53f5a2238de5cb29a2e48ea5b0b",
+      "sourceID": "chart"
+    },
+    {
+      "group": "presence-texture",
+      "id": "texture-chart-Texture--50",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Texture": -50
+      },
+      "role": "fit",
+      "settings": "assets/c9f5f568ce56fb84637cdf250b85e7256efa0d9180bb10029d3d0d7fd00dc87b.xmp",
+      "settingsSHA256": "c9f5f568ce56fb84637cdf250b85e7256efa0d9180bb10029d3d0d7fd00dc87b",
+      "sourceID": "chart"
+    },
+    {
+      "group": "presence-texture",
+      "id": "texture-chart-Texture-100",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Texture": 100
+      },
+      "role": "fit",
+      "settings": "assets/1d4bd5e451b9b21eec4e53633d52a2989e0bb446eb799de4eaecd813212fe1ec.xmp",
+      "settingsSHA256": "1d4bd5e451b9b21eec4e53633d52a2989e0bb446eb799de4eaecd813212fe1ec",
+      "sourceID": "chart"
+    },
+    {
+      "group": "presence-texture",
+      "id": "texture-chart-Texture-4",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Texture": 4
+      },
+      "role": "fit",
+      "settings": "assets/e67474a8330450211068314394b216b231ce2f14985710492dc7c7dbfce66086.xmp",
+      "settingsSHA256": "e67474a8330450211068314394b216b231ce2f14985710492dc7c7dbfce66086",
+      "sourceID": "chart"
+    },
+    {
+      "group": "presence-texture",
+      "id": "texture-chart-Texture-50",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {
+        "Texture": 50
+      },
+      "role": "fit",
+      "settings": "assets/9c2c3e3e9998ab36c39eae80d92289628df12594fcbdf5ae62e9e9897a0a7e54.xmp",
+      "settingsSHA256": "9c2c3e3e9998ab36c39eae80d92289628df12594fcbdf5ae62e9e9897a0a7e54",
+      "sourceID": "chart"
+    },
+    {
+      "group": "neutral",
+      "id": "texture-chart-neutral",
+      "input": "assets/d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee.tif",
+      "inputSHA256": "d39fa7ec5c84516fbb7241ae8214d4d3c13274769cac08b1cec36fc43a3febee",
+      "kind": "chart",
+      "parameters": {},
+      "role": "control",
+      "settings": "assets/b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c.xmp",
+      "settingsSHA256": "b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c",
+      "sourceID": "chart"
+    },
+    {
+      "group": "presence-texture",
+      "id": "texture-wave1536-Texture-50",
+      "input": "assets/c666a4d689117f24c0f9c37d58b9c64f1695ad2f6108fab3b6d6d0bb7b564550.tif",
+      "inputSHA256": "c666a4d689117f24c0f9c37d58b9c64f1695ad2f6108fab3b6d6d0bb7b564550",
+      "kind": "chart",
+      "parameters": {
+        "Texture": 50
+      },
+      "role": "evaluate",
+      "settings": "assets/9c2c3e3e9998ab36c39eae80d92289628df12594fcbdf5ae62e9e9897a0a7e54.xmp",
+      "settingsSHA256": "9c2c3e3e9998ab36c39eae80d92289628df12594fcbdf5ae62e9e9897a0a7e54",
+      "sourceID": "wave1536"
+    },
+    {
+      "group": "neutral",
+      "id": "texture-wave1536-neutral",
+      "input": "assets/c666a4d689117f24c0f9c37d58b9c64f1695ad2f6108fab3b6d6d0bb7b564550.tif",
+      "inputSHA256": "c666a4d689117f24c0f9c37d58b9c64f1695ad2f6108fab3b6d6d0bb7b564550",
+      "kind": "chart",
+      "parameters": {},
+      "role": "control",
+      "settings": "assets/b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c.xmp",
+      "settingsSHA256": "b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c",
+      "sourceID": "wave1536"
+    },
+    {
+      "group": "presence-texture",
+      "id": "texture-wave768-Texture--100",
+      "input": "assets/897514c88bb4a66edf9b7c686ac73514164d109e06eecc4022b1f23ecf9d1b1b.tif",
+      "inputSHA256": "897514c88bb4a66edf9b7c686ac73514164d109e06eecc4022b1f23ecf9d1b1b",
+      "kind": "chart",
+      "parameters": {
+        "Texture": -100
+      },
+      "role": "fit",
+      "settings": "assets/676c85651b8e12f96742865c46410ff2b5aec53f5a2238de5cb29a2e48ea5b0b.xmp",
+      "settingsSHA256": "676c85651b8e12f96742865c46410ff2b5aec53f5a2238de5cb29a2e48ea5b0b",
+      "sourceID": "wave768"
+    },
+    {
+      "group": "presence-texture",
+      "id": "texture-wave768-Texture--50",
+      "input": "assets/897514c88bb4a66edf9b7c686ac73514164d109e06eecc4022b1f23ecf9d1b1b.tif",
+      "inputSHA256": "897514c88bb4a66edf9b7c686ac73514164d109e06eecc4022b1f23ecf9d1b1b",
+      "kind": "chart",
+      "parameters": {
+        "Texture": -50
+      },
+      "role": "fit",
+      "settings": "assets/c9f5f568ce56fb84637cdf250b85e7256efa0d9180bb10029d3d0d7fd00dc87b.xmp",
+      "settingsSHA256": "c9f5f568ce56fb84637cdf250b85e7256efa0d9180bb10029d3d0d7fd00dc87b",
+      "sourceID": "wave768"
+    },
+    {
+      "group": "presence-texture",
+      "id": "texture-wave768-Texture-100",
+      "input": "assets/897514c88bb4a66edf9b7c686ac73514164d109e06eecc4022b1f23ecf9d1b1b.tif",
+      "inputSHA256": "897514c88bb4a66edf9b7c686ac73514164d109e06eecc4022b1f23ecf9d1b1b",
+      "kind": "chart",
+      "parameters": {
+        "Texture": 100
+      },
+      "role": "fit",
+      "settings": "assets/1d4bd5e451b9b21eec4e53633d52a2989e0bb446eb799de4eaecd813212fe1ec.xmp",
+      "settingsSHA256": "1d4bd5e451b9b21eec4e53633d52a2989e0bb446eb799de4eaecd813212fe1ec",
+      "sourceID": "wave768"
+    },
+    {
+      "group": "presence-texture",
+      "id": "texture-wave768-Texture-4",
+      "input": "assets/897514c88bb4a66edf9b7c686ac73514164d109e06eecc4022b1f23ecf9d1b1b.tif",
+      "inputSHA256": "897514c88bb4a66edf9b7c686ac73514164d109e06eecc4022b1f23ecf9d1b1b",
+      "kind": "chart",
+      "parameters": {
+        "Texture": 4
+      },
+      "role": "fit",
+      "settings": "assets/e67474a8330450211068314394b216b231ce2f14985710492dc7c7dbfce66086.xmp",
+      "settingsSHA256": "e67474a8330450211068314394b216b231ce2f14985710492dc7c7dbfce66086",
+      "sourceID": "wave768"
+    },
+    {
+      "group": "presence-texture",
+      "id": "texture-wave768-Texture-50",
+      "input": "assets/897514c88bb4a66edf9b7c686ac73514164d109e06eecc4022b1f23ecf9d1b1b.tif",
+      "inputSHA256": "897514c88bb4a66edf9b7c686ac73514164d109e06eecc4022b1f23ecf9d1b1b",
+      "kind": "chart",
+      "parameters": {
+        "Texture": 50
+      },
+      "role": "fit",
+      "settings": "assets/9c2c3e3e9998ab36c39eae80d92289628df12594fcbdf5ae62e9e9897a0a7e54.xmp",
+      "settingsSHA256": "9c2c3e3e9998ab36c39eae80d92289628df12594fcbdf5ae62e9e9897a0a7e54",
+      "sourceID": "wave768"
+    },
+    {
+      "group": "neutral",
+      "id": "texture-wave768-neutral",
+      "input": "assets/897514c88bb4a66edf9b7c686ac73514164d109e06eecc4022b1f23ecf9d1b1b.tif",
+      "inputSHA256": "897514c88bb4a66edf9b7c686ac73514164d109e06eecc4022b1f23ecf9d1b1b",
+      "kind": "chart",
+      "parameters": {},
+      "role": "control",
+      "settings": "assets/b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c.xmp",
+      "settingsSHA256": "b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c",
+      "sourceID": "wave768"
+    }
+  ],
+  "packVersion": 1,
+  "registrationSHA256": "4282a1b0e2c1bda981d198c2580936605aa13b84216ecec2a0cdcdc5f2f3077c"
+}

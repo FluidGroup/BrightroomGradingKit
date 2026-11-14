@@ -1,0 +1,207 @@
+{
+  "cases": [
+    {
+      "group": "optics",
+      "id": "v2-detail-DefringeGreenAmount-16",
+      "input": "assets/e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e.tif",
+      "inputSHA256": "e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e",
+      "kind": "chart",
+      "parameters": {
+        "DefringeGreenAmount": 16
+      },
+      "role": "calibration",
+      "settings": "assets/adb17257580a1247c09491c47733bd8c755958f2ce312d6c2dedf7b41e8084a5.xmp",
+      "settingsSHA256": "adb17257580a1247c09491c47733bd8c755958f2ce312d6c2dedf7b41e8084a5",
+      "sourceID": "detail-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "optics",
+      "id": "v2-detail-DefringeGreenAmount-8",
+      "input": "assets/e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e.tif",
+      "inputSHA256": "e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e",
+      "kind": "chart",
+      "parameters": {
+        "DefringeGreenAmount": 8
+      },
+      "role": "calibration",
+      "settings": "assets/a2ef06ac32ee6d7a8c2ea1bafa195ca3b6a6f2e18161b1d2746bdf3e20c224c4.xmp",
+      "settingsSHA256": "a2ef06ac32ee6d7a8c2ea1bafa195ca3b6a6f2e18161b1d2746bdf3e20c224c4",
+      "sourceID": "detail-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "optics",
+      "id": "v2-detail-DefringeGreenAmount-8-DefringeGreenHueHi-52",
+      "input": "assets/e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e.tif",
+      "inputSHA256": "e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e",
+      "kind": "chart",
+      "parameters": {
+        "DefringeGreenAmount": 8,
+        "DefringeGreenHueHi": 52
+      },
+      "role": "calibration",
+      "settings": "assets/62ab67aca70cab7c9aaca647da3665602de5d5f8fc60e9d2c8d0701e76838cac.xmp",
+      "settingsSHA256": "62ab67aca70cab7c9aaca647da3665602de5d5f8fc60e9d2c8d0701e76838cac",
+      "sourceID": "detail-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "optics",
+      "id": "v2-detail-DefringeGreenAmount-8-DefringeGreenHueHi-75",
+      "input": "assets/e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e.tif",
+      "inputSHA256": "e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e",
+      "kind": "chart",
+      "parameters": {
+        "DefringeGreenAmount": 8,
+        "DefringeGreenHueHi": 75
+      },
+      "role": "calibration",
+      "settings": "assets/8fec9774808848c6eafa2cfc0c16f17f7f7162591a4ed878ae232edd33c489f6.xmp",
+      "settingsSHA256": "8fec9774808848c6eafa2cfc0c16f17f7f7162591a4ed878ae232edd33c489f6",
+      "sourceID": "detail-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "optics",
+      "id": "v2-detail-DefringeGreenAmount-8-DefringeGreenHueLo-25",
+      "input": "assets/e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e.tif",
+      "inputSHA256": "e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e",
+      "kind": "chart",
+      "parameters": {
+        "DefringeGreenAmount": 8,
+        "DefringeGreenHueLo": 25
+      },
+      "role": "calibration",
+      "settings": "assets/df01cb6b9f0eeeacd2c618beeb074df9277c9d6eafb673c3899fc20e70fd535b.xmp",
+      "settingsSHA256": "df01cb6b9f0eeeacd2c618beeb074df9277c9d6eafb673c3899fc20e70fd535b",
+      "sourceID": "detail-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "optics",
+      "id": "v2-detail-DefringeGreenAmount-8-DefringeGreenHueLo-48",
+      "input": "assets/e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e.tif",
+      "inputSHA256": "e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e",
+      "kind": "chart",
+      "parameters": {
+        "DefringeGreenAmount": 8,
+        "DefringeGreenHueLo": 48
+      },
+      "role": "calibration",
+      "settings": "assets/44aca290d15a3fb9b817afd3a793d46318fcecfe64a9a8256f06b8b0ec5e13bb.xmp",
+      "settingsSHA256": "44aca290d15a3fb9b817afd3a793d46318fcecfe64a9a8256f06b8b0ec5e13bb",
+      "sourceID": "detail-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "optics",
+      "id": "v2-detail-DefringePurpleAmount-16",
+      "input": "assets/e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e.tif",
+      "inputSHA256": "e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e",
+      "kind": "chart",
+      "parameters": {
+        "DefringePurpleAmount": 16
+      },
+      "role": "calibration",
+      "settings": "assets/e1af38b19e326ef1a0233300a0512bd29abb4b011f4eff5367eb9039a929b669.xmp",
+      "settingsSHA256": "e1af38b19e326ef1a0233300a0512bd29abb4b011f4eff5367eb9039a929b669",
+      "sourceID": "detail-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "optics",
+      "id": "v2-detail-DefringePurpleAmount-8",
+      "input": "assets/e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e.tif",
+      "inputSHA256": "e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e",
+      "kind": "chart",
+      "parameters": {
+        "DefringePurpleAmount": 8
+      },
+      "role": "calibration",
+      "settings": "assets/4fa1a4874899b6d34f174c5a3bfe63aa0557869119c01c837a8e80689f9007fc.xmp",
+      "settingsSHA256": "4fa1a4874899b6d34f174c5a3bfe63aa0557869119c01c837a8e80689f9007fc",
+      "sourceID": "detail-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "optics",
+      "id": "v2-detail-DefringePurpleAmount-8-DefringePurpleHueHi-62",
+      "input": "assets/e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e.tif",
+      "inputSHA256": "e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e",
+      "kind": "chart",
+      "parameters": {
+        "DefringePurpleAmount": 8,
+        "DefringePurpleHueHi": 62
+      },
+      "role": "calibration",
+      "settings": "assets/acacc93923d7637350c0561ec665009fcfc7af23ada1f082d12a9b4048eed830.xmp",
+      "settingsSHA256": "acacc93923d7637350c0561ec665009fcfc7af23ada1f082d12a9b4048eed830",
+      "sourceID": "detail-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "optics",
+      "id": "v2-detail-DefringePurpleAmount-8-DefringePurpleHueHi-85",
+      "input": "assets/e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e.tif",
+      "inputSHA256": "e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e",
+      "kind": "chart",
+      "parameters": {
+        "DefringePurpleAmount": 8,
+        "DefringePurpleHueHi": 85
+      },
+      "role": "calibration",
+      "settings": "assets/1ade14f60004e4d883ca7d15e51b682f72c5d70d8ec714d60b45c37719366710.xmp",
+      "settingsSHA256": "1ade14f60004e4d883ca7d15e51b682f72c5d70d8ec714d60b45c37719366710",
+      "sourceID": "detail-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "optics",
+      "id": "v2-detail-DefringePurpleAmount-8-DefringePurpleHueLo-15",
+      "input": "assets/e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e.tif",
+      "inputSHA256": "e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e",
+      "kind": "chart",
+      "parameters": {
+        "DefringePurpleAmount": 8,
+        "DefringePurpleHueLo": 15
+      },
+      "role": "calibration",
+      "settings": "assets/c0de3b80759fc0cb5204ad54ce7965eaa027994c9ebde5f98a3a08401f371268.xmp",
+      "settingsSHA256": "c0de3b80759fc0cb5204ad54ce7965eaa027994c9ebde5f98a3a08401f371268",
+      "sourceID": "detail-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "optics",
+      "id": "v2-detail-DefringePurpleAmount-8-DefringePurpleHueLo-38",
+      "input": "assets/e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e.tif",
+      "inputSHA256": "e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e",
+      "kind": "chart",
+      "parameters": {
+        "DefringePurpleAmount": 8,
+        "DefringePurpleHueLo": 38
+      },
+      "role": "calibration",
+      "settings": "assets/3fa7ece7a2fd1b5b88568b2d2cc5107cbc9b8ee62fcebeb9782437f666440031.xmp",
+      "settingsSHA256": "3fa7ece7a2fd1b5b88568b2d2cc5107cbc9b8ee62fcebeb9782437f666440031",
+      "sourceID": "detail-chart",
+      "split": "calibration"
+    },
+    {
+      "group": "neutral",
+      "id": "v2-detail-neutral",
+      "input": "assets/e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e.tif",
+      "inputSHA256": "e37c8721f350144c4952d15f10bdf4030a139323890c566f21b36359101cac9e",
+      "kind": "chart",
+      "parameters": {},
+      "role": "control",
+      "settings": "assets/b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c.xmp",
+      "settingsSHA256": "b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c",
+      "sourceID": "detail-chart",
+      "split": "calibration"
+    }
+  ],
+  "packVersion": 1,
+  "registrationSHA256": "9184dcb9d65bbd4fd066bfbebe42f4832e4a566da6d43606158ed61591d236bc"
+}

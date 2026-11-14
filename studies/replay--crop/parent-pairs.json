@@ -1,0 +1,168 @@
+[
+  {
+    "case": "v2x-chart-crop-CropTop",
+    "caseStatus": "authored-target-confirmed",
+    "keys": [
+      "CropTop"
+    ],
+    "parent": "v2x-chart-neutral",
+    "parentSize": [
+      1024,
+      256
+    ],
+    "parentStatus": "authored-target-confirmed",
+    "resolvedRootChanges": {
+      "CropTop": [
+        "0",
+        "0.14"
+      ],
+      "HasCrop": [
+        "false",
+        "true"
+      ]
+    },
+    "response": "dimension-change",
+    "size": [
+      1024,
+      220
+    ],
+    "source": "rgb-chart",
+    "split": "calibration"
+  },
+  {
+    "case": "v2x-chart-crop-CropLeft",
+    "caseStatus": "authored-target-confirmed",
+    "keys": [
+      "CropLeft"
+    ],
+    "parent": "v2x-chart-neutral",
+    "parentSize": [
+      1024,
+      256
+    ],
+    "parentStatus": "authored-target-confirmed",
+    "resolvedRootChanges": {
+      "CropLeft": [
+        "0",
+        "0.12"
+      ],
+      "HasCrop": [
+        "false",
+        "true"
+      ]
+    },
+    "response": "dimension-change",
+    "size": [
+      901,
+      256
+    ],
+    "source": "rgb-chart",
+    "split": "calibration"
+  },
+  {
+    "case": "v2x-chart-crop-CropBottom",
+    "caseStatus": "authored-target-confirmed",
+    "keys": [
+      "CropBottom"
+    ],
+    "parent": "v2x-chart-neutral",
+    "parentSize": [
+      1024,
+      256
+    ],
+    "parentStatus": "authored-target-confirmed",
+    "resolvedRootChanges": {
+      "CropBottom": [
+        "1",
+        "0.88"
+      ],
+      "HasCrop": [
+        "false",
+        "true"
+      ]
+    },
+    "response": "dimension-change",
+    "size": [
+      1024,
+      225
+    ],
+    "source": "rgb-chart",
+    "split": "calibration"
+  },
+  {
+    "case": "v2x-chart-crop-CropRight",
+    "caseStatus": "authored-target-confirmed",
+    "keys": [
+      "CropRight"
+    ],
+    "parent": "v2x-chart-neutral",
+    "parentSize": [
+      1024,
+      256
+    ],
+    "parentStatus": "authored-target-confirmed",
+    "resolvedRootChanges": {
+      "CropRight": [
+        "1",
+        "0.83"
+      ],
+      "HasCrop": [
+        "false",
+        "true"
+      ]
+    },
+    "response": "dimension-change",
+    "size": [
+      850,
+      256
+    ],
+    "source": "rgb-chart",
+    "split": "calibration"
+  },
+  {
+    "case": "v2x-chart-crop-CropAngle",
+    "caseStatus": "authored-target-confirmed",
+    "keys": [
+      "CropAngle"
+    ],
+    "parent": "v2x-chart-neutral",
+    "parentSize": [
+      1024,
+      256
+    ],
+    "parentStatus": "authored-target-confirmed",
+    "resolvedRootChanges": {
+      "CropAngle": [
+        "0",
+        "4"
+      ],
+      "CropBottom": [
+        "1",
+        "0.987776"
+      ],
+      "CropLeft": [
+        "0",
+        "0.012224"
+      ],
+      "CropRight": [
+        "1",
+        "0.987776"
+      ],
+      "CropTop": [
+        "0",
+        "0.012224"
+      ],
+      "HasCrop": [
+        "false",
+        "true"
+      ]
+    },
+    "response": "dimension-change",
+    "size": [
+      1014,
+      179
+    ],
+    "source": "rgb-chart",
+    "split": "calibration"
+  }
+]

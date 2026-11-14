@@ -1,0 +1,8 @@
+{
+  "archive": "replay/monochrome.zip",
+  "archiveSHA256": "66a36eb9a2c4b83df076e62576555354d6b8463bd74f37aa4d3f37f77aa490d9",
+  "originalCasesSHA256": "5f6d46a11a92c7374d14c8e0d7c26b0662e5762612f6787864546110dfaea54e",
+  "originalReferencesSHA256": "89f1bb7b4e03d4e760672c1ecd9b1f0152111e6e9658caee435ad8b55fddf938",
+  "selection": "kind=chart",
+  "upstreamRegistrationSHA256": "9184dcb9d65bbd4fd066bfbebe42f4832e4a566da6d43606158ed61591d236bc"
+}

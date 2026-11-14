@@ -1,0 +1,8 @@
+{
+  "archive": "previous/packs/light-context-v1.zip",
+  "archiveSHA256": "7d0b3a6cc76977929ca4be5bebd7ae8c55faa878de7b82107f2672993037ddff",
+  "originalCasesSHA256": "a512b23eb304c538ea03a076191b67b3ca80629c94c13a7c16657cdc6c34fdc8",
+  "originalReferencesSHA256": "963387f6bec4757d7145560bc9655551a6a09007471f985afa1ed3515c8e324f",
+  "selection": "kind=chart",
+  "upstreamRegistrationSHA256": "f9c9af79c93e77e0974686d98f962eb3b5aeadfdfe0706dc5609c025a8cbb73d"
+}

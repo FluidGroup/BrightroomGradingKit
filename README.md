@@ -17,6 +17,10 @@ Source: the extracted `lightroom-agent-v2` distribution, specifically chart case
 
 Case-level requested/resolved settings, output XMP and ICC remain available. The previous studies do not all have a detailed case audit; an empty audit does not mean that a case has been newly verified. Original roles/splits are preserved. Do not treat chart-only comparison as photographic validation, or as a reproduction of Adobe RAW development. Source versions vary by study; resolved settings and audit records are authoritative.
 
+## Coverage
+
+See [target coverage and acquisition plan](coverage-and-acquisition.md). The synthetic corpus supports starting comparisons, but does not cover every requested control/sign/strength or reproduce every historical calibration binary.
+
 ## Verify and replay
 
 ```sh

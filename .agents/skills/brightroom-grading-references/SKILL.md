@@ -7,6 +7,8 @@ description: Curate synthetic Lightroom reference data and compare Brightroom ad
 
 Work from the repository root. Read `README.md` for the dataset layout and replay commands. `catalog.json` identifies the included studies and every asset's size/hash. No Lightroom installation is needed to replay frozen exports; acquiring new exports does require Lightroom.
 
+For target coverage or a new acquisition, read `coverage-and-acquisition.md`. It lists the requested controls, observed gaps and proposed chart/export conditions. Reference availability is not proof that fitting and independent validation are complete.
+
 ## Select and verify
 
 - Run `python3 scripts/references.py verify` before using the references. An LFS pointer is not image data; if LFS is configured, fetch actual objects first.

@@ -5,8 +5,8 @@ Synthetic Lightroom reference data for measuring and developing Brightroom's ima
 ## Dataset
 
 - `assets/`: original TIFF, XMP and ICC bytes, deduplicated by SHA-256 filename.
-- `studies/`: 24 filtered studies, with cases, references, parent comparisons, audits and provenance.
-- `generators/`: four standalone spatial/frequency chart generators copied from the pinned Brightroom revision, with source hashes. They support new acquisitions; byte-identical reproduction of every historical input has not been established.
+- `studies/`: 24 historical studies and 2 new captures, with cases, references, parent comparisons, audits and provenance.
+- `generators/`: the new synthetic chart suite plus four historical spatial/frequency chart generators, with source hashes. They support new acquisitions; byte-identical reproduction of every historical input has not been established.
 - `catalog.json`: asset inventory, study selection and excluded replay packs.
 - `.agents/skills/brightroom-grading-references/SKILL.md`: reusable curation and comparison workflow.
 - `scripts/references.py`: Python 3.11+ importer, verifier and replay-directory materializer (standard library only).
@@ -19,7 +19,7 @@ Case-level requested/resolved settings, output XMP and ICC remain available. The
 
 ## Coverage
 
-See [target coverage and acquisition plan](coverage-and-acquisition.md). The synthetic corpus supports starting comparisons, but does not cover every requested control/sign/strength or reproduce every historical calibration binary.
+See [target coverage and acquisition plan](coverage-and-acquisition.md). The new capture covers all requested adjustment families, with calibration and validation conditions. Its finite sampling does not exhaust every strength/combination or reproduce every historical calibration binary.
 
 ## New acquisition
 
@@ -41,7 +41,7 @@ python3 Tools/LightroomComparison/A10/run.py /tmp/grading-basic \
   /tmp/grading-basic-run --scope all --paired-neutral --metrics-only
 ```
 
-Use fresh output paths. Some included controls are not supported by that adapter. Crop/geometry can change dimensions, masks need nested XMP interpretation, and grain needs statistical comparison. The dataset preserves those references without claiming runner support. No rendering comparison has been run as part of this import.
+Use fresh output paths. Some included controls are not supported by that adapter. Crop/geometry can change dimensions, masks need nested XMP interpretation, and grain needs statistical comparison. The dataset preserves those references without claiming runner support. A fresh-clone replay of the new neutral and Exposure +1 captures completed without invoking Lightroom; measurements and remaining mismatches are retained in `studies/gk3-sdr/offline-replay-validation.json`.
 
 To reproduce selection in a fresh data checkout:
 

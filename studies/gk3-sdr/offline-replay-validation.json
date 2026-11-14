@@ -1,0 +1,47 @@
+{
+  "sourceCorpusCommit": "89bd6ed",
+  "brightroomRevision": "041bcbcf54dfe582d34c3479fb2d3afe23ba3f32",
+  "method": "Fresh Git clone without acquisition workspace; verified all corpus hashes, materialized full study, rendered neutral and Exposure +1 with Brightroom. No Lightroom SDK/UI call in replay.",
+  "work": {
+    "renderedImages": 2,
+    "comparedImages": 2,
+    "comparedPixels": 524288,
+    "failures": 0
+  },
+  "units": "Float32 extended-linear Display-P3, white=1",
+  "compatibilityClaim": false,
+  "cases": [
+    {
+      "id": "gk3-rgb-fit-8297b3f17f17",
+      "mode": "adaptive",
+      "inputSHA256": "5c59e666245760e53393c067886ab8cf0dd970c0fa9d95611a78df796adcabc1",
+      "settingsSHA256": "b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c",
+      "referenceSHA256": "ff80c5f2b9d1104148b9336db50dc8e31d7b4adda863d0496b2dc401469d6fec",
+      "neutralID": null,
+      "absolutePixelMaxChannelError": {
+        "p50": 5.510728806257248e-05,
+        "p95": 0.00020813755691051483,
+        "p99": 0.0004480330098886043
+      },
+      "responsePixelMaxChannelError": null
+    },
+    {
+      "id": "gk3-rgb-fit-99182bde4d92",
+      "mode": "adaptive",
+      "inputSHA256": "5c59e666245760e53393c067886ab8cf0dd970c0fa9d95611a78df796adcabc1",
+      "settingsSHA256": "442f9f3ab246deeeb8ca1eede92e49acceb6a475c924377bfa8ab411690f9065",
+      "referenceSHA256": "b80f675af84175ba2837e9d593fc8e08b7311d3a8a263c9a98295fc508d695d2",
+      "neutralID": "gk3-rgb-fit-8297b3f17f17",
+      "absolutePixelMaxChannelError": {
+        "p50": 0.08487868309020996,
+        "p95": 0.3315531015396118,
+        "p99": 0.45910245180130005
+      },
+      "responsePixelMaxChannelError": {
+        "p50": 0.08484221994876862,
+        "p95": 0.33150601387023926,
+        "p99": 0.4592280387878418
+      }
+    }
+  ]
+}

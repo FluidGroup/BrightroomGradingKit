@@ -1,6 +1,7 @@
 {
   "cameraRawSettingsVersion": "19.0",
   "checks": {
+    "cleanCheckout": "Fresh Git clone without .tmp: all 1387 registrations/3616 asset hashes verified; full-study neutral/Exposure +1 rendered and compared without Lightroom calls",
     "historicalCorpusSHA256": "passed: full corpus, 3616 assets",
     "luaTemplateSyntax": "passed",
     "offlineComparator": "same image zero absolute error; study candidate/parent self-check passed",

@@ -1,0 +1,23 @@
+[
+  {
+    "path": "tools/embed-inputs.swift",
+    "upstreamRepository": "https://github.com/FluidGroup/Brightroom",
+    "upstreamCommit": "041bcbcf54dfe582d34c3479fb2d3afe23ba3f32",
+    "upstreamPath": "Tools/LightroomComparison/A10/embed-inputs.swift",
+    "sha256": "1162eb027cc324b45bb229793da48bb5328f96edd13951352661030ab13e0883"
+  },
+  {
+    "path": "tools/inspect.swift",
+    "upstreamRepository": "https://github.com/FluidGroup/Brightroom",
+    "upstreamCommit": "041bcbcf54dfe582d34c3479fb2d3afe23ba3f32",
+    "upstreamPath": "Tools/LightroomComparison/A10/inspect.swift",
+    "sha256": "89a348e8231e0ff52b008cb309d1ef309ba692e561447baacbbc1950871644d9"
+  },
+  {
+    "path": "tools/compare.swift",
+    "upstreamRepository": "https://github.com/FluidGroup/Brightroom",
+    "upstreamCommit": "041bcbcf54dfe582d34c3479fb2d3afe23ba3f32",
+    "upstreamPath": "Tools/LightroomComparison/compare.swift",
+    "sha256": "9190ffa17dd925af97633f9d618fe8c576e9b2d3506460a27e548227c7bcf3ce"
+  }
+]

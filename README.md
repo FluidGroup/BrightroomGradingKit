@@ -21,6 +21,12 @@ Case-level requested/resolved settings, output XMP and ICC remain available. The
 
 See [target coverage and acquisition plan](coverage-and-acquisition.md). The synthetic corpus supports starting comparisons, but does not cover every requested control/sign/strength or reproduce every historical calibration binary.
 
+## New acquisition
+
+[Acquisition instructions](acquisition/README.md) describe the new 920-condition, 15-source SDR plan and the 8-condition smoke job. Charts, metadata embedding, the SDK plugin, export audits and portable registration are prepared. **New Lightroom exports are still pending.** The original 459 registrations are unchanged. See `acquisition/validation.json` for preparation checks.
+
+`tools/compare.swift` and `scripts/compare-study.py` compare host-rendered candidates against frozen references without Lightroom. They currently require macOS/Xcode; no Linux renderer is claimed.
+
 ## Verify and replay
 
 ```sh

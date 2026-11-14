@@ -1,0 +1,95 @@
+import Foundation
+import ImageIO
+import UniformTypeIdentifiers
+
+let output = URL(fileURLWithPath: CommandLine.arguments[1], isDirectory: true)
+try FileManager.default.createDirectory(at: output, withIntermediateDirectories: false)
+let space = CGColorSpace(name: CGColorSpace.displayP3)!
+
+func write(_ name: String, _ width: Int, _ height: Int, _ sample: (Int, Int) -> [Double]) throws {
+  let url = output.appendingPathComponent(name + ".tif")
+  precondition(!FileManager.default.fileExists(atPath: url.path))
+  var pixels = [UInt16](repeating: 0, count: width * height * 3)
+  for y in 0..<height {
+    for x in 0..<width {
+      let rgb = sample(x, y)
+      for channel in 0..<3 {
+        pixels[(y * width + x) * 3 + channel] = UInt16((min(1, max(0, rgb[channel])) * 65535).rounded()).littleEndian
+      }
+    }
+  }
+  let data = pixels.withUnsafeBytes { Data($0) }
+  let bitmap = CGImage(
+    width: width,
+    height: height,
+    bitsPerComponent: 16,
+    bitsPerPixel: 48,
+    bytesPerRow: width * 6,
+    space: space,
+    bitmapInfo: .init(rawValue: CGImageAlphaInfo.none.rawValue).union(.byteOrder16Little),
+    provider: CGDataProvider(data: data as CFData)!,
+    decode: nil,
+    shouldInterpolate: false,
+    intent: .defaultIntent
+  )!
+  let writer = CGImageDestinationCreateWithURL(url as CFURL, UTType.tiff.identifier as CFString, 1, nil)!
+  CGImageDestinationAddImage(writer, bitmap, [kCGImagePropertyOrientation: 1] as CFDictionary)
+  precondition(CGImageDestinationFinalize(writer))
+}
+
+for validation in [false, true] {
+  try write(validation ? "rgb-validation" : "rgb-fit", 1024, 256) { x, y in
+    if y >= 128 {
+      let ramp = validation ? (Double(x) + 0.5) / 1024 : Double(x) / 1023
+      let band = (y - 128) / 16
+      if band == 0 { return [ramp, ramp, ramp] }
+      if band < 4 {
+        return (0..<3).map { $0 == band - 1 ? ramp : 0 }
+      }
+      let offsets = [0.03, -0.02, 0.01]
+      return (0..<3).map { ramp + offsets[($0 + band) % 3] * sin(.pi * ramp) }
+    }
+    let node = (x / 4) + y * 256
+    let indices = [node % 32, (node / 32) % 32, node / 1024]
+    return indices.map { validation ? (Double($0) + 0.5) / 32 : Double($0) / 31 }
+  }
+}
+try write("dark-colors", 512, 256) { x, y in
+  let level = pow(Double(x) / 511, 3)
+  let hue = Double(y) / 256 * 2 * .pi
+  return (0..<3).map { level * (0.8 + 0.2 * cos(hue + Double($0) * 2 * .pi / 3)) }
+}
+for (name, surround) in [("surround-dark", 0.03), ("surround-light", 0.97), ("surround-middle", 0.43)] {
+  try write(name, 512, 512) { x, y in
+    let level = (224..<288).contains(y) ? Double(x) / 511 : surround
+    return [level, level, level]
+  }
+}
+try write("surround-validation", 512, 512) { x, y in
+  let level = (208..<304).contains(y) ? Double(x) / 511 : (x < 256 ? 0.16 : 0.84)
+  return [level, level, level]
+}
+for validation in [false, true] {
+  let width = validation ? 960 : 768
+  let height = validation ? 640 : 512
+  let frequencies = validation ? [3.0, 5, 11, 19, 29, 43, 61, 89] : [1.0, 2, 4, 8, 16, 32, 64, 96]
+  try write(validation ? "frequency-validation" : "frequency-fit", width, height) { x, y in
+    let periodCount = frequencies[min(7, y * 8 / height)]
+    let level = x < width / 2 ? 0.22 : 0.72
+    let v = level + 0.15 * cos(2 * .pi * Double(x) / Double(width) * periodCount)
+    return [v, v, v]
+  }
+}
+for (name, width, height) in [("vignette-landscape", 768, 512), ("vignette-portrait", 512, 768), ("vignette-square", 512, 512)] {
+  try write(name, width, height) { x, y in
+    let bright = x > width * 3 / 4 && y < height / 4
+    return bright ? [0.98, 0.95, 0.88] : [0.55, 0.55, 0.55]
+  }
+}
+for (name, side) in [("grain-fit", 512), ("grain-validation", 1024)] {
+  try write(name, side, side) { x, y in
+    let levels = [0.03, 0.18, 0.5, 0.82, 0.97]
+    let level = y < side / 2 ? levels[min(4, x * 5 / side)] : Double(x) / Double(side - 1)
+    return [level, level, level]
+  }
+}

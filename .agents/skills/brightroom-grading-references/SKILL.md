@@ -22,6 +22,12 @@ Materialize a study into a new directory using `scripts/references.py materializ
 
 Geometry/crop cases can change dimensions; the existing SDR comparator rejects them. Nested mask XMP and other controls may be unsupported by the adapter. Classify unsupported cases explicitly rather than counting ignored parameters as successful reproductions. Grain needs statistical/frequency evaluation in addition to pixel errors.
 
+## Acquire new references
+
+Read `acquisition/README.md` before using the new 920-condition plan. Run the 8-condition smoke plugin and audit its exports before the full job. `scripts/acquire.py prepare` creates only a job and inputs; it does not execute Lightroom. `register` is the gate from an acquisition workspace to the portable corpus. Never report prepared cases as acquired outputs. When native app control is unavailable, hand off the concrete plugin/menu operation to the user, then inspect actual exports before proceeding.
+
+The installed Lightroom 16.0 differs from historical captures. Freeze Process Version explicitly and retain actual output version metadata. Grain repeat cases reuse the same imported catalog photo. A fresh run is required after a failed or previously imported job; never reset catalog settings to hide a stale capture.
+
 ## Extend the dataset
 
 `scripts/references.py import` accepts an extracted `lightroom-agent-v2` distribution and writes a fresh synthetic subset. It reads existing transport ZIPs but stores no archives. It selects only `kind=chart`, retains in-study parent pairs and audits, and copies only referenced content-addressed assets. Review the resulting scope before committing; original photos, DNGs, supplied photo presets and capture workspaces remain outside this dataset. Leave source files unchanged.

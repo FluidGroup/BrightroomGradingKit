@@ -32,7 +32,11 @@ The retained geometry study also has lens `VignetteAmount`/`VignetteMidpoint`. T
 
 The subset does not preserve every original training chart used to build the existing `.bin`/`.lzfse` resources. A portable comparison corpus and byte-identical regeneration of every existing calibration model are different deliverables. Do not claim the latter from this import.
 
-## Proposed acquisition (not yet exported)
+## Prepared acquisition (Lightroom exports pending)
+
+`acquisition/plan.json` now defines 920 conditions over 15 synthetic sources. The standalone generator, metadata-preserving copies, SDK export plugin, registration audit and offline comparator are ready. See `acquisition/README.md`. An 8-condition smoke job gates the full export. Existing coverage in the table above still describes only acquired historical data, not these prepared conditions.
+
+## Acquisition design
 
 1. **Freeze a common developed-RGB SDR baseline.** Select the installed Lightroom Classic/process version explicitly, tagged 16-bit input/output, fixed ICC and all non-target controls neutral, no resize/output sharpening. Re-export a small overlap with historical references to detect version drift. Do not silently mix capture versions.
 2. **Generate a reusable chart suite.** RGB lattice with dense neutral/low-chroma ramps; colored ramps; uniform planes; identical patches under dark/light surrounds; controlled histograms; edges and multiple spatial frequencies; vignette planes/highlight patterns with multiple aspect ratios. Use input generators and freeze their resulting bytes/hashes. Keep a separate held-out lattice, surrounds and frequencies.

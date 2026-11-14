@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "historicalCorpusSHA256": "passed: 1121 assets",
+    "luaTemplateSyntax": "passed",
+    "offlineComparator": "same image zero absolute error; study candidate/parent self-check passed",
+    "registrationTests": "3 passed: historical registration, substituted output rejection, changed plan rejection",
+    "swiftTools": "chart-suite, embed-inputs, inspect, compare compiled"
+  },
+  "grainRepeatMode": "same imported catalog photo, separate repeated export directories",
+  "newBrightroomCompatibilityMeasurement": false,
+  "newLightroomExportCount": 0,
+  "plannedCases": 920,
+  "smokeCases": 8,
+  "smokeUniqueImportedImages": 7,
+  "sources": 15,
+  "status": "prepared; Lightroom export pending"
+}

@@ -100,6 +100,14 @@ class RegistrationTests(unittest.TestCase):
     self.assertNotEqual(result.returncode, 0)
     self.assertIn('metadata hash differs', result.stderr)
 
+  def test_only_inactive_zero_vignette_highlights_may_be_omitted(self):
+    expected = {'PostCropVignetteAmount': '-50', 'PostCropVignetteStyle': '3', 'PostCropVignetteHighlightContrast': '0'}
+    actual = {'PostCropVignetteAmount': '-50', 'PostCropVignetteStyle': '3'}
+    self.assertFalse(acquire.mismatches(expected, actual))
+    self.assertIn('PostCropVignetteHighlightContrast', acquire.omitted_inactive_settings(expected, actual))
+    self.assertIn('PostCropVignetteHighlightContrast', acquire.mismatches(dict(expected, PostCropVignetteStyle='1'), dict(actual, PostCropVignetteStyle='1')))
+    self.assertIn('PostCropVignetteHighlightContrast', acquire.mismatches(dict(expected, PostCropVignetteHighlightContrast='75'), actual))
+
   def test_changed_plan_case_is_rejected_before_inspection(self):
     manifest = acquire.read(self.run/'cases.json')
     manifest['cases'][1]['parameters'] = {'Exposure2012': 2}

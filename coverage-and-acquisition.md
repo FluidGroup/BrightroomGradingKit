@@ -32,9 +32,9 @@ The retained geometry study also has lens `VignetteAmount`/`VignetteMidpoint`. T
 
 The subset does not preserve every original training chart used to build the existing `.bin`/`.lzfse` resources. A portable comparison corpus and byte-identical regeneration of every existing calibration model are different deliverables. Do not claim the latter from this import.
 
-## Prepared acquisition (Lightroom exports pending)
+## Acquired 2026-11-15
 
-`acquisition/plan.json` now defines 920 conditions over 15 synthetic sources. The standalone generator, metadata-preserving copies, SDK export plugin, registration audit and offline comparator are ready. See `acquisition/README.md`. An 8-condition smoke job gates the full export. Existing coverage in the table above still describes only acquired historical data, not these prepared conditions.
+`acquisition/plan.json` now defines 920 conditions over 15 synthetic sources. The 8-condition smoke capture and all 920 full conditions have been exported by Lightroom Classic 16.0, audited and registered as `gk3-smoke` and `gk3-sdr`. See `acquisition/README.md` for normalization records and `studies/gk3-sdr/target-coverage.json` for current per-target coverage. The table above describes the historical subset before this acquisition; it is retained as the basis for the new plan.
 
 ## Acquisition design
 
@@ -46,4 +46,4 @@ The subset does not preserve every original training chart used to build the exi
 6. **Curves and spatial effects.** Acquire master and each RGB channel separately before combined curves; regional controls with active curves while moving splits. Use spatial charts for Texture/Clarity/Dehaze, aspect ratios and bright regions for Vignette, repeated identical exports plus noise statistics/power spectra for Grain. Repeats measure export determinism rather than assuming an Adobe seed is controllable.
 7. **Register and audit exports.** Keep exact input, authored XMP, actual resolved output XMP, ICC, dimensions/depth, case/parent IDs, roles/splits and SHA-256. Check all non-target controls too. Keep rejected/normalized requests as diagnostics outside fitting data. Compare the exact same decoded input, not separate Adobe and Apple RAW development.
 
-Start with the existing corpus; new Lightroom exports should target measured gaps or residuals. No new Lightroom capture is part of this change. No photograph is required for this synthetic acquisition; a small optional private photo holdout can later assess real-image generalization.
+Start with the existing corpus; new Lightroom exports should target measured gaps or residuals. The new capture completes this finite plan, not every possible control combination. RAW Kelvin/tint, HDR, photographic generalization and additional crop/scale interactions remain separate follow-up scopes. No photograph is required for this synthetic acquisition; a small optional private photo holdout can later assess real-image generalization.

@@ -11,7 +11,7 @@ Synthetic Lightroom reference data for measuring and developing Brightroom's ima
 - `.agents/skills/brightroom-grading-references/SKILL.md`: reusable curation and comparison workflow.
 - `scripts/references.py`: Python 3.11+ importer, verifier and replay-directory materializer (standard library only).
 
-The initial import has 459 case registrations and 1,121 assets (1,001,916,359 bytes). Registrations can share a case or input across studies; they are not 459 independent experiments. The largest asset is 6,313,750 bytes. TIFFs are retained verbatim: recompression or regeneration would invalidate their registered hashes.
+The historical import has 459 case registrations and 1,121 assets (1,001,916,359 bytes). Registrations can share a case or input across studies; they are not 459 independent experiments. The largest asset is 6,313,750 bytes. TIFFs are retained verbatim: recompression or regeneration would invalidate their registered hashes.
 
 Source: the extracted `lightroom-agent-v2` distribution, specifically chart cases from `replay/` and `previous/packs/`. Companion diagnostics, photographs, RAW/HDR acquisitions, duplicate `postraw-v1` distribution and capture workspaces are outside this initial import. Historical `registrationSHA256` values belong to the upstream registrations; filtered manifest provenance records the original manifest and archive hashes. They are not checksums of our filtered documents.
 
@@ -23,7 +23,7 @@ See [target coverage and acquisition plan](coverage-and-acquisition.md). The syn
 
 ## New acquisition
 
-[Acquisition instructions](acquisition/README.md) describe the new 920-condition, 15-source SDR plan and the 8-condition smoke job. Charts, metadata embedding, the SDK plugin, export audits and portable registration are prepared. **The 8-condition smoke capture is registered; the full capture is in progress.** The original 459 registrations are unchanged. See `acquisition/validation.json` for preparation checks.
+[Acquisition instructions](acquisition/README.md) describe the new 920-condition, 15-source SDR plan and the 8-condition smoke job. Charts, metadata embedding, the SDK plugin, export audits and portable registration are prepared. **Both captures are acquired, audited and registered** as `gk3-smoke` and `gk3-sdr`. The new captures contain 928 registrations (920 distinct conditions). The complete corpus has 1,387 registrations, 3,616 assets and 2,670,794,791 bytes (about 2.49 GiB); its largest asset is about 6.02 MiB. The original 459 registrations are unchanged. See `acquisition/validation.json` for preparation checks.
 
 `tools/compare.swift` and `scripts/compare-study.py` compare host-rendered candidates against frozen references without Lightroom. They currently require macOS/Xcode; no Linux renderer is claimed.
 
@@ -54,6 +54,6 @@ The importer does not acquire new Adobe output or alter the source distribution.
 
 ## Storage and distribution
 
-All selected files are below GitHub's ordinary per-file limit (largest: about 6 MiB), so this initial snapshot uses ordinary Git and needs no LFS tooling. The corpus is approximately 956 MiB before Git compression; inspect `.git` size before pushing. A future corpus with frequent image replacement may justify LFS. Content-addressed names and immutable studies avoid repeatedly rewriting the same images. None of the corpus should be included in an application's runtime resources.
+All selected files are below GitHub's ordinary per-file limit (largest: about 6 MiB), so this initial snapshot uses ordinary Git and needs no LFS tooling. The historical import is approximately 956 MiB before Git compression; inspect `.git` size before pushing. A future corpus with frequent image replacement may justify LFS. Content-addressed names and immutable studies avoid repeatedly rewriting the same images. None of the corpus should be included in an application's runtime resources.
 
 The upstream photographs and presets are not part of this subset. No new license or redistribution rights are asserted by this import. The repository remains private.

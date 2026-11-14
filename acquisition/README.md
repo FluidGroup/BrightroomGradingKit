@@ -2,7 +2,7 @@
 
 `plan.json` defines 920 export conditions on 15 synthetic sources, including a historical input for version overlap. The generated suite is developed-RGB SDR, not camera RAW or HDR. Calibration and validation sources are separate. `make-plan.py` reproduces the plan; case IDs depend on source, parameters and repeat number. Inspect its conditions before changing them, and freeze the plan once capture starts.
 
-The **8-condition smoke capture has been exported and audited** in `studies/gk3-smoke`; the 920-condition full capture is in progress. The installed Lightroom Classic reported version 16.0 during preparation; historical references used 15.6. Process Version is explicitly requested as 15.4. Actual Camera Raw settings version is recorded from output metadata. Exported controls are audited rather than assuming the installed version behaves like the historical one.
+The **8-condition smoke capture has been exported and audited** in `studies/gk3-smoke`; the 920-condition full capture is registered in `studies/gk3-sdr`. Output metadata confirms Lightroom Classic 16.0 and Camera Raw settings version 19.0; historical references used 15.6. Process Version is explicitly requested as 15.4. Actual Camera Raw settings version is recorded from output metadata. Exported controls are audited rather than assuming the installed version behaves like the historical one.
 
 From the repository root, prepare each run into a fresh directory:
 
@@ -50,3 +50,11 @@ python3 scripts/compare-study.py STUDY /path/to/candidate-images .tmp/comparison
 ```
 
 The comparator reports absolute error and parent-relative response in Float32 extended-linear Display-P3. Missing candidates, missing parents and render failures are inconclusive and return a nonzero exit code. Grain requires additional distribution/frequency analysis; pixelwise error alone is insufficient. No compatibility threshold is assigned automatically.
+
+## Capture audit notes
+
+All 920 requested conditions were captured and registered. The full study has 694 calibration, 211 validation and 15 neutral/control cases. Target-by-target membership is in `studies/gk3-sdr/target-coverage.json`.
+
+Forty-two nonneutral Vignette exports omit the requested zero-valued Highlights control because Amount is positive or Style is Paint Overlay. The audit records `omittedInactiveSettings`; only a missing **zero** in these inactive contexts is accepted. Missing active values, changed values and missing nonzero requests still fail registration. This matches [Adobe's documented applicability](https://helpx.adobe.com/lightroom-classic/desktop/process-and-develop-photos/retouch-photos.html): Highlights applies only to negative Amount in Highlight/Color Priority styles. Three explicitly authored Highlights=75 probes in Paint Overlay retain the value but are marked `inactiveRequestedControls`; they must not be treated as evidence that this control affects Paint Overlay pixels.
+
+The first strict audit and every original export remain in the local acquisition workspace. Portable source bytes, requested/resolved settings, ICC and omission records are retained in the study. Brightroom's neutral and Exposure +1 replay completed with two renders/comparisons and zero processing failures; the measured Exposure mismatch is retained, not presented as compatibility.

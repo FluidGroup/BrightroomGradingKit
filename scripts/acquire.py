@@ -163,13 +163,24 @@ DEPENDENTS = {
 }
 
 
-def mismatches(expected, actual):
+def omitted_inactive_settings(expected, actual):
   inactive = set()
   for amount, dependent in DEPENDENTS.items():
     if expected.get(amount) == actual.get(amount) == '0':
       inactive.update(k for k in dependent if k not in actual)
   if expected.get('ToneCurvePV2012') == actual.get('ToneCurvePV2012') == IDENTITY and 'CurveRefineSaturation' not in actual:
     inactive.add('CurveRefineSaturation')
+  # Adobe limits vignette Highlights to negative Amount in styles 1/2.
+  # https://helpx.adobe.com/lightroom-classic/desktop/process-and-develop-photos/retouch-photos.html
+  highlight = 'PostCropVignetteHighlightContrast'
+  if highlight not in actual and expected.get(highlight) == '0':
+    if Decimal(expected.get('PostCropVignetteAmount', '0')) >= 0 or expected.get('PostCropVignetteStyle') == '3':
+      inactive.add(highlight)
+  return inactive
+
+
+def mismatches(expected, actual):
+  inactive = omitted_inactive_settings(expected, actual)
   return {k: [v, actual.get(k)] for k,v in expected.items()
           if k not in IGNORED | inactive and actual.get(k) != v}
 
@@ -227,7 +238,12 @@ def register(run, study):
     actual_by_id[identity] = actual
     delta = mismatches(expected, actual)
     creator = ET.fromstring(Path(row['metadata']).read_bytes()).find('.//{http://ns.adobe.com/xap/1.0/}CreatorTool')
-    audit[identity] = dict(creator=creator.text if creator is not None else None, status='authored-target-confirmed' if not delta else 'resolved-different',
+    inactive_requested = []
+    if 'PostCropVignetteHighlightContrast' in case['parameters']:
+      if Decimal(expected['PostCropVignetteAmount']) >= 0 or expected.get('PostCropVignetteStyle') == '3':
+        inactive_requested.append('PostCropVignetteHighlightContrast')
+    audit[identity] = dict(omittedInactiveSettings=sorted(omitted_inactive_settings(expected, actual)),
+                           inactiveRequestedControls=inactive_requested, creator=creator.text if creator is not None else None, status='authored-target-confirmed' if not delta else 'resolved-different',
                            requestedVsExported=delta, captureVersion=actual.get('Version'),
                            processVersion=actual.get('ProcessVersion'))
   # Every new control emitted by this Lightroom version must stay at its neutral value.

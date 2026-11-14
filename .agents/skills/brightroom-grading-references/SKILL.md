@@ -7,7 +7,7 @@ description: Curate synthetic Lightroom reference data and compare Brightroom ad
 
 Work from the repository root. Read `README.md` for the dataset layout and replay commands. `catalog.json` identifies the included studies and every asset's size/hash. No Lightroom installation is needed to replay frozen exports; acquiring new exports does require Lightroom.
 
-For target coverage or a new acquisition, read `coverage-and-acquisition.md`. It lists the requested controls, observed gaps and proposed chart/export conditions. Reference availability is not proof that fitting and independent validation are complete.
+For target coverage or a new acquisition, read `coverage-and-acquisition.md`. It lists the requested controls, observed gaps and proposed chart/export conditions. Reference availability is not proof that fitting and independent validation are complete. Color Calibration includes RGB Primary Hue/Saturation and Shadow Tint; it is separate from Color Mixer, and developed-RGB measurements do not establish RAW camera-profile equivalence.
 
 ## Select and verify
 

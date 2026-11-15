@@ -79,7 +79,10 @@ xcodebuild -scheme CalibrationBaseline test \
 ```
 
 The test prints `BASELINE_OUTPUT=` with the generated Simulator temporary-file
-path. The native executable and Simulator test share one capture implementation.
+path, plus byte-counted Base64 chunks for hosts that discard the Simulator
+filesystem when tests exit. CI decodes those chunks and validates their order,
+size and case count. The native executable and Simulator test share one capture
+implementation.
 
 It refuses to overwrite the destination. Do not repin this producer or replace
 the fixture with current output to make a regression pass. Record platform/SDK

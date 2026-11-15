@@ -33,13 +33,18 @@ jobs:
             -collect-test-diagnostics never -skipMacroValidation -skipPackagePluginValidation \
             > "$GITHUB_WORKSPACE/.tmp/capture-ios.log" 2>&1
           python3 - <<'PY'
-          import os, re, shutil
+          import base64, json, os, re
           from pathlib import Path
           root = Path(os.environ['GITHUB_WORKSPACE'])
           log = (root / '.tmp/capture-ios.log').read_text()
-          source = Path(re.search(r'BASELINE_OUTPUT=(.+)', log)[1])
-          shutil.copy2(source, root / '.tmp/baseline-ios.json')
-          shutil.copy2(source, root / 'tests/BrightroomGradingKitTests/Resources/CalibratedFeatureBaseline-iOS.json')
+          data = bytearray()
+          for offset, chunk in re.findall(r'BASELINE_CHUNK=(\d+):([A-Za-z0-9+/=]+)', log):
+            assert int(offset) == len(data), 'Missing or reordered capture chunk'
+            data.extend(base64.b64decode(chunk, validate=True))
+          assert len(data) == int(re.search(r'BASELINE_BYTES=(\d+)', log)[1])
+          assert len(json.loads(data)) == 45
+          (root / '.tmp/baseline-ios.json').write_bytes(data)
+          (root / 'tests/BrightroomGradingKitTests/Resources/CalibratedFeatureBaseline-iOS.json').write_bytes(data)
           PY
       - run: >-
           xcodebuild -scheme BrightroomGradingKit-Package test

@@ -1,80 +1,83 @@
-# Experimental rendering runtime
+# Feature implementations
 
-`BrightroomGradingKit` is an optional Swift product depending only on
-`BrightroomParametric`. Brightroom core, Engine and UI do not depend on it.
-The accompanying Brightroom change is [Brightroom #354](https://github.com/FluidGroup/Brightroom/pull/354).
-The remote dependency is pinned to that review's commit, not a local path;
-replace it with a released version after the boundary is released.
+`GradingImplementation` is a passive set of per-Feature calculations. The host
+installs them into Brightroom's setup; Brightroom continues to own all editing,
+composition, preview, export and video execution.
 
 ```swift
-let rendering = AdjustmentRendering.overridingSupportedFeatures(
-  with: GradingImplementation()
-)
-let graph = try FeatureRenderer(adjustmentRendering: rendering)
-  .makeImage(from: image, feature: ExposureFeature(ev: 1))
+var setup = AdjustmentRendering.Setup()
+GradingImplementation().install(into: &setup)
+let rendering = setup.makeRendering()
+
+let image = try FeatureRenderer(adjustmentRendering: rendering)
+  .makeImage(from: source, feature: ExposureFeature(ev: 1))
 ```
 
-`Examples/EditorHost/GradingEditor.swift` compiles as a separate example target
-on iOS. Its toggle changes only host render configuration, using the same
-document binding and existing `ImageEditor` controls. The same selection goes
-to `.adjustmentRendering(rendering)` and `document.render(adjustmentRendering:)`.
-It neither rewrites slider values nor commits an undo step.
+For partial installation, use a typed property such as
+`setup.replace(ExposureFeature.self, with: grading.exposure)`.
+`Examples/EditorHost/GradingEditor.swift` uses one configuration for both the
+existing editor and document export. Its toggle changes no Feature value or
+undo history.
 
-## Scope and errors
+## Installed calculations
 
-| Feature | This runtime |
+| Feature | Calculation |
 | --- | --- |
-| `ExposureFeature` | Custom premultiplied-float Metal kernel: EV gain with a configurable positive-exposure shoulder. The default shoulder is 0.75, chosen on the calibration split only. |
-| `HighlightsShadowsFeature` | One joint response from the original signed pair and a Gaussian luminance guide (radius = 2% of chain-entry diagonal). The interaction is computed before any standard feature decomposition. This heuristic is **less accurate than standard** on the measured joint cases. |
-| All other Brightroom features, including standalone `HighlightsFeature` / `ShadowsFeature` | Deliberately retain standard recipes and their existing algorithm choices; they are not implemented by this runtime. |
-| Parametric Curve, Vibrance, Color Calibration primaries/Shadow Tint | No corresponding Brightroom authored feature in this baseline; future parameter/API work, not counted as supported. |
+| Exposure | Experimental positive-EV shoulder; default 0.75, selected using calibration cases only. Negative EV uses gain. |
+| Saturation | Measured RGB response atlas |
+| Highlights, Shadows | Original measured spatial responses |
+| HighlightsShadows | Original calibrated interaction followed by Shadows and Highlights; original authored amounts reach the callback before decomposition |
+| Whites, Blacks | Original tonal-point lattices and adaptive strong Whites |
+| ColorMixer | Original measured eight-band response |
+| ColorGrading | Original measured channel curves and global response |
+| Clarity, Texture, Dehaze | Original calibrated spatial/detail/scene calculations |
+| Grain.CameraRaw | Original measured size/roughness/amount mapping with the authored seed and context scale |
 
-Neither supported type has an `algorithm` property. Choosing
-`overridingSupportedFeatures` explicitly replaces supported calculations; it
-does not infer which authored algorithm was a default. See Brightroom's
-`docs/adjustment-rendering.md` for the complete type/unit/algorithm/resource
-matrix and migration plan. No existing feature values, range validation,
-initializers or persistence/history formats change.
+The installer does not replace ordinary `GrainFeature`. Its slot remains
+available to hosts. Other Brightroom types retain their standard recipes.
+Missing authored controls (Vibrance, Parametric Curve, Color Calibration) are
+not counted as supported. The three `lightroomAmount:` convenience
+initializers only convert units; they do not choose an implementation.
 
-Kernels operate in extended-linear Display-P3, matching into/out of the CI
-working space. Output remains a lazy `CIImage`, cropped to its input extent;
-alpha is unpremultiplied for color math then restored. No 8-bit intermediate,
-display clamp, input decoding, or UIKit rendering crosses the boundary.
-Neutral adjustments bypass kernel/resource lookup. Spatial neighborhoods
-resolve against the evaluation context's chain entry, already scaled for
-preview; they do not re-base on a downstream crop. This is developed-RGB SDR
-research, not Adobe HDR/RAW processing or photographic validation.
+The old backend-wide protocol and per-Feature algorithm selectors are gone.
+See Brightroom's `docs/adjustment-rendering.md` for the typed setup, coverage,
+API migration and preview/export/video/cache routes. Brightroom's standard
+calculations are now lightweight, not calibrated substitutes.
 
-Missing metallib, invalid kernel or failed image construction **throws**;
-none is turned into nil/identity/standard. Nil is reserved for deliberate
-unsupported-feature delegation. Each renderer retains its own immutable
-selection; only immutable loaded kernels are shared. Identity includes the
-semantic math version, exposure shoulder and joint/neighborhood model version.
-Changing any output-affecting math/model must update that identity.
+## Resources, errors and identity
 
-## Resources and remaining migration
+The seven models, their readers and specialized Swift/Metal moved here without
+changing model bytes. They total **16,984,622 bytes / 16.20 MiB**, plus compiled
+kernels. [Provenance and hashes](calibration-provenance.md) distinguish migration
+parity from Lightroom fidelity.
 
-Only `Sources/BrightroomGradingKit` and its generated Metal plugin outputs form
-the runtime target. The plugin currently emits iOS, simulator, macOS and
-Catalyst metallibs. Research `assets/`, `studies/`, `acquisition/`, TIFF/XMP,
-and comparison outputs are not runtime resources. The separate example and
-comparison executable are not dependencies of the library product.
+Only `Sources/BrightroomGradingKit` and plugin-generated metallibs belong to the
+runtime product. The example, comparison executable, frozen test output and
+`assets/`, `studies/`, `acquisition/` research corpus are excluded. SwiftPM
+still fetches the repository: its 2.49 GiB research corpus is a download/storage
+cost, not an application-resource dependency.
 
-SwiftPM still downloads this repository (the frozen corpus alone is 2.49 GiB
-before Git compression). That cost is distinct from application resources.
-Brightroom still bundles **16,984,622 bytes / 16.20 MiB** of original calibration
-files, plus its compiled kernels. This slice does **not** fix unused model
-bundling. A later release must add typed hooks for the remaining calibrated
-types, move original recipe/model bytes into optional implementation targets,
-and settle legacy standard/algorithm compatibility before removing any data.
-Do not regenerate historical bins/LZFSE from the 920-condition acquisition and
-assume byte identity; preserve hashes/provenance and record missing generators.
+Installed operations return lazy `CIImage` graphs and preserve extent,
+premultiplied alpha and float/wide-gamut behavior. They do not add input
+decoding, UIKit rendering or an 8-bit intermediate. Spatial calculations retain
+their original scale/coordinate behavior. Neutral bypass occurs before any
+implementation lookup; resources are loaded only when a calculation needs them.
+For example, global-only Color Grading does not read the local-range atlas.
 
-## Replay (macOS + Xcode/Metal Toolchain)
+Missing required data/metallib, malformed data and failed image construction
+throw. They never become identity or a standard fallback. Immutable models and
+kernels may be shared; per-frame image/time/scale/Feature state is not shared.
+Per-Feature identity includes implementation version 2 and calibration revision;
+Exposure also includes its shoulder. The snapshot identity includes the final
+installed choices. Update identity whenever math, model bytes or settings
+change output.
+
+## Verification and replay
 
 ```sh
-python3 scripts/references.py verify  # Python 3.11+, standard library only
+python3 scripts/references.py verify  # Python 3.11+
 swift test
+python3 scripts/test-runtime-resources.py  # after building tests
 swift run grading-compare "$PWD" /path/to/new-calibration.json calibration exposure 0.75
 swift run grading-compare "$PWD" /path/to/new-validation.json validation exposure 0.75
 swift run grading-compare "$PWD" /path/to/new-joint-calibration.json calibration joint 0.75
@@ -82,48 +85,86 @@ swift run grading-compare "$PWD" /path/to/new-joint-validation.json validation j
 xcodebuild -scheme BrightroomGradingKit-Package test \
   -destination 'platform=iOS Simulator,name=iPhone 17,OS=26.5' \
   -parallel-testing-enabled NO -test-timeouts-enabled YES \
-  -default-test-execution-time-allowance 180 \
+  -default-test-execution-time-allowance 180 -collect-test-diagnostics never \
   -skipMacroValidation -skipPackagePluginValidation
 ```
 
-Use fresh output paths; comparison refuses to overwrite results. Only exact
-Exposure-only and two-control Highlights/Shadows cases in `gk3-sdr` are
-interpreted. Other dictionaries/curves/controls are excluded, not approximated
-by another feature. The selected 31 cases have `authored-target-confirmed`
-audits, no inactive requested controls, Process Version 15.4 and 16-bit
-ProPhoto RGB reference TIFFs (Lightroom Classic 16.0). Original requested XMP,
-resolved settings, output XMP, ICC and source hashes remain in the frozen
-case/reference/audit manifests; emitted measurements retain case, input,
-reference and neutral-parent identity for joining that metadata.
+The migration fixture covers 45 synthetic cases across twelve moved Feature
+calculations. Its pre-migration producer is pinned independently; the expected
+pixels are not generated using the implementation under test. The migrated
+accuracy/spatial suites retain their original numerical thresholds.
 
-Comparisons decode embedded ICC profiles and render to RGBA32-float in
-**extended-linear Display-P3**. Per-pixel error is max absolute RGB-channel
-difference; MAE is its image mean and P99 its 99th percentile, in linear
-component units (not ΔE or display-code units). Absolute error is
-`candidate − reference`; response error subtracts the matching neutral's
-`input − neutralReference`. Dimensions must match. Aggregate results below
-are unweighted means of per-case MAEs, not pooled-pixel statistics.
+macOS and iOS 26.5 each have an independently captured pre-migration fixture;
+both compare all 45 cases at <1e-5. See `calibration-provenance.md` for hashes
+and reproducible capture commands. The optional-package CI also owns the
+original eight light-context and four grading-wheel chart replays, explicitly
+installing these calculations. Brightroom's public CI audits its model-free
+standard application instead; it does not require access to this private repo.
 
-## Frozen comparison results
+Two macOS assertions also fail against the independent pre-migration revision
+`b92ea6b110b9e920e90109974d54f20b4b06f50d`, with identical values:
+ordinary Grain partial rendering (4.377961e-05 versus <1e-5) and negative
+Highlights' green-region sample (0.0011996403 versus <0.0009). They are retained,
+not skipped or loosened. This migration is not a fix for those existing limits.
 
-Exposure shoulder was swept over 0.25, 0.5, 0.75 and 1 on 9 calibration cases;
-response MAEs were 0.272043, 0.136835, **0.104380**, 0.111910 respectively.
-0.75 was frozen before the 2 held-out validation cases were evaluated. Joint
-tone constants are a fixed heuristic, not a fitted or independently validated
-model; its calibration and validation scores are reported, not used to claim
-equivalence. There was no fitting on the validation split.
+On iOS 26.5, the independent old revision also reproduces ordinary Grain
+partial-render error 0.00034168363 versus <1e-5 and the limited-range negative
+Highlights loss error 0.0131860926 versus <0.013. The corresponding assertions
+remain failures in the migrated suite; they are not replaced with looser tests.
 
-| Family / split / case count | Standard absolute / response MAE | GradingKit absolute / response MAE |
+Comparison outputs use fresh paths and refuse overwrites. Only exact
+Exposure-only and two-control H/S cases in `gk3-sdr` are selected; unsupported
+parameter dictionaries are excluded, not silently ignored. The 31 selected
+cases have confirmed authored-target audits, PV15.4, and 16-bit ProPhoto RGB
+TIFF references from Lightroom Classic 16.0. Output records retain the original
+roles, input/reference/neutral hashes and parent identity.
+
+Comparisons decode embedded ICC and render RGBA32-float in **extended-linear
+Display-P3**. Pixel error is max absolute RGB-component difference; MAE is its
+image mean and P99 its 99th percentile, not Delta-E or display-code error.
+Response error subtracts the neutral input/reference difference. Aggregates
+are unweighted means of per-case MAEs. Historical role labels and repeated
+chart assets do not establish that the relocated models have unseen holdouts.
+
+## Current comparison replay
+
+The same frozen 31 cases were replayed after relocation, without fitting any
+parameters. These current results use lightweight Brightroom as the standard
+comparison, not the calibrated pre-split standard:
+
+| Family / split / count | Lightweight standard absolute / response MAE | Installed GradingKit absolute / response MAE |
+| --- | --- | --- |
+| Exposure calibration / 9 | 0.919067 / 0.919068 | 0.104388 / 0.104380 |
+| Exposure validation / 2 | 0.100043 / 0.100039 | 0.055007 / 0.054997 |
+| Joint H/S calibration / 10 | 0.089032 / 0.089045 | 0.115835 / 0.115834 |
+| Joint H/S validation / 10 | 0.070263 / 0.070267 | 0.039136 / 0.039141 |
+
+The relocated joint response reproduces the old calibrated standard's scores.
+It is better than the lightweight standard on this validation group and worse
+on the calibration group. This is a migration/replay result, not a newly
+established unseen holdout or a general quality ranking.
+
+## Accuracy limits and superseded experiment
+
+Installing this package does **not** establish Lightroom equivalence. These
+are developed-RGB, primarily SDR approximations; this is not Adobe RAW
+development, camera-profile processing, a complete preset renderer, or a
+photographic/HDR quality claim.
+
+The earlier version-1 joint heuristic was worse than the then-calibrated
+Brightroom standard. It is no longer installed: version 2 uses the relocated
+calibrated coupling and spatial recipes instead. Retain that failed experiment
+as history, not as measurements of the current implementation:
+
+| Version-1 family / split / count | Pre-split Brightroom absolute / response MAE | Old GradingKit absolute / response MAE |
 | --- | --- | --- |
 | Exposure calibration / 9 | 0.919067 / 0.919068 | 0.104388 / 0.104380 |
 | Exposure validation / 2 | 0.100043 / 0.100039 | 0.055007 / 0.054997 |
 | Joint H/S calibration / 10 | 0.115835 / 0.115834 | 0.166232 / 0.166243 |
 | Joint H/S validation / 10 | 0.039136 / 0.039141 | 0.109332 / 0.109341 |
 
-Large positive EV outputs can exceed 1 in the candidate's float buffer while
-the reference TIFF is bounded, which contributes strongly to absolute error.
-Negative EV currently uses plain gain and is not improved by the shoulder.
-Historical and new chart registrations are not all independent evidence; this
-table is not a photographic, RAW/HDR, or full-control accuracy claim. The joint
-result is intentionally retained as an unsuccessful accuracy experiment: it
-proves replaceable pixel processing, not a better default renderer.
+The Exposure shoulder sweep used calibration values 0.25, 0.5, 0.75 and 1;
+0.75 was frozen before validation. Large positive EV remains unbounded in
+float while reference TIFFs are bounded, contributing to absolute error.
+Negative EV is not improved by the shoulder. No new parameter fitting was
+performed during the ownership migration.

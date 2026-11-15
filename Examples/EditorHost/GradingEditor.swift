@@ -10,19 +10,23 @@ public struct GradingEditor: View {
 
   @Binding private var document: ImageEditorDocument
   @State private var usesGrading = false
+  private let grading: AdjustmentRendering
   private let onExport: (Result<RenderedImage, any Error>) -> Void
 
   public init(
     document: Binding<ImageEditorDocument>,
     onExport: @escaping (Result<RenderedImage, any Error>) -> Void
   ) {
+    var setup = AdjustmentRendering.Setup()
+    GradingImplementation().install(into: &setup)
+    self.grading = setup.makeRendering()
     self._document = document
     self.onExport = onExport
   }
 
   public var body: some View {
     let rendering: AdjustmentRendering = usesGrading
-      ? .overridingSupportedFeatures(with: GradingImplementation()) : .standard
+      ? grading : .standard
     VStack {
       Toggle("Experimental GradingKit", isOn: $usesGrading)
       ImageEditor(document: $document, onDone: {

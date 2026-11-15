@@ -16,9 +16,12 @@ jobs:
           python-version: '3.12'
       - run: python3 scripts/references.py verify
       - run: swift test
+      - run: python3 scripts/test-runtime-resources.py
+        if: success() || failure()
       - run: >-
           xcodebuild -scheme BrightroomGradingKit-Package test
           -destination 'platform=iOS Simulator,name=iPhone 17 Pro,OS=26.5'
           -parallel-testing-enabled NO -test-timeouts-enabled YES
-          -default-test-execution-time-allowance 180
+          -default-test-execution-time-allowance 180 -collect-test-diagnostics never
           -skipMacroValidation -skipPackagePluginValidation
+        if: success() || failure()

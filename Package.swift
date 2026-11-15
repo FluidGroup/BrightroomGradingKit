@@ -12,12 +12,14 @@ let package = Package(
     .executable(name: "grading-compare", targets: ["GradingCompare"]),
   ],
   dependencies: [
-    .package(url: "https://github.com/FluidGroup/Brightroom", revision: "b92ea6b110b9e920e90109974d54f20b4b06f50d"),
+    .package(url: "https://github.com/FluidGroup/Brightroom", revision: "1102dc78123878bbff1bea3cd704ffccd38a2e81"),
   ],
   targets: [
     .target(
       name: "BrightroomGradingKit",
       dependencies: [.product(name: "BrightroomParametric", package: "Brightroom")],
+      exclude: ["Kernels/ColorAdjustmentWorkingSpace.metalh"],
+      resources: [.process("Resources")],
       plugins: [.plugin(name: "BuildGradingKernels")]
     ),
     .executableTarget(
@@ -40,7 +42,11 @@ let package = Package(
         "GradingKitEditorExample",
         .product(name: "BrightroomEngine", package: "Brightroom", condition: .when(platforms: [.iOS])),
       ],
-      path: "tests/BrightroomGradingKitTests"
+      path: "tests/BrightroomGradingKitTests",
+      resources: [
+        .copy("Resources/CalibratedFeatureBaseline.json"),
+        .copy("Resources/CalibratedFeatureBaseline-iOS.json"),
+      ]
     ),
     .plugin(name: "BuildGradingKernels", capability: .buildTool()),
   ],

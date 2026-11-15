@@ -107,9 +107,11 @@ func metrics(_ differences: [Float]) -> (mae: Double, p99: Float) {
   return (differences.reduce(0) { $0 + Double($1) } / Double(differences.count), sorted[Int(Double(sorted.count - 1) * 0.99)])
 }
 
+var setup = AdjustmentRendering.Setup()
+GradingImplementation(exposureShoulder: shoulder).install(into: &setup)
 let selections: [(String, AdjustmentRendering)] = [
   ("standard", .standard),
-  ("grading-shoulder-\(shoulder)", .overridingSupportedFeatures(with: GradingImplementation(exposureShoulder: shoulder))),
+  ("grading-shoulder-\(shoulder)", setup.makeRendering()),
 ]
 var results: [Measurement] = []
 for item in study.cases where item.role == arguments[3] {

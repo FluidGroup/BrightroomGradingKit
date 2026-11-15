@@ -5,7 +5,13 @@ import PackagePlugin
 struct BuildGradingKernels: BuildToolPlugin {
 
   func createBuildCommands(context: PluginContext, target: any Target) async throws -> [Command] {
-    let source = target.directoryURL.appending(path: "GradingKernels.metal")
+    let sources = ["GradingKernels.metal"] + [
+      "ColorMixerCalibrationKernels.metal", "HighlightShadowKernels.metal",
+      "ColorGradingKernels.metal", "ClarityKernels.metal", "TextureKernels.metal",
+      "DehazeKernels.metal", "CameraRawGrainKernels.metal",
+    ].map { "Kernels/" + $0 }
+    let inputs = sources.map { target.directoryURL.appending(path: $0) }
+    let header = target.directoryURL.appending(path: "Kernels/ColorAdjustmentWorkingSpace.metalh")
     let platforms = [
       (name: "ios", sdk: "iphoneos", target: "air64-apple-ios17.0"),
       (name: "simulator", sdk: "iphonesimulator", target: "air64-apple-ios17.0-simulator"),
@@ -20,9 +26,8 @@ struct BuildGradingKernels: BuildToolPlugin {
         arguments: [
           "--sdk", platform.sdk, "metal", "-target", platform.target,
           "-fcikernel", "-fmetal-math-mode=fast", "-fmetal-math-fp32-functions=fast",
-          source.path, "-o", output.path,
-        ],
-        inputFiles: [source],
+        ] + inputs.map(\.path) + ["-o", output.path],
+        inputFiles: inputs + [header],
         outputFiles: [output]
       )
     }

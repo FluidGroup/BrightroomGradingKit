@@ -4,5 +4,6 @@ __pycache__/
 .tmp/
 runs/
 .build/
+Packages/
 .swiftpm/
 Package.resolved

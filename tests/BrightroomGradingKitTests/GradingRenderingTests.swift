@@ -13,7 +13,7 @@ import BrightroomUI
 @Suite(.serialized)
 struct GradingRenderingTests {
 
-  private let selection = AdjustmentRendering.overridingSupportedFeatures(with: GradingImplementation())
+  private let selection = makeGradingRendering()
 
   private func source(alpha: CGFloat = 1) -> CIImage {
     CIImage(color: CIColor(red: 0.25, green: 0.5, blue: 1.4, alpha: alpha,
@@ -48,9 +48,10 @@ struct GradingRenderingTests {
   @Test func compoundResponseIsNotItsDecomposedBody() throws {
     let feature = HighlightsShadowsFeature(highlights: -75, shadows: 25)
     let renderer = FeatureRenderer(adjustmentRendering: selection)
-    let joint = pixel(try renderer.makeImage(from: source(), feature: feature))
-    let decomposed = pixel(try renderer.makeImage(from: source(), feature: feature.body))
-    #expect(abs(joint[0] - decomposed[0]) > 0.001)
+    let input = try RenderingFixtures.makeSource()
+    let joint = try renderer.makeImage(from: input, feature: feature)
+    let decomposed = try renderer.makeImage(from: input, feature: feature.body)
+    #expect(RenderingFixtures.maximumDifference(joint, decomposed) > 0.001)
   }
 
   @Test func neutralAndUnsupportedRecipesRemainExact() throws {
@@ -103,7 +104,7 @@ struct GradingRenderingTests {
       for index in 0..<12 {
         group.addTask {
           let rendering: AdjustmentRendering = index.isMultiple(of: 2) ? .standard
-            : .overridingSupportedFeatures(with: GradingImplementation(exposureShoulder: 0.5))
+            : makeGradingRendering(exposureShoulder: 0.5)
           let output = try FeatureRenderer(adjustmentRendering: rendering).makeImage(
             from: source(), feature: ExposureFeature(ev: 1))
           return (index, pixel(output)[0])
@@ -151,6 +152,32 @@ struct GradingRenderingTests {
     }
   }
 
+  @Test(.enabled(if: ProcessInfo.processInfo.environment["GRADING_EXPECT_MISSING_MODEL"] != nil))
+  func missingRequiredModelThrowsInsteadOfDelegating() throws {
+    let name = try #require(ProcessInfo.processInfo.environment["GRADING_EXPECT_MISSING_MODEL"])
+    let feature: AnyImageEffect
+    switch name {
+    case "ColorMixerCalibration.lzfse":
+      feature = AnyImageEffect(ColorMixerFeature(bands: .init(red: .init(hue: 30))))
+    case "TonalPointCalibration.lzfse":
+      feature = AnyImageEffect(WhitesFeature(amount: -22))
+    case "StrongWhitesCalibration.lzfse":
+      feature = AnyImageEffect(WhitesFeature(amount: 75))
+    case "SaturationCalibration.lzfse":
+      feature = AnyImageEffect(SaturationFeature(value: 0.3))
+    case "ColorGradingCalibration.bin":
+      feature = AnyImageEffect(ColorGradingFeature(shadows: .init(hue: 45, saturation: 30)))
+    case "HighlightShadowCalibration.json", "HighlightStrength.bin":
+      feature = AnyImageEffect(HighlightsFeature(value: 0.7))
+    default:
+      Issue.record("Unknown model: \(name)")
+      return
+    }
+    #expect(throws: (any Error).self) {
+      try FeatureRenderer(adjustmentRendering: selection).makeImage(from: source(), feature: feature)
+    }
+  }
+
   #if canImport(UIKit)
   @Test func documentRenderingLeavesEditsAndHistoryAlone() async throws {
     let input = source()
@@ -166,4 +193,10 @@ struct GradingRenderingTests {
     #expect(abs(pixel(CIImage(cgImage: try a.cgImage))[0] - pixel(CIImage(cgImage: try b.cgImage))[0]) > 0.01)
   }
   #endif
+}
+
+func makeGradingRendering(exposureShoulder: Double = 0.75) -> AdjustmentRendering {
+  var setup = AdjustmentRendering.Setup()
+  GradingImplementation(exposureShoulder: exposureShoulder).install(into: &setup)
+  return setup.makeRendering()
 }

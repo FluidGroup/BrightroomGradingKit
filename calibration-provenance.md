@@ -53,6 +53,15 @@ It was independently generated with the same old dependency, source and Xcode
 each platform compares its 45 cases against its own pre-migration capture,
 at the same unchanged <1e-5 threshold. Neither fixture uses GradingKit output.
 
+These committed fixtures describe their capture environment, not a portable
+GPU/SDK numerical specification. CI regenerates its expected files using the
+same independently pinned old producer on the actual worker, before building
+the current tests. This avoids attributing worker/SDK differences to migration.
+Only CI's working copies of the two expected files are replaced; the captured
+files and iOS producer log are retained as CI artifacts. The <1e-5 comparison
+and old producer dependency remain unchanged. Never capture expectations using
+the implementation under test.
+
 The standalone producer intentionally retains old API calls and its old remote
 dependency; it is not a dependency of the current runtime or test target:
 

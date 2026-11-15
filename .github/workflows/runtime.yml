@@ -15,9 +15,32 @@ jobs:
         with:
           python-version: '3.12'
       - run: python3 scripts/references.py verify
+      - name: Capture the old native implementation on this worker
+        run: |
+          mkdir -p .tmp
+          swift run --package-path tools/CalibrationBaseline Capture .tmp/baseline-macos.json
+          cp .tmp/baseline-macos.json tests/BrightroomGradingKitTests/Resources/CalibratedFeatureBaseline.json
       - run: swift test
       - run: python3 scripts/test-runtime-resources.py
         if: success() || failure()
+      - name: Capture the old iOS implementation on this worker
+        if: success() || failure()
+        working-directory: tools/CalibrationBaseline
+        run: |
+          xcodebuild -scheme CalibrationBaseline test \
+            -destination 'platform=iOS Simulator,name=iPhone 17 Pro,OS=26.5' \
+            -only-testing:SamplesTests/CaptureTests -parallel-testing-enabled NO \
+            -collect-test-diagnostics never -skipMacroValidation -skipPackagePluginValidation \
+            > "$GITHUB_WORKSPACE/.tmp/capture-ios.log" 2>&1
+          python3 - <<'PY'
+          import os, re, shutil
+          from pathlib import Path
+          root = Path(os.environ['GITHUB_WORKSPACE'])
+          log = (root / '.tmp/capture-ios.log').read_text()
+          source = Path(re.search(r'BASELINE_OUTPUT=(.+)', log)[1])
+          shutil.copy2(source, root / '.tmp/baseline-ios.json')
+          shutil.copy2(source, root / 'tests/BrightroomGradingKitTests/Resources/CalibratedFeatureBaseline-iOS.json')
+          PY
       - run: >-
           xcodebuild -scheme BrightroomGradingKit-Package test
           -destination 'platform=iOS Simulator,name=iPhone 17 Pro,OS=26.5'
@@ -25,3 +48,11 @@ jobs:
           -default-test-execution-time-allowance 180 -collect-test-diagnostics never
           -skipMacroValidation -skipPackagePluginValidation
         if: success() || failure()
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: independent-worker-baselines
+          path: |
+            .tmp/baseline-*.json
+            .tmp/capture-ios.log
+          include-hidden-files: true

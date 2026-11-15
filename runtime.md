@@ -96,7 +96,10 @@ accuracy/spatial suites retain their original numerical thresholds.
 
 macOS and iOS 26.5 each have an independently captured pre-migration fixture;
 both compare all 45 cases at <1e-5. See `calibration-provenance.md` for hashes
-and reproducible capture commands. The optional-package CI also owns the
+and reproducible capture commands. CI captures the fixed old implementation
+on its own worker before comparing, since committed pixels are not a portable
+GPU/SDK contract. Its expected captures are retained as artifacts; it never
+generates them with the current implementation. The optional-package CI owns the
 original eight light-context and four grading-wheel chart replays, explicitly
 installing these calculations. Brightroom's public CI audits its model-free
 standard application instead; it does not require access to this private repo.

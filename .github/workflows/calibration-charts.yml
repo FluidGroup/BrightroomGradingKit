@@ -32,19 +32,24 @@ jobs:
           with open(os.environ['GITHUB_ENV'], 'a') as output:
             output.write(f'BRIGHTROOM_CHECKOUT={checkout}\n')
           PY
-      - name: Replay the original calibrated chart checks
-        working-directory: ${{ env.BRIGHTROOM_CHECKOUT }}
+      - name: Verify research tooling and reference isolation
         run: |
-          python3 Tools/LightroomComparison/A10/run.py \
-            Tools/LightroomComparison/Fixtures/light-context-v1.zip "$GITHUB_WORKSPACE/.tmp/replay" \
+          python3 -m pip install -r tools/LightroomComparison/requirements.txt
+          python3 -m unittest discover -s tools/LightroomComparison/A10 -p 'test_*.py'
+          python3 tools/LightroomComparison/A10/check_evidence_guards.py .tmp/evidence-guards
+          test ! -e "$BRIGHTROOM_CHECKOUT/Tools/LightroomComparison"
+      - name: Replay the original calibrated chart checks
+        run: |
+          python3 tools/LightroomComparison/A10/run.py \
+            tools/LightroomComparison/Fixtures/light-context-v1.zip "$GITHUB_WORKSPACE/.tmp/replay" \
             --scope light --modes adaptive --paired-neutral --metrics-only \
             --grading-products "$GITHUB_WORKSPACE/.build/debug"
-          python3 Tools/LightroomComparison/Fixtures/check_light_context.py "$GITHUB_WORKSPACE/.tmp/replay/report.json"
-          python3 Tools/LightroomComparison/A10/score.py "$GITHUB_WORKSPACE/.tmp/replay/report.json" >> "$GITHUB_STEP_SUMMARY"
-          python3 Tools/LightroomComparison/A10/run.py \
-            Tools/LightroomComparison/Fixtures/grading-wheels-v1.zip "$GITHUB_WORKSPACE/.tmp/grading" \
+          python3 tools/LightroomComparison/Fixtures/check_light_context.py "$GITHUB_WORKSPACE/.tmp/replay/report.json"
+          python3 tools/LightroomComparison/A10/score.py "$GITHUB_WORKSPACE/.tmp/replay/report.json" >> "$GITHUB_STEP_SUMMARY"
+          python3 tools/LightroomComparison/A10/run.py \
+            tools/LightroomComparison/Fixtures/grading-wheels-v1.zip "$GITHUB_WORKSPACE/.tmp/grading" \
             --scope all --paired-neutral --metrics-only --grading-products "$GITHUB_WORKSPACE/.build/debug"
-          python3 Tools/LightroomComparison/A10/score.py "$GITHUB_WORKSPACE/.tmp/grading/report.json" >> "$GITHUB_STEP_SUMMARY"
+          python3 tools/LightroomComparison/A10/score.py "$GITHUB_WORKSPACE/.tmp/grading/report.json" >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -57,4 +62,6 @@ jobs:
             .tmp/grading/report.json
             .tmp/grading/failure.json
             .tmp/grading/**/*.log
+            .tmp/evidence-guards/report.json
+            .tmp/evidence-guards/**/process.log
           include-hidden-files: true

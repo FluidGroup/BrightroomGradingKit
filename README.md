@@ -1,6 +1,6 @@
 # BrightroomGradingKit
 
-Synthetic Lightroom reference data for measuring and developing Brightroom's image adjustments. This dataset contains no photographic cases, RAW files, or transport archives. The optional Swift runtime supplies per-Feature calculations and calibration models for Brightroom's host-owned setup; see [runtime design, usage and comparison results](runtime.md). It does not claim Lightroom equivalence.
+Optional per-Feature calculations, calibration models and Lightroom research tools for Brightroom's host-owned setup; see [runtime design, usage and comparison results](runtime.md). The separate reference corpus contains synthetic charts, not photographic cases or RAW files. It does not claim Lightroom equivalence.
 
 ## Dataset
 
@@ -10,6 +10,8 @@ Synthetic Lightroom reference data for measuring and developing Brightroom's ima
 - `catalog.json`: asset inventory, study selection and excluded replay packs.
 - `.agents/skills/brightroom-grading-references/SKILL.md`: reusable curation and comparison workflow.
 - `scripts/references.py`: Python 3.11+ importer, verifier and replay-directory materializer (standard library only).
+- `tools/LightroomComparison/`: comparison and fitting scripts, measurement JSON and two compact frozen chart packs relocated from Brightroom. These are research inputs, not runtime resources.
+- `docs/calibration/`: historical model-study notes, including their limitations and unsuccessful experiments.
 
 The historical import has 459 case registrations and 1,121 assets (1,001,916,359 bytes). Registrations can share a case or input across studies; they are not 459 independent experiments. The largest asset is 6,313,750 bytes. TIFFs are retained verbatim: recompression or regeneration would invalidate their registered hashes.
 
@@ -34,14 +36,23 @@ python3 scripts/references.py verify
 python3 scripts/references.py materialize replay--basic /tmp/grading-basic
 ```
 
-The generated directory has the `cases.json`, `references.json` and `assets/` layout accepted by Brightroom's existing comparison runner. Use Brightroom revision `041bcbcf54dfe582d34c3479fb2d3afe23ba3f32` or a compatible revision of `codex/lightroom-parametric-calibration`. On a Mac with Xcode and Metal Toolchain, from the Brightroom checkout:
+The generated directory has the `cases.json`, `references.json` and `assets/` layout accepted by this repository's comparison runner. On a Mac with Xcode and Metal Toolchain, run from the GradingKit checkout:
 
 ```sh
-python3 Tools/LightroomComparison/A10/run.py /tmp/grading-basic \
-  /tmp/grading-basic-run --scope all --paired-neutral --metrics-only
+swift build --target BrightroomGradingKit
+python3 tools/LightroomComparison/A10/run.py /tmp/grading-basic \
+  /tmp/grading-basic-run --scope all --paired-neutral --metrics-only \
+  --grading-products "$PWD/.build/debug"
 ```
 
 Use fresh output paths. Some included controls are not supported by that adapter. Crop/geometry can change dimensions, masks need nested XMP interpretation, and grain needs statistical comparison. The dataset preserves those references without claiming runner support. A fresh-clone replay of the new neutral and Exposure +1 captures completed without invoking Lightroom; measurements and remaining mismatches are retained in `studies/gk3-sdr/offline-replay-validation.json`.
+
+The runner resolves Brightroom's pinned checkout from `.build/workspace-state.json`.
+Set `BRIGHTROOM_CHECKOUT=/absolute/path/to/Brightroom` to use an explicit compatible
+checkout. Brightroom supplies build inputs only; all comparison scripts and packs
+are owned here. Use `--modes partial` without `--grading-products` to measure
+Brightroom's lightweight standard calculations instead. See
+[chart replay](tools/LightroomComparison/Fixtures/README.md).
 
 To reproduce selection in a fresh data checkout:
 

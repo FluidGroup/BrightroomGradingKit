@@ -18,8 +18,12 @@ recompressed or regenerated during this migration.
 
 Total: **16,984,622 bytes**. Only these seven models and generated metallibs are
 runtime resources. The historical research/generator scripts and model-study
-notes remain available in the pinned Brightroom tree's
-`Tools/LightroomComparison` and `docs`. Their source photographs and capture
+notes live in [tools/LightroomComparison](tools/LightroomComparison) and
+[docs/calibration](docs/calibration). They were relocated from Brightroom
+[`7e470e9`](https://github.com/FluidGroup/Brightroom/commit/7e470e9f7a297e4eb1e17d7ceeb9c715944140e6):
+all 135 tracked tool/asset files and eight research documents. Frozen JSON and
+ZIP bytes are unchanged; path resolution, instructions and CI ownership changed.
+Their source photographs and capture
 workspaces are not added to this repository. This relocation preserves bytes;
 it does not establish that every original acquisition/generator input is
 available or that the current synthetic corpus can reproduce these models.

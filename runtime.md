@@ -53,6 +53,7 @@ parity from Lightroom fidelity.
 
 Only `Sources/BrightroomGradingKit` and plugin-generated metallibs belong to the
 runtime product. The example, comparison executable, frozen test output and
+`tools/LightroomComparison/`, `docs/calibration/` and the
 `assets/`, `studies/`, `acquisition/` research corpus are excluded. SwiftPM
 still fetches the repository: its 2.49 GiB research corpus is a download/storage
 cost, not an application-resource dependency.

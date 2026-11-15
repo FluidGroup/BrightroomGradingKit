@@ -18,7 +18,7 @@ jobs:
       - name: Capture the old native implementation on this worker
         run: |
           mkdir -p .tmp
-          swift run --package-path tools/CalibrationBaseline Capture .tmp/baseline-macos.json
+          swift run --package-path tools/CalibrationBaseline Capture "$GITHUB_WORKSPACE/.tmp/baseline-macos.json"
           cp .tmp/baseline-macos.json tests/BrightroomGradingKitTests/Resources/CalibratedFeatureBaseline.json
       - run: swift test
       - run: python3 scripts/test-runtime-resources.py

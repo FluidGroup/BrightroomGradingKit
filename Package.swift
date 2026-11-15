@@ -12,7 +12,7 @@ let package = Package(
     .executable(name: "grading-compare", targets: ["GradingCompare"]),
   ],
   dependencies: [
-    .package(url: "https://github.com/FluidGroup/Brightroom", branch: "codex/external-adjustment-rendering"),
+    .package(url: "https://github.com/FluidGroup/Brightroom", revision: "b92ea6b110b9e920e90109974d54f20b4b06f50d"),
   ],
   targets: [
     .target(
@@ -39,7 +39,8 @@ let package = Package(
         "BrightroomGradingKit",
         "GradingKitEditorExample",
         .product(name: "BrightroomEngine", package: "Brightroom", condition: .when(platforms: [.iOS])),
-      ]
+      ],
+      path: "tests/BrightroomGradingKitTests"
     ),
     .plugin(name: "BuildGradingKernels", capability: .buildTool()),
   ],

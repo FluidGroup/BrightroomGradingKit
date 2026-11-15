@@ -1,6 +1,6 @@
 # BrightroomGradingKit
 
-Synthetic Lightroom reference data for measuring and developing Brightroom's image adjustments. This initial dataset contains no photographic cases, RAW files, or transport archives. It does not yet implement a Swift rendering backend.
+Synthetic Lightroom reference data for measuring and developing Brightroom's image adjustments. This dataset contains no photographic cases, RAW files, or transport archives. The separate experimental Swift runtime replaces supported Brightroom adjustment calculations without changing feature values; see [runtime design, usage and comparison results](runtime.md). It is not a Lightroom-compatible renderer.
 
 ## Dataset
 

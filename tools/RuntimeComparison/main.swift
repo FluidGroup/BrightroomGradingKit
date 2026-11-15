@@ -5,11 +5,20 @@ import Foundation
 
 struct Study: Decodable {
 
+  struct Parameters: Decodable {
+
+    let numeric: [String: Double]?
+
+    init(from decoder: any Decoder) throws {
+      numeric = try? decoder.singleValueContainer().decode([String: Double].self)
+    }
+  }
+
   struct Case: Decodable {
     let id: String
     let input: String
     let inputSHA256: String
-    let parameters: [String: Double]
+    let parameters: Parameters
     let role: String
     let parentID: String?
   }
@@ -34,6 +43,8 @@ struct Measurement: Encodable {
   let referenceSHA256: String
   let parentID: String
   let implementation: String
+  let implementationVersion: String
+  let configuration: String
   let absoluteMAE: Double
   let responseMAE: Double
   let absoluteP99: Float
@@ -47,6 +58,14 @@ enum ComparisonError: Error {
   case missingNeutral(String)
   case mismatchedExtent(String)
   case outputExists
+  case unconfirmedCase(String)
+  case noMatchingCases
+}
+
+struct Audit: Decodable {
+
+  let status: String
+  let inactiveRequestedControls: [String]
 }
 
 let arguments = CommandLine.arguments
@@ -63,6 +82,7 @@ guard !FileManager.default.fileExists(atPath: outputURL.path) else { throw Compa
 let decoder = JSONDecoder()
 let study = try decoder.decode(Study.self, from: Data(contentsOf: root.appending(path: "studies/gk3-sdr/cases.json")))
 let references = try decoder.decode(References.self, from: Data(contentsOf: root.appending(path: "studies/gk3-sdr/references.json")))
+let audits = try decoder.decode([String: Audit].self, from: Data(contentsOf: root.appending(path: "studies/gk3-sdr/case-audit.json")))
 let casesByID = Dictionary(uniqueKeysWithValues: study.cases.map { ($0.id, $0) })
 let referenceByID = Dictionary(uniqueKeysWithValues: references.references.map { ($0.id, $0) })
 let space = CGColorSpace(name: CGColorSpace.extendedLinearDisplayP3)!
@@ -93,11 +113,15 @@ let selections: [(String, AdjustmentRendering)] = [
 ]
 var results: [Measurement] = []
 for item in study.cases where item.role == arguments[3] {
-  let keys = Set(item.parameters.keys)
+  guard let parameters = item.parameters.numeric else { continue }
+  let keys = Set(parameters.keys)
   let allowed: Set<String> = arguments[4] == "exposure" ? ["Exposure2012"] : ["Highlights2012", "Shadows2012"]
   guard keys == allowed else { continue }
+  guard let audit = audits[item.id], audit.status == "authored-target-confirmed", audit.inactiveRequestedControls.isEmpty else {
+    throw ComparisonError.unconfirmedCase(item.id)
+  }
   guard let parentID = item.parentID,
-        let parent = casesByID[parentID], parent.parameters.isEmpty,
+        let parent = casesByID[parentID], parent.parameters.numeric?.isEmpty == true,
         let reference = referenceByID[item.id],
         let parentReference = referenceByID[parentID] else {
     throw ComparisonError.missingNeutral(item.id)
@@ -113,10 +137,10 @@ for item in study.cases where item.role == arguments[3] {
   let neutralTarget = pixels(neutral)
   let feature: AnyImageEffect
   if arguments[4] == "exposure" {
-    feature = AnyImageEffect(ExposureFeature(ev: item.parameters["Exposure2012"]!))
+    feature = AnyImageEffect(ExposureFeature(ev: parameters["Exposure2012"]!))
   } else {
     feature = AnyImageEffect(HighlightsShadowsFeature(
-      highlights: item.parameters["Highlights2012"]!, shadows: item.parameters["Shadows2012"]!
+      highlights: parameters["Highlights2012"]!, shadows: parameters["Shadows2012"]!
     ))
   }
   for (name, selection) in selections {
@@ -134,12 +158,14 @@ for item in study.cases where item.role == arguments[3] {
     results.append(.init(
       id: item.id, role: item.role, inputSHA256: item.inputSHA256,
       referenceSHA256: reference.referenceSHA256, parentID: parentID,
-      implementation: name, absoluteMAE: a.mae, responseMAE: r.mae,
+      implementation: name, implementationVersion: selection.identity.version,
+      configuration: selection.identity.configuration, absoluteMAE: a.mae, responseMAE: r.mae,
       absoluteP99: a.p99, responseP99: r.p99
     ))
     print("\(item.id) \(name) absolute=\(a.mae) response=\(r.mae)")
   }
 }
+guard !results.isEmpty else { throw ComparisonError.noMatchingCases }
 let encoder = JSONEncoder()
 encoder.outputFormatting = [.prettyPrinted, .sortedKeys]
 try encoder.encode(results).write(to: outputURL, options: .withoutOverwriting)

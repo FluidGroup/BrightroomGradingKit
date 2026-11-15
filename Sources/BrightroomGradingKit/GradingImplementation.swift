@@ -8,8 +8,8 @@ public struct GradingImplementation: AdjustmentImplementation {
 
   private let exposureShoulder: Double
 
-  public init(exposureShoulder: Double = 0.5) {
-    self.exposureShoulder = exposureShoulder.isFinite ? min(1, max(0, exposureShoulder)) : 0.5
+  public init(exposureShoulder: Double = 0.75) {
+    self.exposureShoulder = exposureShoulder.isFinite ? min(1, max(0, exposureShoulder)) : 0.75
   }
 
   public var renderingIdentity: AdjustmentRendering.Identity {

@@ -1,0 +1,169 @@
+import AVFoundation
+import BrightroomGradingKit
+import BrightroomParametric
+import CoreImage
+import Foundation
+import Testing
+
+#if canImport(UIKit)
+import BrightroomEngine
+import BrightroomUI
+#endif
+
+@Suite(.serialized)
+struct GradingRenderingTests {
+
+  private let selection = AdjustmentRendering.overridingSupportedFeatures(with: GradingImplementation())
+
+  private func source(alpha: CGFloat = 1) -> CIImage {
+    CIImage(color: CIColor(red: 0.25, green: 0.5, blue: 1.4, alpha: alpha,
+      colorSpace: CGColorSpace(name: CGColorSpace.extendedLinearDisplayP3)!)!)
+      .cropped(to: CGRect(x: 0, y: 0, width: 32, height: 24))
+  }
+
+  private func pixel(_ image: CIImage) -> [Float] {
+    let space = CGColorSpace(name: CGColorSpace.extendedLinearDisplayP3)!
+    let context = CIContext(options: [.workingColorSpace: space, .workingFormat: CIFormat.RGBAf])
+    var output = [Float](repeating: 0, count: 4)
+    context.render(image, toBitmap: &output, rowBytes: 16,
+      bounds: CGRect(x: image.extent.midX, y: image.extent.midY, width: 1, height: 1),
+      format: .RGBAf, colorSpace: space)
+    return output
+  }
+
+  @Test func exposureChangesPixelsWithoutChangingFeature() throws {
+    let feature = ExposureFeature(ev: 1)
+    let original = feature
+    let standard = try FeatureRenderer().makeImage(from: source(), feature: feature)
+    let external = try FeatureRenderer(adjustmentRendering: selection).makeImage(from: source(), feature: feature)
+    let a = pixel(standard)
+    let b = pixel(external)
+    #expect(feature == original)
+    #expect(external.extent == standard.extent)
+    #expect(abs(a[0] - b[0]) > 0.01)
+    #expect(b.allSatisfy { $0.isFinite })
+    #expect(b[2] > 1)
+  }
+
+  @Test func compoundResponseIsNotItsDecomposedBody() throws {
+    let feature = HighlightsShadowsFeature(highlights: -75, shadows: 25)
+    let renderer = FeatureRenderer(adjustmentRendering: selection)
+    let joint = pixel(try renderer.makeImage(from: source(), feature: feature))
+    let decomposed = pixel(try renderer.makeImage(from: source(), feature: feature.body))
+    #expect(abs(joint[0] - decomposed[0]) > 0.001)
+  }
+
+  @Test func neutralAndUnsupportedRecipesRemainExact() throws {
+    let renderer = FeatureRenderer(adjustmentRendering: selection)
+    let input = source()
+    let neutralExposure = try renderer.makeImage(from: input, feature: ExposureFeature(ev: 0))
+    let neutralJoint = try renderer.makeImage(from: input, feature: HighlightsShadowsFeature(highlights: 0, shadows: 0))
+    #expect(pixel(input) == pixel(neutralExposure))
+    #expect(pixel(input) == pixel(neutralJoint))
+    let contrast = ContrastFeature(value: 1.2)
+    let standard = try FeatureRenderer().makeImage(from: input, feature: contrast)
+    let delegated = try renderer.makeImage(from: input, feature: contrast)
+    #expect(pixel(standard) == pixel(delegated))
+  }
+
+  @Test func alphaAndExtentSurviveBothKernels() throws {
+    for feature in [AnyImageEffect(ExposureFeature(ev: 0.5)),
+                    AnyImageEffect(HighlightsShadowsFeature(highlights: -50, shadows: 50))] {
+      let opaque = pixel(try FeatureRenderer(adjustmentRendering: selection).makeImage(from: source(), feature: feature))
+      for alpha in [CGFloat(0), 0.4, 1] {
+        let input = source(alpha: alpha)
+        let result = try FeatureRenderer(adjustmentRendering: selection).makeImage(from: input, feature: feature)
+        #expect(result.extent == input.extent)
+        #expect(abs(pixel(result)[3] - Float(alpha)) < 0.0001)
+        #expect(pixel(result).allSatisfy { $0.isFinite })
+        let actual = pixel(result)
+        for channel in 0..<3 {
+          #expect(abs(actual[channel] - opaque[channel] * Float(alpha)) < 0.002)
+        }
+      }
+    }
+  }
+
+  @Test func exportAndVideoUseTheSelectedImplementation() throws {
+    let feature = ExposureFeature(ev: 1)
+    let input = source()
+    let graph = try FeatureRenderer(adjustmentRendering: selection).makeImage(from: input, feature: feature)
+    let exported = try ExportRenderer(adjustmentRendering: selection).render(
+      from: input, feature: feature,
+      options: .init(outputFormat: .RGBAh, outputColorSpace: CGColorSpace(name: CGColorSpace.extendedLinearDisplayP3)))
+    let materialized = CIImage(cgImage: try exported.cgImage)
+    #expect(zip(pixel(graph), pixel(materialized)).allSatisfy { abs($0 - $1) < 0.003 })
+    let frame = try VideoRenderer(adjustmentRendering: selection).makeImage(
+      from: input, feature: feature, presentationTime: CMTime(value: 17, timescale: 24))
+    #expect(pixel(frame) == pixel(graph))
+  }
+
+  @Test func independentConcurrentSelectionsDoNotMix() async throws {
+    let values = try await withThrowingTaskGroup(of: (Int, Float).self) { group in
+      for index in 0..<12 {
+        group.addTask {
+          let rendering: AdjustmentRendering = index.isMultiple(of: 2) ? .standard
+            : .overridingSupportedFeatures(with: GradingImplementation(exposureShoulder: 0.5))
+          let output = try FeatureRenderer(adjustmentRendering: rendering).makeImage(
+            from: source(), feature: ExposureFeature(ev: 1))
+          return (index, pixel(output)[0])
+        }
+      }
+      var values: [(Int, Float)] = []
+      for try await value in group { values.append(value) }
+      return values
+    }
+    let standard = values.filter { $0.0.isMultiple(of: 2) }.map(\.1)
+    let external = values.filter { !$0.0.isMultiple(of: 2) }.map(\.1)
+    #expect(Set(standard).count == 1)
+    #expect(Set(external).count == 1)
+    #expect(abs(standard[0] - external[0]) > 0.01)
+  }
+
+  private struct AroundCrop: Feature {
+
+    let exposureFirst: Bool
+    let crop = CropFeature(rect: CGRect(x: 4, y: 3, width: 16, height: 12), quarterTurn: .counterclockwise90)
+
+    var body: some Feature {
+      if exposureFirst { ExposureFeature(ev: 1) }
+      crop
+      if !exposureFirst { ExposureFeature(ev: 1) }
+    }
+  }
+
+  @Test func cropBeforeAndAfterExternalExposureKeepsPixelsAndExtent() throws {
+    let input = source(alpha: 0.4).transformed(by: .init(translationX: 10, y: -5))
+    let renderer = FeatureRenderer(adjustmentRendering: selection)
+    let before = try renderer.makeImage(from: input, feature: AroundCrop(exposureFirst: true))
+    let after = try renderer.makeImage(from: input, feature: AroundCrop(exposureFirst: false))
+    #expect(before.extent == CGRect(x: 0, y: 0, width: 12, height: 16))
+    #expect(after.extent == before.extent)
+    #expect(zip(pixel(before), pixel(after)).allSatisfy { abs($0 - $1) < 0.0001 })
+    let uncropped = try renderer.makeImage(from: source(alpha: 0.4), feature: ExposureFeature(ev: 1))
+    #expect(zip(pixel(before), pixel(uncropped)).allSatisfy { abs($0 - $1) < 0.0001 })
+  }
+
+  @Test(.enabled(if: ProcessInfo.processInfo.environment["GRADING_EXPECT_MISSING_RESOURCE"] == "1"))
+  func missingRequiredLibraryThrowsInsteadOfDelegating() throws {
+    #expect(throws: GradingImplementation.RenderingError.self) {
+      try FeatureRenderer(adjustmentRendering: selection).makeImage(from: source(), feature: ExposureFeature(ev: 1))
+    }
+  }
+
+  #if canImport(UIKit)
+  @Test func documentRenderingLeavesEditsAndHistoryAlone() async throws {
+    let input = source()
+    let context = CIContext()
+    let cgImage = try #require(context.createCGImage(input, from: input.extent))
+    var document = EditingDocument(source: SourceImage(cgImage: cgImage), feature: ExposureFeature(ev: 0))
+    document.feature = ExposureFeature(ev: 1)
+    document.commit()
+    let before = document
+    let a = try await document.render()
+    let b = try await document.render(adjustmentRendering: selection)
+    #expect(document == before)
+    #expect(abs(pixel(CIImage(cgImage: try a.cgImage))[0] - pixel(CIImage(cgImage: try b.cgImage))[0]) > 0.01)
+  }
+  #endif
+}

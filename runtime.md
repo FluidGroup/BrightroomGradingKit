@@ -102,8 +102,9 @@ on its own worker before comparing, since committed pixels are not a portable
 GPU/SDK contract. Its expected captures are retained as artifacts; it never
 generates them with the current implementation. The optional-package CI owns the
 original eight light-context and four grading-wheel chart replays, explicitly
-installing these calculations. Brightroom's public CI audits its model-free
-standard application instead; it does not require access to this private repo.
+installing these calculations. Brightroom's public CI runs its standard build
+and test jobs without access to this private repo; it has no Lightroom replay
+or dedicated calibration-resource audit workflow.
 
 Two macOS assertions also fail against the independent pre-migration revision
 `b92ea6b110b9e920e90109974d54f20b4b06f50d`, with identical values:

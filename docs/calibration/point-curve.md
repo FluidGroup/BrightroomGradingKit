@@ -4,6 +4,12 @@ Historical measurement notes from Brightroom before the research relocation.
 The standard Feature remains in Brightroom; these observations are not a
 claim of general Lightroom equivalence.
 
+`PointCurveReferenceTests` owns the frozen Adobe pixel comparisons in this
+package. It renders through the installed GradingKit setup, which leaves
+`PointCurveFeature` on Brightroom's shared standard implementation. Sample
+values, curve coordinates and error bounds are unchanged from the original
+Brightroom tests; no separate Point Curve implementation is installed.
+
 `PointCurveFeature` applies a master curve and three independent RGB curves
 to developed pixels. It accepts the Camera Raw Refine Saturation amount
 directly. Measurements use Lightroom Classic PV 15.4. [A10 comparison](../../tools/LightroomComparison/A10/README.md)
@@ -113,6 +119,7 @@ change and 0.046144 afterwards.
 
 The [comparison loop](../../tools/LightroomComparison/A10/README.md) replays
 the original inputs and records absolute and paired-neutral RGB error.
-iOS renderer tests cover independent Adobe color samples at 0, 50 and 100,
-the gamut boundary, analytic grayscale, identity, authored equality,
-working-space consistency, alpha, extent and extended-range values.
+This package's reference tests cover independent Adobe color samples at 0,
+50 and 100 and the gamut boundary. Brightroom retains the analytic grayscale,
+identity, authored equality, working-space consistency, alpha, extent and
+extended-range tests without Adobe reference pixels.

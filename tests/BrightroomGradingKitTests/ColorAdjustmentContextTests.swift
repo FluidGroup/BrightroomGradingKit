@@ -24,12 +24,14 @@ struct ColorAdjustmentContextTests {
     case calibratedColorMixer
     case calibratedSaturation
     case colorGrading
+    case exposure
 
     var testDescription: String { rawValue }
 
     func feature() -> AnyImageEffect {
       switch self {
       case .toneCurve: AnyImageEffect(RenderingFixtures.makeToneCurve())
+      case .exposure: AnyImageEffect(ExposureFeature(ev: 1))
       case .colorMixer: AnyImageEffect(ColorAdjustmentContextTests.mixer)
       case .calibratedColorMixer: AnyImageEffect(ColorMixerFeature(
         bands: ColorAdjustmentContextTests.mixer.bands))

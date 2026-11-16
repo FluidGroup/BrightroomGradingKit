@@ -55,9 +55,12 @@ public struct GradingImplementation: Sendable {
     setup.replace(GrainFeature.CameraRaw.self, with: cameraRawGrain)
   }
 
-  /// An experimental SDR exposure fit; this is not an exact Lightroom implementation.
+  /// A positive-EV SDR fit with a ROMM RGB shoulder; negative EV retains linear gain.
   public var exposure: AdjustmentRendering.Implementation<ExposureFeature> {
-    Self.implementation("exposure", configuration: "shoulder=\(exposureShoulder)") { feature, image, _ in
+    Self.implementation(
+      "exposure", version: "3", calibration: "gk3-sdr-positive-exposure-v1",
+      configuration: "shoulder=\(exposureShoulder)"
+    ) { feature, image, _ in
       try ColorAdjustmentKernelSpace.apply(to: image, kernelName: "gradingExposure") { input in
         guard let output = try Self.exposureKernel.get().apply(
           extent: input.extent,
@@ -167,14 +170,16 @@ public struct GradingImplementation: Sendable {
 
   private static func implementation<F: ImageEffect>(
     _ name: String,
+    version: String = "2",
+    calibration: String = "b92ea6b110b9e920e90109974d54f20b4b06f50d",
     configuration: String = "",
     apply: @escaping @Sendable (F, CIImage, FeatureEvaluationContext) throws -> CIImage
   ) -> AdjustmentRendering.Implementation<F> {
     .init(
       identity: .init(
         implementation: "org.brightroom.grading." + name,
-        version: "2",
-        configuration: "calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;" + configuration
+        version: version,
+        configuration: "calibration=\(calibration);" + configuration
       ),
       apply: apply
     )

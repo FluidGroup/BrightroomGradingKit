@@ -23,7 +23,7 @@ undo history.
 
 | Feature | Calculation |
 | --- | --- |
-| Exposure | Experimental positive-EV shoulder; default 0.75, selected using calibration cases only. Negative EV uses gain. |
+| Exposure | Calibrated positive-EV curve in linear ROMM RGB, preserving the middle channel's position between extrema; default shoulder 0.75. Negative EV retains gain. |
 | Saturation | Measured RGB response atlas |
 | Highlights, Shadows | Original measured spatial responses |
 | HighlightsShadows | Original calibrated interaction followed by Shadows and Highlights; original authored amounts reach the callback before decomposition |
@@ -68,15 +68,17 @@ For example, global-only Color Grading does not read the local-range atlas.
 Missing required data/metallib, malformed data and failed image construction
 throw. They never become identity or a standard fallback. Immutable models and
 kernels may be shared; per-frame image/time/scale/Feature state is not shared.
-Per-Feature identity includes implementation version 2 and calibration revision;
-Exposure also includes its shoulder. The snapshot identity includes the final
+Per-Feature identity includes implementation version and calibration revision:
+Exposure is version 3 (`gk3-sdr-positive-exposure-v1`) and includes its shoulder;
+the twelve other implementations remain version 2. The snapshot identity includes the final
 installed choices. Update identity whenever math, model bytes or settings
 change output.
 
 ## Verification and replay
 
-The independent `brightroom-integration` CI job runs `GradingSetupIntegrationTests`
-and `GradingRenderingTests` on macOS and iOS. All thirteen installed Features
+The independent `brightroom-integration` CI job runs `GradingSetupIntegrationTests`,
+`GradingRenderingTests`, `ExposureCalibrationTests` and `ColorAdjustmentContextTests`
+on macOS and iOS. All thirteen installed Features
 are compared with explicit individual registration through graph, export and
 video-frame rendering. Selective installation, immutable configuration identity
 and the editor document's Undo/Redo are checked through public APIs. These are
@@ -143,10 +145,39 @@ Response error subtracts the neutral input/reference difference. Aggregates
 are unweighted means of per-case MAEs. Historical role labels and repeated
 chart assets do not establish that the relocated models have unseen holdouts.
 
-## Current comparison replay
+## Version-3 Exposure accuracy improvement
+
+The [calibration study](docs/calibration/exposure.md) records selection, rejected
+experiments, reproduction and limits. [Full per-case measurements](docs/calibration/exposure-v3-results.json)
+retain before/after absolute and response MAE/P99, identities, reference hashes,
+ICC/XMP provenance and the calibration grid. Both versions use the same fixed
+31-case selection, color space and units described above.
+
+| Family / split / count | Version-2 absolute / response MAE | Current absolute / response MAE |
+| --- | --- | --- |
+| Exposure calibration / 9 | 0.104388 / 0.104380 | 0.026906 / 0.026887 |
+| Exposure validation / 2 | 0.055007 / 0.054997 | 0.029284 / 0.029262 |
+| Joint H/S calibration / 10 | 0.115835 / 0.115834 | 0.115835 / 0.115834 |
+| Joint H/S validation / 10 | 0.039136 / 0.039141 | 0.039136 / 0.039141 |
+
+Exposure response MAE drops **74.2% / 46.8%** on calibration / validation.
+All six positive-EV registrations improve; all five negative-EV registrations
+and all twenty H/S cases are unchanged. No selected case worsens in MAE or P99.
+The largest positive calibration residual remains +4 EV: response MAE 0.038238
+and P99 0.476636 (previously 0.371036 / 0.890599). Negative-EV response error is
+not fixed. These are aggregate synthetic chart improvements, not uniform pixel
+accuracy or photographic/RAW/HDR equivalence.
+
+The 45-case migration contract and old producer remain **unchanged**: Exposure
+was never part of that fixture. The new contract separately checks fixed
+Lightroom-derived samples on both platforms and full-image replay in `charts`.
+No expected pixels are generated using GradingKit, and no old test is removed
+or loosened. The two pre-existing full-suite failures described above remain.
+
+## Historical version-2 comparison replay
 
 The same frozen 31 cases were replayed after relocation, without fitting any
-parameters. These current results use lightweight Brightroom as the standard
+parameters. These version-2 results use lightweight Brightroom as the standard
 comparison, not the calibrated pre-split standard:
 
 | Family / split / count | Lightweight standard absolute / response MAE | Installed GradingKit absolute / response MAE |
@@ -184,4 +215,5 @@ The Exposure shoulder sweep used calibration values 0.25, 0.5, 0.75 and 1;
 0.75 was frozen before validation. Large positive EV remains unbounded in
 float while reference TIFFs are bounded, contributing to absolute error.
 Negative EV is not improved by the shoulder. No new parameter fitting was
-performed during the ownership migration.
+performed during the ownership migration; the later version-3 fit is separate
+and documented above.

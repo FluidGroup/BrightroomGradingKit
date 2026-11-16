@@ -2,6 +2,12 @@
 
 Optional per-Feature calculations, calibration models and Lightroom research tools for Brightroom's host-owned setup; see [runtime design, usage and comparison results](runtime.md). The separate reference corpus contains synthetic charts, not photographic cases or RAW files. It does not claim Lightroom equivalence.
 
+[Positive Exposure calibration](docs/calibration/exposure.md) now reduces fixed
+chart response MAE from 0.104380 to 0.026887 (calibration, 9 cases) and 0.054997
+to 0.029262 (historical validation, 2 cases), without changing negative EV or
+the relocated H/S models. These measurements do not establish an unseen
+photographic, RAW or HDR holdout.
+
 ## Dataset
 
 - `assets/`: original TIFF, XMP and ICC bytes, deduplicated by SHA-256 filename.

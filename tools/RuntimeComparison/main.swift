@@ -18,6 +18,7 @@ struct Study: Decodable {
     let id: String
     let input: String
     let inputSHA256: String
+    let settingsSHA256: String
     let parameters: Parameters
     let role: String
     let parentID: String?
@@ -28,9 +29,19 @@ struct Study: Decodable {
 struct References: Decodable {
 
   struct Reference: Decodable {
+
+    struct Inspection: Decodable {
+      let metadataSHA256: String
+      let iccSHA256: String
+      let bits: Int
+      let width: Int
+      let height: Int
+    }
+
     let id: String
     let reference: String
     let referenceSHA256: String
+    let inspection: Inspection
   }
   let references: [Reference]
 }
@@ -42,6 +53,16 @@ struct Measurement: Encodable {
   let inputSHA256: String
   let referenceSHA256: String
   let parentID: String
+  let neutralReferenceSHA256: String
+  let requestedSettingsSHA256: String
+  let outputSettingsSHA256: String
+  let outputICC_SHA256: String
+  let outputBits: Int
+  let width: Int
+  let height: Int
+  let parameters: [String: Double]
+  let processVersion: String
+  let captureVersion: String
   let implementation: String
   let implementationVersion: String
   let configuration: String
@@ -66,19 +87,31 @@ struct Audit: Decodable {
 
   let status: String
   let inactiveRequestedControls: [String]
+  let processVersion: String
+  let captureVersion: String
 }
 
 let arguments = CommandLine.arguments
-guard arguments.count == 6,
+guard [6, 8].contains(arguments.count),
       ["calibration", "validation"].contains(arguments[3]),
       ["exposure", "joint"].contains(arguments[4]),
       let shoulder = Double(arguments[5]) else {
-  print("Usage: grading-compare <corpus-root> <new-output.json> <calibration|validation> <exposure|joint> <shoulder>")
+  print("Usage: grading-compare <corpus-root> <new-output.json> <calibration|validation> <exposure|joint> <shoulder> [--calibration-samples <new-directory>]")
   throw ComparisonError.usage
 }
 let root = URL(fileURLWithPath: arguments[1])
 let outputURL = URL(fileURLWithPath: arguments[2])
 guard !FileManager.default.fileExists(atPath: outputURL.path) else { throw ComparisonError.outputExists }
+var samplesURL: URL?
+if arguments.count == 8 {
+  guard arguments[6] == "--calibration-samples", arguments[3] == "calibration", arguments[4] == "exposure" else {
+    throw ComparisonError.usage
+  }
+  let directory = URL(fileURLWithPath: arguments[7])
+  guard !FileManager.default.fileExists(atPath: directory.path) else { throw ComparisonError.outputExists }
+  try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: false)
+  samplesURL = directory
+}
 let decoder = JSONDecoder()
 let study = try decoder.decode(Study.self, from: Data(contentsOf: root.appending(path: "studies/gk3-sdr/cases.json")))
 let references = try decoder.decode(References.self, from: Data(contentsOf: root.appending(path: "studies/gk3-sdr/references.json")))
@@ -137,6 +170,13 @@ for item in study.cases where item.role == arguments[3] {
   let original = pixels(source)
   let target = pixels(expected)
   let neutralTarget = pixels(neutral)
+  if let samplesURL {
+    for (name, values) in [("input", original), ("target", target), ("neutral", neutralTarget)] {
+      try values.withUnsafeBytes {
+        try Data($0).write(to: samplesURL.appending(path: "\(item.id)-\(name).f32"), options: .withoutOverwriting)
+      }
+    }
+  }
   let feature: AnyImageEffect
   if arguments[4] == "exposure" {
     feature = AnyImageEffect(ExposureFeature(ev: parameters["Exposure2012"]!))
@@ -160,6 +200,13 @@ for item in study.cases where item.role == arguments[3] {
     results.append(.init(
       id: item.id, role: item.role, inputSHA256: item.inputSHA256,
       referenceSHA256: reference.referenceSHA256, parentID: parentID,
+      neutralReferenceSHA256: parentReference.referenceSHA256,
+      requestedSettingsSHA256: item.settingsSHA256,
+      outputSettingsSHA256: reference.inspection.metadataSHA256,
+      outputICC_SHA256: reference.inspection.iccSHA256,
+      outputBits: reference.inspection.bits,
+      width: reference.inspection.width, height: reference.inspection.height,
+      parameters: parameters, processVersion: audit.processVersion, captureVersion: audit.captureVersion,
       implementation: name, implementationVersion: selection.identity.version,
       configuration: selection.identity.configuration, absoluteMAE: a.mae, responseMAE: r.mae,
       absoluteP99: a.p99, responseP99: r.p99

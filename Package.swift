@@ -46,6 +46,7 @@ let package = Package(
       resources: [
         .copy("Resources/CalibratedFeatureBaseline.json"),
         .copy("Resources/CalibratedFeatureBaseline-iOS.json"),
+        .copy("Resources/ExposureReferenceSamples.json"),
       ]
     ),
     .plugin(name: "BuildGradingKernels", capability: .buildTool()),

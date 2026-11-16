@@ -1,5 +1,10 @@
 # Relocated calibration
 
+Positive Exposure now has a separate version-3 analytical calibration from
+`gk3-sdr`; see [its study and sample provenance](docs/calibration/exposure.md).
+It adds no runtime model. The seven relocated resources and both 45-case
+migration fixtures below retain their original bytes and contracts.
+
 These are the original Brightroom model bytes from
 [`b92ea6b110b9e920e90109974d54f20b4b06f50d`](https://github.com/FluidGroup/Brightroom/commit/b92ea6b110b9e920e90109974d54f20b4b06f50d),
 not newly fitted products of this repository's 920-condition acquisition.

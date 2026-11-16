@@ -180,17 +180,45 @@ struct GradingRenderingTests {
 
   #if canImport(UIKit)
   @Test func documentRenderingLeavesEditsAndHistoryAlone() async throws {
-    let input = source()
-    let context = CIContext()
-    let cgImage = try #require(context.createCGImage(input, from: input.extent))
-    var document = EditingDocument(source: SourceImage(cgImage: cgImage), feature: ExposureFeature(ev: 0))
-    document.feature = ExposureFeature(ev: 1)
+    let input = try RenderingFixtures.normalizedSource()
+    let cgImage = try #require(RenderingFixtures.context.createCGImage(
+      input, from: input.extent, format: .RGBAf, colorSpace: RenderingFixtures.workingColorSpace))
+    var document = ImageEditorDocument(
+      source: SourceImage(cgImage: cgImage),
+      feature: ImageEditorFeature(crop: CropFeature(rect: input.extent))
+    )
+    let initial = document.feature
+    document.feature.effects = .init(
+      exposure: ExposureFeature(ev: 1),
+      saturation: SaturationFeature(value: 0.4),
+      colorGrading: ColorGradingFeature(shadows: .init(hue: 220, saturation: 30))
+    )
     document.commit()
     let before = document
-    let a = try await document.render()
-    let b = try await document.render(adjustmentRendering: selection)
+    let options = ExportRenderer.Options(
+      outputFormat: .RGBAf, outputColorSpace: RenderingFixtures.workingColorSpace)
+    let standard = try await document.render(options: options)
+    let graded = try await document.render(options: options, adjustmentRendering: selection)
+    let expected = try ExportRenderer(adjustmentRendering: selection).render(
+      from: CIImage(cgImage: cgImage), feature: document.feature, options: options)
     #expect(document == before)
-    #expect(abs(pixel(CIImage(cgImage: try a.cgImage))[0] - pixel(CIImage(cgImage: try b.cgImage))[0]) > 0.01)
+    RenderingFixtures.expectPixelsMatch(
+      CIImage(cgImage: try expected.cgImage), CIImage(cgImage: try graded.cgImage))
+    RenderingFixtures.expectVisiblyDifferent(
+      CIImage(cgImage: try standard.cgImage), CIImage(cgImage: try graded.cgImage))
+
+    document.undo()
+    #expect(document.feature == initial)
+    #expect(document.canRedo)
+    let neutralStandard = try await document.render(options: options)
+    let neutralGrading = try await document.render(options: options, adjustmentRendering: selection)
+    RenderingFixtures.expectPixelsMatch(
+      CIImage(cgImage: try neutralStandard.cgImage), CIImage(cgImage: try neutralGrading.cgImage))
+    document.redo()
+    #expect(document == before)
+    let restored = try await document.render(options: options, adjustmentRendering: selection)
+    RenderingFixtures.expectPixelsMatch(
+      CIImage(cgImage: try graded.cgImage), CIImage(cgImage: try restored.cgImage))
   }
   #endif
 }

@@ -75,6 +75,18 @@ change output.
 
 ## Verification and replay
 
+The independent `brightroom-integration` CI job runs `GradingSetupIntegrationTests`
+and `GradingRenderingTests` on macOS and iOS. All thirteen installed Features
+are compared with explicit individual registration through graph, export and
+video-frame rendering. Selective installation, immutable configuration identity
+and the editor document's Undo/Redo are checked through public APIs. These are
+integration checks, not Lightroom accuracy claims; the full numerical suites
+and missing-resource checks remain in `external-package`.
+
+```sh
+swift test --filter 'GradingSetupIntegrationTests|GradingRenderingTests'
+```
+
 ```sh
 python3 scripts/references.py verify  # Python 3.11+
 swift test

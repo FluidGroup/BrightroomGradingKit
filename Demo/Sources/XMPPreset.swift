@@ -131,6 +131,10 @@ struct XMPPreset: Sendable {
       stack[stack.count - 1].text += string
     }
 
+    func parser(_ parser: XMLParser, foundCDATA CDATABlock: Data) {
+      self.parser(parser, foundCharacters: String(decoding: CDATABlock, as: UTF8.self))
+    }
+
     func parser(
       _ parser: XMLParser,
       didEndElement elementName: String,

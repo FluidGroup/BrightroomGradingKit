@@ -73,6 +73,17 @@ struct XMPPresetTests {
     #expect(recipe.settings.allSatisfy { $0.status == .approximate })
   }
 
+  @Test func cdataAndDefaultCameraRawNamespaceAreSupported() throws {
+    let preset = try parse("""
+      <rdf:Description xmlns="http://ns.adobe.com/camera-raw-settings/1.0/">
+        <Name><![CDATA[Color & light]]></Name>
+        <Exposure2012><![CDATA[0.5]]></Exposure2012>
+      </rdf:Description>
+      """)
+    #expect(preset.name == "Color & light")
+    #expect(PresetRecipe(preset: preset).effects.count == 1)
+  }
+
   @Test func rejectsMalformedNonCameraRawAndConflictingXML() {
     for xml in [
       "<broken", "<root/>",

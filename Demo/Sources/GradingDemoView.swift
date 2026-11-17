@@ -4,7 +4,7 @@ import UniformTypeIdentifiers
 
 struct GradingDemoView: View {
 
-  private enum ImportRequest: Equatable {
+  private enum ImportRequest {
     case example
     case image(URL)
     case preset(URL)

@@ -174,6 +174,38 @@ struct XMPPresetTests {
     }
   }
 
+  @Test func wideGamutPhotosUseTheSamePreviewSpaceBeforeAndAfter() async throws {
+    let p3 = try #require(CGColorSpace(name: CGColorSpace.displayP3))
+    let context = try #require(CGContext(
+      data: nil,
+      width: 64,
+      height: 32,
+      bitsPerComponent: 8,
+      bytesPerRow: 64 * 4,
+      space: p3,
+      bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue
+    ))
+    context.setFillColor(try #require(CGColor(colorSpace: p3, components: [1, 0.1, 0, 1])))
+    context.fill(.init(x: 0, y: 0, width: 64, height: 32))
+    let photo = try #require(context.makeImage())
+    let data = NSMutableData()
+    let destination = try #require(CGImageDestinationCreateWithData(data, "public.png" as CFString, 1, nil))
+    CGImageDestinationAddImage(destination, photo, nil)
+    #expect(CGImageDestinationFinalize(destination))
+
+    let renderer = PreviewRenderer()
+    let source = try await renderer.image(data: data as Data)
+    let neutral = try parse("""
+      <rdf:Description xmlns:c="http://ns.adobe.com/camera-raw-settings/1.0/" c:Exposure2012="0"/>
+      """)
+    let rendered = try await renderer.render(source: source, preset: neutral)
+    #expect(source.colorSpace?.name == CGColorSpace.sRGB)
+    #expect(rendered.colorSpace?.name == source.colorSpace?.name)
+    let originalBytes = try #require(source.dataProvider?.data) as Data
+    let appliedBytes = try #require(rendered.dataProvider?.data) as Data
+    #expect(originalBytes == appliedBytes)
+  }
+
   private func parse(_ description: String) throws -> XMPPreset {
     let xml = """
       <x:xmpmeta xmlns:x="adobe:ns:meta/">

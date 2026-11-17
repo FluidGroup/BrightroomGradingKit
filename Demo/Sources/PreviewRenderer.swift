@@ -111,7 +111,7 @@ actor PreviewRenderer {
       throw XMPPreset.ImportError.invalid("This image could not be decoded.")
     }
     try Task.checkCancellation()
-    return image
+    return try bitmap(CIImage(cgImage: image))
   }
 
   private func bitmap(_ image: CIImage) throws -> CGImage {

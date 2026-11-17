@@ -1,5 +1,9 @@
 # Whites and Blacks
 
+For a research-only attempt to replace the tables with compact formulas, see
+[Compact formulas](tonal-formulas.md). The candidates are not installed: color
+and tail-error regressions prevent replacement, even where validation MAE improves.
+
 The calibrated calculation described below moved to optional GradingKit.
 Brightroom retains the authored Feature and now uses a lightweight standard
 calculation. Use [Feature implementation setup](../../runtime.md) to

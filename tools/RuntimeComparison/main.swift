@@ -94,9 +94,9 @@ struct Audit: Decodable {
 let arguments = CommandLine.arguments
 guard [6, 8].contains(arguments.count),
       ["calibration", "validation"].contains(arguments[3]),
-      ["exposure", "joint"].contains(arguments[4]),
+      ["exposure", "joint", "blacks", "negative-whites"].contains(arguments[4]),
       let shoulder = Double(arguments[5]) else {
-  print("Usage: grading-compare <corpus-root> <new-output.json> <calibration|validation> <exposure|joint> <shoulder> [--calibration-samples <new-directory>]")
+  print("Usage: grading-compare <corpus-root> <new-output.json> <calibration|validation> <exposure|joint|blacks|negative-whites> <shoulder> [--samples|--calibration-samples <new-directory>]")
   throw ComparisonError.usage
 }
 let root = URL(fileURLWithPath: arguments[1])
@@ -104,7 +104,9 @@ let outputURL = URL(fileURLWithPath: arguments[2])
 guard !FileManager.default.fileExists(atPath: outputURL.path) else { throw ComparisonError.outputExists }
 var samplesURL: URL?
 if arguments.count == 8 {
-  guard arguments[6] == "--calibration-samples", arguments[3] == "calibration", arguments[4] == "exposure" else {
+  let calibrationSamples = arguments[6] == "--calibration-samples"
+    && arguments[3] == "calibration" && arguments[4] == "exposure"
+  guard arguments[6] == "--samples" || calibrationSamples else {
     throw ComparisonError.usage
   }
   let directory = URL(fileURLWithPath: arguments[7])
@@ -147,11 +149,16 @@ let selections: [(String, AdjustmentRendering)] = [
   ("grading-shoulder-\(shoulder)", setup.makeRendering()),
 ]
 var results: [Measurement] = []
+let controls: [String: Set<String>] = [
+  "exposure": ["Exposure2012"], "joint": ["Highlights2012", "Shadows2012"],
+  "blacks": ["Blacks2012"], "negative-whites": ["Whites2012"],
+]
+let allowed = controls[arguments[4]]!
 for item in study.cases where item.role == arguments[3] {
   guard let parameters = item.parameters.numeric else { continue }
   let keys = Set(parameters.keys)
-  let allowed: Set<String> = arguments[4] == "exposure" ? ["Exposure2012"] : ["Highlights2012", "Shadows2012"]
   guard keys == allowed else { continue }
+  if arguments[4] == "negative-whites", parameters["Whites2012"]! >= 0 { continue }
   guard let audit = audits[item.id], audit.status == "authored-target-confirmed", audit.inactiveRequestedControls.isEmpty else {
     throw ComparisonError.unconfirmedCase(item.id)
   }
@@ -178,7 +185,11 @@ for item in study.cases where item.role == arguments[3] {
     }
   }
   let feature: AnyImageEffect
-  if arguments[4] == "exposure" {
+  if arguments[4] == "blacks" {
+    feature = AnyImageEffect(BlacksFeature(amount: parameters["Blacks2012"]!))
+  } else if arguments[4] == "negative-whites" {
+    feature = AnyImageEffect(WhitesFeature(amount: parameters["Whites2012"]!))
+  } else if arguments[4] == "exposure" {
     feature = AnyImageEffect(ExposureFeature(ev: parameters["Exposure2012"]!))
   } else {
     feature = AnyImageEffect(HighlightsShadowsFeature(
@@ -188,6 +199,12 @@ for item in study.cases where item.role == arguments[3] {
   for (name, selection) in selections {
     let rendered = try FeatureRenderer(adjustmentRendering: selection).makeImage(from: source, feature: feature)
     let actual = pixels(rendered)
+    if let samplesURL, arguments[6] == "--samples" {
+      let suffix = name == "standard" ? "standard" : "grading"
+      try actual.withUnsafeBytes {
+        try Data($0).write(to: samplesURL.appending(path: "\(item.id)-\(suffix).f32"), options: .withoutOverwriting)
+      }
+    }
     var absolute: [Float] = []
     var response: [Float] = []
     for index in stride(from: 0, to: actual.count, by: 4) {

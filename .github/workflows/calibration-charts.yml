@@ -37,6 +37,7 @@ jobs:
           python3 -m pip install -r tools/LightroomComparison/requirements.txt
           python3 -m unittest discover -s tools/LightroomComparison/A10 -p 'test_*.py'
           python3 -m unittest discover -s tests -p 'test_exposure_accuracy.py'
+          python3 -m unittest discover -s tests -p 'test_tonal_formulas.py'
           python3 tools/LightroomComparison/A10/check_evidence_guards.py .tmp/evidence-guards
           test ! -e "$BRIGHTROOM_CHECKOUT/Tools/LightroomComparison"
       - name: Replay the original calibrated chart checks

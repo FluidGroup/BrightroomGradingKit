@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 .tmp/
 runs/
+Demo/*.xcodeproj/
+Demo/*.xcworkspace/
+Demo/Derived/

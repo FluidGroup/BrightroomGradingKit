@@ -2,6 +2,8 @@
 
 Synthetic Lightroom reference data for measuring and developing Brightroom's image adjustments. This initial dataset contains no photographic cases, RAW files, or transport archives. It does not yet implement a Swift rendering backend.
 
+[XMP Lab](Demo/README.md) is a separate iPhone/iPad demo for importing Lightroom XMPs and previewing approximate mappings through BrightroomParametric. It does not bundle the reference corpus or reproduce Adobe rendering.
+
 ## Dataset
 
 - `assets/`: original TIFF, XMP and ICC bytes, deduplicated by SHA-256 filename.

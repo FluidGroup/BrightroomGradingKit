@@ -1,0 +1,929 @@
+{
+  "role": "within-calibration development",
+  "sourceModelSHA256": "c26810d4444f91334833db59f9e6d9facfcff001df3745e715647b7e8bfe1aae",
+  "sourceManifestSHA256": "68d5a9b9def6c9a48ed438a9f021959dc929c7d446a8ba61e31d23777903bb48",
+  "folds": [
+    {
+      "heldMagnitude": 25,
+      "trainingIDs": [
+        "gk3-rgb-fit-32db57b431a5",
+        "gk3-rgb-fit-74238481c730",
+        "gk3-rgb-fit-d3dcb277f9af"
+      ],
+      "excludedIDs": [
+        "gk3-rgb-fit-56137cf6a194"
+      ],
+      "anchors": {
+        "75": {
+          "params": [
+            0.058898977132971216,
+            0.33236296382588404,
+            2.760454041704738
+          ],
+          "correction": [
+            [
+              -0.010289480262529,
+              -0.004626570129656735
+            ],
+            [
+              0.03274695657336496,
+              0.007587597904955561
+            ],
+            [
+              -0.00025408528168553636,
+              0.005119312823634346
+            ]
+          ],
+          "grayAnchorMAE": 0.0010531525368351054
+        },
+        "50": {
+          "params": [
+            0.028997752694864667,
+            0.14543371656801865,
+            2.945922972303771
+          ],
+          "correction": [
+            [
+              -0.00870182299640908,
+              -0.002509831332546753
+            ],
+            [
+              0.01803637660231915,
+              0.003786215555576328
+            ],
+            [
+              0.004270429519132484,
+              0.003336478426545886
+            ]
+          ],
+          "grayAnchorMAE": 0.0006667481745800277
+        },
+        "100": {
+          "params": [
+            0.10357558201002563,
+            0.7411140127700413,
+            2.4845546198625135
+          ],
+          "correction": [
+            [
+              -0.007821379316664108,
+              -0.00550155713542545
+            ],
+            [
+              0.008715352463319594,
+              0.015606323841073135
+            ],
+            [
+              0.0015327580734358474,
+              0.0015854448578618706
+            ]
+          ],
+          "grayAnchorMAE": 0.0010337655609010407
+        }
+      },
+      "weights": {
+        "linear": {
+          "0": 0.5,
+          "50": 0.5
+        },
+        "quadratic": {
+          "0": 0.3333333333333333,
+          "50": 1.0,
+          "75": -0.3333333333333333
+        },
+        "power": {
+          "0": 0.7990280911164994,
+          "50": 0.20097190888350056
+        }
+      },
+      "cases": [
+        {
+          "id": "gk3-rgb-fit-56137cf6a194",
+          "lut": {
+            "absoluteMAE": 0.0001182711755094417,
+            "responseMAE": 3.777131745076235e-05,
+            "absoluteP99": 0.0009214166548190406,
+            "responseP99": 0.0003345413424540311,
+            "grayResponseMAE": 3.492770764779961e-05,
+            "colorResponseMAE": 3.130615550105757e-05,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 7.00032301677591e-05,
+            "darkGrayResponseP99": 0.00048598206194583327
+          },
+          "toe-linear": {
+            "absoluteMAE": 0.0023717649151513568,
+            "responseMAE": 0.0023452882855242163,
+            "absoluteP99": 0.004448881434191809,
+            "responseP99": 0.0045093519810998905,
+            "grayResponseMAE": 0.0015510949692988678,
+            "colorResponseMAE": 0.0025641845611470595,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.0004401572171757962,
+            "darkGrayResponseP99": 0.0011863566010481867
+          },
+          "reference-linear": {
+            "absoluteMAE": 0.002249234983524301,
+            "responseMAE": 0.002228017318440729,
+            "absoluteP99": 0.00408586859703064,
+            "responseP99": 0.004164084792137146,
+            "grayResponseMAE": 0.0015054785371586643,
+            "colorResponseMAE": 0.0024288805137268454,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.0006085123601645935,
+            "darkGrayResponseP99": 0.00143451988697052
+          },
+          "toe-quadratic": {
+            "absoluteMAE": 0.002742696228872951,
+            "responseMAE": 0.0027660786365298995,
+            "absoluteP99": 0.006211782147183265,
+            "responseP99": 0.0061277025621881975,
+            "grayResponseMAE": 0.001734914515644105,
+            "colorResponseMAE": 0.0030318512614244653,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.0006818935861139081,
+            "darkGrayResponseP99": 0.0011254384434797593
+          },
+          "reference-quadratic": {
+            "absoluteMAE": 0.0027188305799057634,
+            "responseMAE": 0.0027494339179759573,
+            "absoluteP99": 0.00495479504267371,
+            "responseP99": 0.005066176876425743,
+            "grayResponseMAE": 0.0017794491007797858,
+            "colorResponseMAE": 0.003025937048944875,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.00043298049017842467,
+            "darkGrayResponseP99": 0.0012054002533356326
+          },
+          "toe-power": {
+            "absoluteMAE": 0.004100854778375549,
+            "responseMAE": 0.0041255383560992375,
+            "absoluteP99": 0.007255658393833908,
+            "responseP99": 0.007107259565126589,
+            "grayResponseMAE": 0.0029245021445014623,
+            "colorResponseMAE": 0.004413269722488462,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.0023343358282694924,
+            "darkGrayResponseP99": 0.0035714000522369047
+          },
+          "reference-power": {
+            "absoluteMAE": 0.004026629581015753,
+            "responseMAE": 0.004049848642477576,
+            "absoluteP99": 0.007381036172513428,
+            "responseP99": 0.007273454304305815,
+            "grayResponseMAE": 0.0029087364490058354,
+            "colorResponseMAE": 0.004341755883857287,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.0021321355965460364,
+            "darkGrayResponseP99": 0.0034224932037315303
+          }
+        }
+      ],
+      "power": 2.3149342340139376
+    },
+    {
+      "heldMagnitude": 50,
+      "trainingIDs": [
+        "gk3-rgb-fit-32db57b431a5",
+        "gk3-rgb-fit-56137cf6a194",
+        "gk3-rgb-fit-d3dcb277f9af"
+      ],
+      "excludedIDs": [
+        "gk3-rgb-fit-74238481c730",
+        "gk3-surround-dark-84402d716416",
+        "gk3-surround-light-954cce181f5c"
+      ],
+      "anchors": {
+        "75": {
+          "params": [
+            0.058898977132971216,
+            0.33236296382588404,
+            2.760454041704738
+          ],
+          "correction": [
+            [
+              -0.010289480262529,
+              -0.004626570129656735
+            ],
+            [
+              0.03274695657336496,
+              0.007587597904955561
+            ],
+            [
+              -0.00025408528168553636,
+              0.005119312823634346
+            ]
+          ],
+          "grayAnchorMAE": 0.0010531525368351054
+        },
+        "25": {
+          "params": [
+            0.011979341816377925,
+            0.05771066445999575,
+            3.1065850139551596
+          ],
+          "correction": [
+            [
+              -0.003779331680920082,
+              -0.0010649638351505973
+            ],
+            [
+              0.006537310336642968,
+              0.0016347768753080122
+            ],
+            [
+              0.0023482386038124383,
+              0.0015357656219325108
+            ]
+          ],
+          "grayAnchorMAE": 0.00032011385822719863
+        },
+        "100": {
+          "params": [
+            0.10357558201002563,
+            0.7411140127700413,
+            2.4845546198625135
+          ],
+          "correction": [
+            [
+              -0.007821379316664108,
+              -0.00550155713542545
+            ],
+            [
+              0.008715352463319594,
+              0.015606323841073135
+            ],
+            [
+              0.0015327580734358474,
+              0.0015854448578618706
+            ]
+          ],
+          "grayAnchorMAE": 0.0010337655609010407
+        }
+      },
+      "weights": {
+        "linear": {
+          "25": 0.5,
+          "75": 0.5
+        },
+        "quadratic": {
+          "0": -0.3333333333333333,
+          "25": 1.0,
+          "75": 0.3333333333333333
+        },
+        "power": {
+          "25": 0.6934014143400349,
+          "75": 0.30659858565996506
+        }
+      },
+      "cases": [
+        {
+          "id": "gk3-rgb-fit-74238481c730",
+          "lut": {
+            "absoluteMAE": 0.00011988449002376159,
+            "responseMAE": 4.14413986482814e-05,
+            "absoluteP99": 0.0009238122001988813,
+            "responseP99": 0.0003190393508702982,
+            "grayResponseMAE": 3.6317665138971385e-05,
+            "colorResponseMAE": 3.4531232643228275e-05,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 6.59165728219646e-05,
+            "darkGrayResponseP99": 0.00035492260940372944
+          },
+          "toe-linear": {
+            "absoluteMAE": 0.00644177762687911,
+            "responseMAE": 0.006421085625102,
+            "absoluteP99": 0.013198347076786097,
+            "responseP99": 0.013234953498053564,
+            "grayResponseMAE": 0.00418883243123459,
+            "colorResponseMAE": 0.007095716883515729,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.0007858504816707705,
+            "darkGrayResponseP99": 0.0019254759143316792
+          },
+          "reference-linear": {
+            "absoluteMAE": 0.006223766721437847,
+            "responseMAE": 0.006188221247522428,
+            "absoluteP99": 0.011444190982729197,
+            "responseP99": 0.011332846246659756,
+            "grayResponseMAE": 0.00409965401562334,
+            "colorResponseMAE": 0.006838928420473366,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.000996417753426803,
+            "darkGrayResponseP99": 0.003241530619561672
+          },
+          "toe-quadratic": {
+            "absoluteMAE": 0.003355016396724974,
+            "responseMAE": 0.003325208949320276,
+            "absoluteP99": 0.0071064039079083985,
+            "responseP99": 0.00715120101897132,
+            "grayResponseMAE": 0.0020364197844465917,
+            "colorResponseMAE": 0.003637240060432086,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.0008429569975749094,
+            "darkGrayResponseP99": 0.001604668827770283
+          },
+          "reference-quadratic": {
+            "absoluteMAE": 0.002793329092836852,
+            "responseMAE": 0.0027494339179759573,
+            "absoluteP99": 0.005193581183751423,
+            "responseP99": 0.005066176876425743,
+            "grayResponseMAE": 0.0017794491007797853,
+            "colorResponseMAE": 0.0030259370489448744,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.0004329804901784249,
+            "darkGrayResponseP99": 0.0012054002533356326
+          },
+          "toe-power": {
+            "absoluteMAE": 0.0025349631195933633,
+            "responseMAE": 0.0025366575682916333,
+            "absoluteP99": 0.008493429933813908,
+            "responseP99": 0.008558226223754004,
+            "grayResponseMAE": 0.00113492853313922,
+            "colorResponseMAE": 0.002697986132076935,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.0021868245533592542,
+            "darkGrayResponseP99": 0.003114345519916826
+          },
+          "reference-power": {
+            "absoluteMAE": 0.0016607820634956102,
+            "responseMAE": 0.0016691181454214707,
+            "absoluteP99": 0.0050365704579637665,
+            "responseP99": 0.00503540167033404,
+            "grayResponseMAE": 0.0009290233905832486,
+            "colorResponseMAE": 0.0017618698875007095,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.001419187256685328,
+            "darkGrayResponseP99": 0.0019852070071399545
+          }
+        },
+        {
+          "id": "gk3-surround-dark-84402d716416",
+          "lut": {
+            "absoluteMAE": 5.1107188767496314e-05,
+            "responseMAE": 7.973399633598444e-06,
+            "absoluteP99": 0.00017535686492919922,
+            "responseP99": 8.311867713928223e-05,
+            "grayResponseMAE": 7.973399633598444e-06,
+            "colorResponseMAE": null,
+            "darkGrayPixels": 237504,
+            "darkGrayResponseMAE": 6.2196583612287565e-06,
+            "darkGrayResponseP99": 6.050826050341129e-05
+          },
+          "toe-linear": {
+            "absoluteMAE": 0.0010631644937757556,
+            "responseMAE": 0.0010952621638927584,
+            "absoluteP99": 0.007610593619220896,
+            "responseP99": 0.007576773595279002,
+            "grayResponseMAE": 0.0010952621638927584,
+            "colorResponseMAE": null,
+            "darkGrayPixels": 237504,
+            "darkGrayResponseMAE": 0.0006533307217277562,
+            "darkGrayResponseP99": 0.0010085357591900733
+          },
+          "toe-quadratic": {
+            "absoluteMAE": 0.0006433674353908647,
+            "responseMAE": 0.0006751464238992237,
+            "absoluteP99": 0.0036637240555852935,
+            "responseP99": 0.003656768922977671,
+            "grayResponseMAE": 0.0006751464238992237,
+            "colorResponseMAE": null,
+            "darkGrayPixels": 237504,
+            "darkGrayResponseMAE": 0.0004915917491401574,
+            "darkGrayResponseP99": 0.0011395103046461979
+          },
+          "toe-power": {
+            "absoluteMAE": 0.0008802180244409953,
+            "responseMAE": 0.0009153367460748543,
+            "absoluteP99": 0.0028697062653433338,
+            "responseP99": 0.0028606547990480055,
+            "grayResponseMAE": 0.0009153367460748543,
+            "colorResponseMAE": null,
+            "darkGrayPixels": 237504,
+            "darkGrayResponseMAE": 0.000928429823964335,
+            "darkGrayResponseP99": 0.002894248816099343
+          }
+        },
+        {
+          "id": "gk3-surround-light-954cce181f5c",
+          "lut": {
+            "absoluteMAE": 0.00015724849237158667,
+            "responseMAE": 1.612190236305322e-05,
+            "absoluteP99": 0.00017535686492919922,
+            "responseP99": 8.311867713928223e-05,
+            "grayResponseMAE": 1.612190236305322e-05,
+            "colorResponseMAE": null,
+            "darkGrayPixels": 8128,
+            "darkGrayResponseMAE": 6.776265242808408e-05,
+            "darkGrayResponseP99": 0.0003551738918758929
+          },
+          "toe-linear": {
+            "absoluteMAE": 0.0016586872147186,
+            "responseMAE": 0.0015163240189894843,
+            "absoluteP99": 0.007610593619220896,
+            "responseP99": 0.007576773595279002,
+            "grayResponseMAE": 0.0015163240189894843,
+            "colorResponseMAE": null,
+            "darkGrayPixels": 8128,
+            "darkGrayResponseMAE": 0.0008060453679786302,
+            "darkGrayResponseP99": 0.001882566160364238
+          },
+          "toe-quadratic": {
+            "absoluteMAE": 0.0011286569511641585,
+            "responseMAE": 0.000985975127551493,
+            "absoluteP99": 0.0036637240555852935,
+            "responseP99": 0.003656768922977671,
+            "grayResponseMAE": 0.000985975127551493,
+            "colorResponseMAE": null,
+            "darkGrayPixels": 8128,
+            "darkGrayResponseMAE": 0.0008704078737635677,
+            "darkGrayResponseP99": 0.0016171566140548094
+          },
+          "toe-power": {
+            "absoluteMAE": 0.0007002397921961498,
+            "responseMAE": 0.0005608977619311032,
+            "absoluteP99": 0.0028697062653433338,
+            "responseP99": 0.0028606547990480055,
+            "grayResponseMAE": 0.0005608977619311032,
+            "colorResponseMAE": null,
+            "darkGrayPixels": 8128,
+            "darkGrayResponseMAE": 0.0022490164003818387,
+            "darkGrayResponseP99": 0.0031190895822454934
+          }
+        }
+      ],
+      "power": 2.620690754742327
+    },
+    {
+      "heldMagnitude": 75,
+      "trainingIDs": [
+        "gk3-rgb-fit-56137cf6a194",
+        "gk3-rgb-fit-74238481c730",
+        "gk3-rgb-fit-d3dcb277f9af"
+      ],
+      "excludedIDs": [
+        "gk3-rgb-fit-32db57b431a5"
+      ],
+      "anchors": {
+        "25": {
+          "params": [
+            0.011979341816377925,
+            0.05771066445999575,
+            3.1065850139551596
+          ],
+          "correction": [
+            [
+              -0.003779331680920082,
+              -0.0010649638351505973
+            ],
+            [
+              0.006537310336642968,
+              0.0016347768753080122
+            ],
+            [
+              0.0023482386038124383,
+              0.0015357656219325108
+            ]
+          ],
+          "grayAnchorMAE": 0.00032011385822719863
+        },
+        "50": {
+          "params": [
+            0.028997752694864667,
+            0.14543371656801865,
+            2.945922972303771
+          ],
+          "correction": [
+            [
+              -0.00870182299640908,
+              -0.002509831332546753
+            ],
+            [
+              0.01803637660231915,
+              0.003786215555576328
+            ],
+            [
+              0.004270429519132484,
+              0.003336478426545886
+            ]
+          ],
+          "grayAnchorMAE": 0.0006667481745800277
+        },
+        "100": {
+          "params": [
+            0.10357558201002563,
+            0.7411140127700413,
+            2.4845546198625135
+          ],
+          "correction": [
+            [
+              -0.007821379316664108,
+              -0.00550155713542545
+            ],
+            [
+              0.008715352463319594,
+              0.015606323841073135
+            ],
+            [
+              0.0015327580734358474,
+              0.0015854448578618706
+            ]
+          ],
+          "grayAnchorMAE": 0.0010337655609010407
+        }
+      },
+      "weights": {
+        "linear": {
+          "50": 0.5,
+          "100": 0.5
+        },
+        "quadratic": {
+          "25": -0.3333333333333333,
+          "50": 1.0,
+          "100": 0.3333333333333333
+        },
+        "power": {
+          "50": 0.6121003835373063,
+          "100": 0.38789961646269366
+        }
+      },
+      "cases": [
+        {
+          "id": "gk3-rgb-fit-32db57b431a5",
+          "lut": {
+            "absoluteMAE": 0.012205797814243467,
+            "responseMAE": 0.012175505810225244,
+            "absoluteP99": 0.025961190462112427,
+            "responseP99": 0.026020407676696777,
+            "grayResponseMAE": 0.007493356963667861,
+            "colorResponseMAE": 0.01353871255145932,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.0012315520373504495,
+            "darkGrayResponseP99": 0.0026454087310412433
+          },
+          "toe-linear": {
+            "absoluteMAE": 0.012936154780820192,
+            "responseMAE": 0.012924377843283805,
+            "absoluteP99": 0.02962510366156934,
+            "responseP99": 0.029782865878594245,
+            "grayResponseMAE": 0.007813867672842773,
+            "colorResponseMAE": 0.01433849517627972,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.0020265133299827713,
+            "darkGrayResponseP99": 0.003410391136138502
+          },
+          "reference-linear": {
+            "absoluteMAE": 0.012218950734398219,
+            "responseMAE": 0.0121817549067159,
+            "absoluteP99": 0.026004433631896973,
+            "responseP99": 0.026048182044178247,
+            "grayResponseMAE": 0.007515347678924146,
+            "colorResponseMAE": 0.01354711538702908,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.0012579710978000206,
+            "darkGrayResponseP99": 0.002726431979681365
+          },
+          "lut-endpoints-linear": {
+            "absoluteMAE": 0.012205797845615608,
+            "responseMAE": 0.01217550582296046,
+            "absoluteP99": 0.02596120536327362,
+            "responseP99": 0.02602045238018036,
+            "grayResponseMAE": 0.0074933573303711054,
+            "colorResponseMAE": 0.013538712563757813,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.0012315520821260968,
+            "darkGrayResponseP99": 0.00264540868010954
+          },
+          "toe-quadratic": {
+            "absoluteMAE": 0.006352563838873832,
+            "responseMAE": 0.006339621807100015,
+            "absoluteP99": 0.01973362848671055,
+            "responseP99": 0.019863869287086666,
+            "grayResponseMAE": 0.0032570606328942374,
+            "colorResponseMAE": 0.007001613151736129,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.0022398689762478273,
+            "darkGrayResponseP99": 0.004305808657438764
+          },
+          "reference-quadratic": {
+            "absoluteMAE": 0.00502571894664601,
+            "responseMAE": 0.004993713996996092,
+            "absoluteP99": 0.011899410493545773,
+            "responseP99": 0.011892166299124554,
+            "grayResponseMAE": 0.0027829702040487823,
+            "colorResponseMAE": 0.0055186514989872095,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.001409600205537969,
+            "darkGrayResponseP99": 0.0025996494417389257
+          },
+          "toe-power": {
+            "absoluteMAE": 0.007067594050480332,
+            "responseMAE": 0.0070577860824490735,
+            "absoluteP99": 0.021835262535341397,
+            "responseP99": 0.021969128673981257,
+            "grayResponseMAE": 0.0035847840498294007,
+            "colorResponseMAE": 0.007758669290416529,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.0030762751110949456,
+            "darkGrayResponseP99": 0.005644436639478997
+          },
+          "reference-power": {
+            "absoluteMAE": 0.005630812785851756,
+            "responseMAE": 0.005594536213043754,
+            "absoluteP99": 0.012303254560121005,
+            "responseP99": 0.012296521764066017,
+            "grayResponseMAE": 0.0031195264635257226,
+            "colorResponseMAE": 0.006150576275092231,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.0022544695192591585,
+            "darkGrayResponseP99": 0.004200878360434694
+          },
+          "lut-endpoints-power": {
+            "absoluteMAE": 0.0056166088668676275,
+            "responseMAE": 0.0055874485993625935,
+            "absoluteP99": 0.012297244687101277,
+            "responseP99": 0.01229109073144638,
+            "grayResponseMAE": 0.0031041526457503874,
+            "colorResponseMAE": 0.006140305505051027,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.0022344034083576904,
+            "darkGrayResponseP99": 0.004150924536851355
+          }
+        }
+      ],
+      "power": 2.3604452871817427
+    },
+    {
+      "heldMagnitude": 100,
+      "trainingIDs": [
+        "gk3-rgb-fit-32db57b431a5",
+        "gk3-rgb-fit-56137cf6a194",
+        "gk3-rgb-fit-74238481c730"
+      ],
+      "excludedIDs": [
+        "gk3-rgb-fit-d3dcb277f9af",
+        "gk3-surround-dark-a1abaae476f7",
+        "gk3-surround-light-cd10aab2219c"
+      ],
+      "anchors": {
+        "75": {
+          "params": [
+            0.058898977132971216,
+            0.33236296382588404,
+            2.760454041704738
+          ],
+          "correction": [
+            [
+              -0.010289480262529,
+              -0.004626570129656735
+            ],
+            [
+              0.03274695657336496,
+              0.007587597904955561
+            ],
+            [
+              -0.00025408528168553636,
+              0.005119312823634346
+            ]
+          ],
+          "grayAnchorMAE": 0.0010531525368351054
+        },
+        "25": {
+          "params": [
+            0.011979341816377925,
+            0.05771066445999575,
+            3.1065850139551596
+          ],
+          "correction": [
+            [
+              -0.003779331680920082,
+              -0.0010649638351505973
+            ],
+            [
+              0.006537310336642968,
+              0.0016347768753080122
+            ],
+            [
+              0.0023482386038124383,
+              0.0015357656219325108
+            ]
+          ],
+          "grayAnchorMAE": 0.00032011385822719863
+        },
+        "50": {
+          "params": [
+            0.028997752694864667,
+            0.14543371656801865,
+            2.945922972303771
+          ],
+          "correction": [
+            [
+              -0.00870182299640908,
+              -0.002509831332546753
+            ],
+            [
+              0.01803637660231915,
+              0.003786215555576328
+            ],
+            [
+              0.004270429519132484,
+              0.003336478426545886
+            ]
+          ],
+          "grayAnchorMAE": 0.0006667481745800277
+        }
+      },
+      "weights": {
+        "linear": {
+          "50": -1.0,
+          "75": 2.0
+        },
+        "quadratic": {
+          "25": 1.0,
+          "50": -3.0,
+          "75": 3.0
+        },
+        "power": {
+          "50": -1.3270378443318935,
+          "75": 2.3270378443318935
+        }
+      },
+      "cases": [
+        {
+          "id": "gk3-rgb-fit-d3dcb277f9af",
+          "lut": {
+            "absoluteMAE": 0.00014620390178644556,
+            "responseMAE": 7.858790338353895e-05,
+            "absoluteP99": 0.0009236575569957495,
+            "responseP99": 0.00044167041778564453,
+            "grayResponseMAE": 0.00010953144490804073,
+            "colorResponseMAE": 6.693055214455112e-05,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.00012212049625521642,
+            "darkGrayResponseP99": 0.0003546510124579072
+          },
+          "toe-linear": {
+            "absoluteMAE": 0.025449935574274857,
+            "responseMAE": 0.025483866155033813,
+            "absoluteP99": 0.05047798003224911,
+            "responseP99": 0.05055287453765378,
+            "grayResponseMAE": 0.01456977325347345,
+            "colorResponseMAE": 0.02850326991193504,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.00153873681911131,
+            "darkGrayResponseP99": 0.0034433134410254695
+          },
+          "reference-linear": {
+            "absoluteMAE": 0.024347265689244425,
+            "responseMAE": 0.0243635098134318,
+            "absoluteP99": 0.052117228507995605,
+            "responseP99": 0.052096364088356495,
+            "grayResponseMAE": 0.015030695357848293,
+            "colorResponseMAE": 0.02709423077405816,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.002515942195600041,
+            "darkGrayResponseP99": 0.00545286395936273
+          },
+          "toe-quadratic": {
+            "absoluteMAE": 0.01592682088715726,
+            "responseMAE": 0.01596500705561375,
+            "absoluteP99": 0.045216352085904056,
+            "responseP99": 0.04529877676381529,
+            "grayResponseMAE": 0.007224054490391139,
+            "colorResponseMAE": 0.01790359324474327,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.0022254945992953652,
+            "darkGrayResponseP99": 0.004014577429361777
+          },
+          "reference-quadratic": {
+            "absoluteMAE": 0.014963552214844123,
+            "responseMAE": 0.014981141990988277,
+            "absoluteP99": 0.03565776348114014,
+            "responseP99": 0.035676498897373676,
+            "grayResponseMAE": 0.00834891061214635,
+            "colorResponseMAE": 0.016555954496961633,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.004228800616613905,
+            "darkGrayResponseP99": 0.00779894832521677
+          },
+          "toe-power": {
+            "absoluteMAE": 0.01900111420130733,
+            "responseMAE": 0.01903615417239576,
+            "absoluteP99": 0.04505794063819213,
+            "responseP99": 0.04509550813539409,
+            "grayResponseMAE": 0.009878168233449343,
+            "colorResponseMAE": 0.021244282560901846,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.002599146602535906,
+            "darkGrayResponseP99": 0.004562375573478508
+          },
+          "reference-power": {
+            "absoluteMAE": 0.018107960265639843,
+            "responseMAE": 0.01812320437693216,
+            "absoluteP99": 0.039500428375161656,
+            "responseP99": 0.03941121132844744,
+            "grayResponseMAE": 0.010833708164463936,
+            "colorResponseMAE": 0.020038373443305835,
+            "darkGrayPixels": 4208,
+            "darkGrayResponseMAE": 0.004380921644401375,
+            "darkGrayResponseP99": 0.00794195865238144
+          }
+        },
+        {
+          "id": "gk3-surround-dark-a1abaae476f7",
+          "lut": {
+            "absoluteMAE": 5.843298836999411e-05,
+            "responseMAE": 1.7767673505308945e-05,
+            "absoluteP99": 0.0003116726875305176,
+            "responseP99": 0.00027195067377761006,
+            "grayResponseMAE": 1.7767673505308945e-05,
+            "colorResponseMAE": null,
+            "darkGrayPixels": 237504,
+            "darkGrayResponseMAE": 8.207010302373173e-06,
+            "darkGrayResponseP99": 0.0001588944433024153
+          },
+          "toe-linear": {
+            "absoluteMAE": 0.0020934085523474115,
+            "responseMAE": 0.002055860592428153,
+            "absoluteP99": 0.03390300904355792,
+            "responseP99": 0.03390886503800583,
+            "grayResponseMAE": 0.002055860592428153,
+            "colorResponseMAE": null,
+            "darkGrayPixels": 237504,
+            "darkGrayResponseMAE": 0.0002926008533986611,
+            "darkGrayResponseP99": 0.0023477041511194095
+          },
+          "toe-quadratic": {
+            "absoluteMAE": 0.0012057777188903638,
+            "responseMAE": 0.001244711227065994,
+            "absoluteP99": 0.018903524589159226,
+            "responseP99": 0.018898098028793164,
+            "grayResponseMAE": 0.001244711227065994,
+            "colorResponseMAE": null,
+            "darkGrayPixels": 237504,
+            "darkGrayResponseMAE": 0.0004450026459205549,
+            "darkGrayResponseP99": 0.0034306534340271602
+          },
+          "toe-power": {
+            "absoluteMAE": 0.001584496844635317,
+            "responseMAE": 0.001546769659147189,
+            "absoluteP99": 0.024602558901709037,
+            "responseP99": 0.02460255871733441,
+            "grayResponseMAE": 0.001546769659147189,
+            "colorResponseMAE": null,
+            "darkGrayPixels": 237504,
+            "darkGrayResponseMAE": 0.0004217270086335493,
+            "darkGrayResponseP99": 0.0039549661095871005
+          }
+        },
+        {
+          "id": "gk3-surround-light-cd10aab2219c",
+          "lut": {
+            "absoluteMAE": 0.0002550094392595459,
+            "responseMAE": 0.00011629916945604668,
+            "absoluteP99": 0.0003116726875305176,
+            "responseP99": 0.00027195067377761006,
+            "grayResponseMAE": 0.00011629916945604668,
+            "colorResponseMAE": null,
+            "darkGrayPixels": 8128,
+            "darkGrayResponseMAE": 0.00012583401505475282,
+            "darkGrayResponseP99": 0.0003546510124579072
+          },
+          "toe-linear": {
+            "absoluteMAE": 0.0024746429070299516,
+            "responseMAE": 0.0024565009514929646,
+            "absoluteP99": 0.03390300904355792,
+            "responseP99": 0.03390886503800583,
+            "grayResponseMAE": 0.0024565009514929646,
+            "colorResponseMAE": null,
+            "darkGrayPixels": 8128,
+            "darkGrayResponseMAE": 0.0015776166343592064,
+            "darkGrayResponseP99": 0.0033824168743749813
+          },
+          "toe-quadratic": {
+            "absoluteMAE": 0.0013607901926157241,
+            "responseMAE": 0.001225211122026902,
+            "absoluteP99": 0.018903524589159226,
+            "responseP99": 0.018898098028793164,
+            "grayResponseMAE": 0.001225211122026902,
+            "colorResponseMAE": null,
+            "darkGrayPixels": 8128,
+            "darkGrayResponseMAE": 0.002283420306461372,
+            "darkGrayResponseP99": 0.00401141726404685
+          },
+          "toe-power": {
+            "absoluteMAE": 0.0014307969273863396,
+            "responseMAE": 0.0012950247960382137,
+            "absoluteP99": 0.024602558901709037,
+            "responseP99": 0.02460255871733441,
+            "grayResponseMAE": 0.0012950247960382137,
+            "colorResponseMAE": null,
+            "darkGrayPixels": 8128,
+            "darkGrayResponseMAE": 0.002667258452848106,
+            "darkGrayResponseP99": 0.00455779012605502
+          }
+        }
+      ],
+      "power": 1.83961124242493
+    }
+  ]
+}

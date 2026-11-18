@@ -137,6 +137,10 @@ additional held-out strengths/inputs before making a new generalization claim.
 
 ## Reproduce
 
+The follow-up [negative Blacks strength ablation](negative-blacks-folds.md)
+separates error from fitting the tone curve from error introduced by
+interpolating between slider settings. It does not reuse −37 as a holdout.
+
 Use macOS/Xcode and Python 3.12 with NumPy 2.5.5 and SciPy 1.18.1 for the recorded
 fit. SciPy is a research-only fitting dependency, imported lazily; it is not an
 app dependency or needed by the formula unit tests/evaluator.

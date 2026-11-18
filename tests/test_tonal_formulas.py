@@ -1,6 +1,7 @@
 import importlib.util
 import json
 from pathlib import Path
+import runpy
 import tempfile
 import unittest
 
@@ -86,6 +87,45 @@ class TonalFormulaTests(unittest.TestCase):
       TONAL.write_new(path, {'first': True})
       with self.assertRaises(FileExistsError):
         TONAL.write_new(path, {'second': True})
+
+
+class NegativeBlacksFoldTests(unittest.TestCase):
+  @classmethod
+  def setUpClass(cls):
+    cls.fold = runpy.run_path(str(ROOT / 'scripts/negative-blacks-folds.py'))
+
+  def test_holdout_excludes_every_background_at_the_same_strength(self):
+    cases = [(dict(id=str(i), role='calibration', parameters={'Blacks2012': p}),)
+      for i, p in enumerate([-25, -50, -50, -50, -75, -100])]
+    train, held = self.fold['split'](cases, 50)
+    self.assertEqual(train, [cases[i] for i in (0, 4, 5)])
+    self.assertEqual(held, cases[1:4])
+    for change in [dict(role='validation'), dict(parameters={'Blacks2012': -37}),
+        dict(parameters={'Blacks2012': -50, 'Whites2012': 1})]:
+      with self.assertRaises(ValueError):
+        self.fold['split']([({**cases[1][0], **change},)], 50)
+
+  def test_linear_and_quadratic_weights_recover_polynomials(self):
+    for count in [2, 3]:
+      for at in [25, 50, 75, 100]:
+        knots = sorted({0, 25, 50, 75, 100}-{at})
+        w = self.fold['weights'](knots, at, count)
+        self.assertNotIn(at, w)
+        for d in range(count):
+          self.assertAlmostEqual(sum(v*k**d for k, v in w.items()), at**d)
+
+  def test_strength_warp_preserves_both_knots_and_identity_warp(self):
+    pw = self.fold['power_weights']
+    self.assertEqual(pw([50, 100], 50, 2.3), {50: 1, 100: 0})
+    self.assertEqual(pw([50, 100], 100, 2.3), {50: 0, 100: 1})
+    self.assertEqual(pw([50, 100], 75, 1), {50: .5, 100: .5})
+
+  def test_toe_clips_at_encoded_black_point_and_preserves_white(self):
+    x = np.linspace(0, 1, 4097)
+    y = self.fold['toe'](x, [.125, .4, 2.5])
+    self.assertTrue(np.all(y[x <= .125**2] == 0))
+    self.assertTrue(np.all(np.diff(y) >= 0))
+    self.assertEqual(y[-1], 1)
 
 
 if __name__ == '__main__':

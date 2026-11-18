@@ -109,6 +109,36 @@ struct XMPPresetTests {
     }
   }
 
+  @Test func presetFileImportChecksExtensionAndCameraRawContents() async throws {
+    let directory = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString)
+    try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: false)
+    defer { try? FileManager.default.removeItem(at: directory) }
+
+    let data = Data("""
+      <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+        xmlns:c="http://ns.adobe.com/camera-raw-settings/1.0/">
+        <rdf:Description c:Exposure2012="0.5"/>
+      </rdf:RDF>
+      """.utf8)
+    let renderer = PreviewRenderer()
+    for filename in ["Preset.XMP", "Preset.xml"] {
+      let url = directory.appending(path: filename)
+      try data.write(to: url)
+      let preset = try await renderer.preset(at: url)
+      #expect(preset.settings["Exposure2012"] == ["0.5"])
+    }
+
+    let unrelatedFile = directory.appending(path: "Not a preset.txt")
+    try data.write(to: unrelatedFile)
+    let malformedPreset = directory.appending(path: "Malformed.xmp")
+    try Data("<broken".utf8).write(to: malformedPreset)
+    for url in [unrelatedFile, malformedPreset] {
+      await #expect(throws: XMPPreset.ImportError.self) {
+        try await renderer.preset(at: url)
+      }
+    }
+  }
+
   @Test func neutralAndExposureRenderThroughBrightroom() async throws {
     let renderer = PreviewRenderer()
     let source = try await renderer.exampleImage()

@@ -13,6 +13,10 @@ actor PreviewRenderer {
   ])
 
   func preset(at url: URL) throws -> XMPPreset {
+    guard ["xmp", "xml"].contains(url.pathExtension.lowercased()) else {
+      throw XMPPreset.ImportError.invalid("Choose a Lightroom .xmp file.")
+    }
+
     let scoped = url.startAccessingSecurityScopedResource()
     defer {
       if scoped {

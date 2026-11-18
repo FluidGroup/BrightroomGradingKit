@@ -75,9 +75,8 @@ struct GradingDemoView: View {
       }
       .fileImporter(
         isPresented: $showsImporter,
-        allowedContentTypes: importsPreset
-          ? [UTType(importedAs: "com.adobe.xmp", conformingTo: .xml), .xml]
-          : [.jpeg, .png, .heic, .tiff]
+        // Some file providers report XMPs as generic data. Validate after selection instead.
+        allowedContentTypes: importsPreset ? [.item] : [.jpeg, .png, .heic, .tiff]
       ) { result in
         switch result {
         case .success(let url):

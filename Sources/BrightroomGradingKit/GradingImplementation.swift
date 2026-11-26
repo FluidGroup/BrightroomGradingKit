@@ -42,6 +42,7 @@ public struct GradingImplementation: Sendable {
   public func install(into setup: inout AdjustmentRendering.Setup) {
     setup.replace(ExposureFeature.self, with: exposure)
     setup.replace(SaturationFeature.self, with: saturation)
+    setup.replace(VibranceFeature.self, with: vibrance)
     setup.replace(HighlightsFeature.self, with: highlights)
     setup.replace(ShadowsFeature.self, with: shadows)
     setup.replace(HighlightsShadowsFeature.self, with: highlightsShadows)
@@ -76,7 +77,13 @@ public struct GradingImplementation: Sendable {
   public var saturation: AdjustmentRendering.Implementation<SaturationFeature> {
     Self.implementation("saturation") { feature, image, _ in
       guard feature.value.isFinite, feature.value != 0 else { return image }
-      return try SaturationRecipe.apply(to: image, strength: min(max(feature.value, -1), 1))
+      return try ColorIntensityRecipe.apply(to: image, control: .saturation, strength: min(max(feature.value, -1), 1))
+    }
+  }
+
+  public var vibrance: AdjustmentRendering.Implementation<VibranceFeature> {
+    Self.implementation("vibrance", version: "1", calibration: "gk3-sdr-vibrance-v1") { feature, image, _ in
+      try ColorIntensityRecipe.apply(to: image, control: .vibrance, strength: feature.amount / 100)
     }
   }
 

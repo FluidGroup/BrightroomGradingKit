@@ -7,16 +7,20 @@ enum ColorAdjustmentMetalLibrary {
   }
 
   private static let loaded: Result<Data, any Error> = Result {
-    #if targetEnvironment(macCatalyst)
-    let platform = "catalyst"
+    #if BRIGHTROOM_GRADINGKIT_DEFAULT_LIBRARY
+    // Tuist's external-package integration does not run the build-tool plugin.
+    // The host's Metal build settings compile the kernels into the default
+    // library (runtime.md, "Tuist external packages").
+    let name = "default"
+    #elseif targetEnvironment(macCatalyst)
+    let name = "GradingKernels-catalyst"
     #elseif targetEnvironment(simulator)
-    let platform = "simulator"
+    let name = "GradingKernels-simulator"
     #elseif os(iOS)
-    let platform = "ios"
+    let name = "GradingKernels-ios"
     #else
-    let platform = "macos"
+    let name = "GradingKernels-macos"
     #endif
-    let name = "GradingKernels-\(platform)"
     guard let url = Bundle.module.url(forResource: name, withExtension: "metallib") else {
       throw GradingImplementation.RenderingError.missingLibrary(name)
     }

@@ -26,6 +26,23 @@ jobs:
           -default-test-execution-time-allowance 180 -collect-test-diagnostics never
           -skipMacroValidation -skipPackagePluginValidation
 
+  tuist-external-package:
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: maxim-lobanov/setup-xcode@v1.6.0
+        with:
+          xcode-version: '26.5'
+      - uses: jdx/mise-action@v3
+        with:
+          install_args: tuist@4.218.2
+      - name: Verify the kernels under Tuist's external-package integration
+        run: >-
+          mise exec tuist@4.218.2 --
+          python3 scripts/test-tuist-host.py
+          'platform=iOS Simulator,name=iPhone 17 Pro,OS=26.5'
+
   external-package:
     runs-on: macos-26
     timeout-minutes: 30

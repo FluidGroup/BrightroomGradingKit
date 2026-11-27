@@ -224,9 +224,3 @@ struct GradingRenderingTests {
   }
   #endif
 }
-
-func makeGradingRendering(exposureShoulder: Double = 0.75) -> AdjustmentRendering {
-  var setup = AdjustmentRendering.Setup()
-  GradingImplementation(exposureShoulder: exposureShoulder).install(into: &setup)
-  return setup.makeRendering()
-}

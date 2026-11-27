@@ -119,13 +119,26 @@ none of the target's settings, so the kernels compile without `-fcikernel`.
 The condition, not the presence of a default library, selects it. A native
 build also has a `default.metallib`: SwiftPM's ordinary Metal pass compiles the
 sources without `-fcikernel`, and their `__METAL_CIKERNEL__` guards leave it
-empty. Missing settings fail closed: without the condition, rendering throws
-`missingLibrary("GradingKernels-<platform>")`; without the Metal flags, kernel
-creation throws because the library holds no kernels.
+empty. Missing settings fail closed. Without the condition, the loader throws
+`GradingImplementation.RenderingError.missingLibrary("GradingKernels-<platform>")`:
+Exposure rethrows it, and the other calculations throw Brightroom's
+`FeatureEvaluationError.kernelUnavailable` with it as the reason. Without the
+Metal flags, Core Image reports "Function does not exist in library data"
+because the library holds no kernels.
 
-Checked with Tuist 4.218.2 and Xcode 27.2 on macOS and the iOS Simulator: the
-default library holds the same 42 kernels as the plugin's library, and all
-fourteen installed calculations render pixels identical to a native build.
+The `tuist-external-package` CI job checks this with
+`scripts/test-tuist-host.py`. `tools/TuistHost` consumes the package through
+`.external(name:)` with the settings above, verbatim (the script compares
+them), and runs `GradingSetupIntegrationTests` on macOS and the iOS Simulator.
+Each build's default library must hold the plugin library's kernels, and on
+macOS every installed calculation must render exactly the pixels of a native
+build (`InstalledOutputTests`, which writes them only when
+`GRADINGKIT_OUTPUT_DIRECTORY` is set). Run it locally with Tuist on `PATH`:
+
+```sh
+mise exec tuist@4.218.2 -- \
+  python3 scripts/test-tuist-host.py 'platform=iOS Simulator,name=iPhone 17,OS=26.5'
+```
 
 ## Verification and replay
 

@@ -21,8 +21,7 @@ recompressed or regenerated during this migration.
 | HighlightStrength.bin | 8,580 | b1e8a0d40dc3635f979980373be4d9fc346c18b8ff041c5a2a50d80e7be212b1 |
 | HighlightShadowCalibration.json | 50,535 | 07a53bff7b3b7a5f6eae71dee3b874dfc69975186db4fcbd423e41614bf7ca85 |
 
-Total: **16,984,622 bytes**. Only these seven models and generated metallibs are
-runtime resources. The historical research/generator scripts and model-study
+The seven migrated models total **16,984,622 bytes**. The later [Vibrance calibration](docs/calibration/vibrance.md) adds a 3,442,267-byte runtime atlas derived from this repository’s SDR acquisition. The historical research/generator scripts and model-study
 notes live in [tools/LightroomComparison](tools/LightroomComparison) and
 [docs/calibration](docs/calibration). They were relocated from Brightroom
 [`7e470e9`](https://github.com/FluidGroup/Brightroom/commit/7e470e9f7a297e4eb1e17d7ceeb9c715944140e6):

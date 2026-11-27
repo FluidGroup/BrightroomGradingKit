@@ -94,9 +94,9 @@ struct Audit: Decodable {
 let arguments = CommandLine.arguments
 guard [6, 8].contains(arguments.count),
       ["calibration", "validation"].contains(arguments[3]),
-      ["exposure", "joint", "blacks", "negative-whites"].contains(arguments[4]),
+      ["exposure", "joint", "blacks", "negative-whites", "vibrance"].contains(arguments[4]),
       let shoulder = Double(arguments[5]) else {
-  print("Usage: grading-compare <corpus-root> <new-output.json> <calibration|validation> <exposure|joint|blacks|negative-whites> <shoulder> [--samples|--calibration-samples <new-directory>]")
+  print("Usage: grading-compare <corpus-root> <new-output.json> <calibration|validation> <exposure|joint|blacks|negative-whites|vibrance> <shoulder> [--samples|--calibration-samples <new-directory>]")
   throw ComparisonError.usage
 }
 let root = URL(fileURLWithPath: arguments[1])
@@ -143,14 +143,17 @@ func metrics(_ differences: [Float]) -> (mae: Double, p99: Float) {
 }
 
 var setup = AdjustmentRendering.Setup()
-GradingImplementation(exposureShoulder: shoulder).install(into: &setup)
+let grading = GradingImplementation(exposureShoulder: shoulder)
+grading.install(into: &setup)
+let gradingName = arguments[4] == "vibrance" ? "grading-vibrance" : "grading-shoulder-\(shoulder)"
 let selections: [(String, AdjustmentRendering)] = [
   ("standard", .standard),
-  ("grading-shoulder-\(shoulder)", setup.makeRendering()),
+  (gradingName, setup.makeRendering()),
 ]
 var results: [Measurement] = []
 let controls: [String: Set<String>] = [
   "exposure": ["Exposure2012"], "joint": ["Highlights2012", "Shadows2012"],
+  "vibrance": ["Vibrance"],
   "blacks": ["Blacks2012"], "negative-whites": ["Whites2012"],
 ]
 let allowed = controls[arguments[4]]!
@@ -185,7 +188,9 @@ for item in study.cases where item.role == arguments[3] {
     }
   }
   let feature: AnyImageEffect
-  if arguments[4] == "blacks" {
+  if arguments[4] == "vibrance" {
+    feature = AnyImageEffect(VibranceFeature(amount: parameters["Vibrance"]!))
+  } else if arguments[4] == "blacks" {
     feature = AnyImageEffect(BlacksFeature(amount: parameters["Blacks2012"]!))
   } else if arguments[4] == "negative-whites" {
     feature = AnyImageEffect(WhitesFeature(amount: parameters["Whites2012"]!))
@@ -214,6 +219,7 @@ for item in study.cases where item.role == arguments[3] {
     }
     let a = metrics(absolute)
     let r = metrics(response)
+    let identity = arguments[4] == "vibrance" && name == gradingName ? grading.vibrance.identity : selection.identity
     results.append(.init(
       id: item.id, role: item.role, inputSHA256: item.inputSHA256,
       referenceSHA256: reference.referenceSHA256, parentID: parentID,
@@ -224,8 +230,8 @@ for item in study.cases where item.role == arguments[3] {
       outputBits: reference.inspection.bits,
       width: reference.inspection.width, height: reference.inspection.height,
       parameters: parameters, processVersion: audit.processVersion, captureVersion: audit.captureVersion,
-      implementation: name, implementationVersion: selection.identity.version,
-      configuration: selection.identity.configuration, absoluteMAE: a.mae, responseMAE: r.mae,
+      implementation: name, implementationVersion: identity.version,
+      configuration: identity.configuration, absoluteMAE: a.mae, responseMAE: r.mae,
       absoluteP99: a.p99, responseP99: r.p99
     ))
     print("\(item.id) \(name) absolute=\(a.mae) response=\(r.mae)")

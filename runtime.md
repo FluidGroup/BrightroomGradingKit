@@ -25,6 +25,7 @@ undo history.
 | --- | --- |
 | Exposure | Calibrated positive-EV curve in linear ROMM RGB, preserving the middle channel's position between extrema; default shoulder 0.75. Negative EV retains gain. |
 | Saturation | Measured RGB response atlas |
+| Vibrance | Independent Lightroom Classic SDR response at nine amounts, including zero. [Capture, validation and reproduction](docs/calibration/vibrance.md). |
 | Highlights, Shadows | Original measured spatial responses |
 | HighlightsShadows | Original calibrated interaction followed by Shadows and Highlights; original authored amounts reach the callback before decomposition |
 | Whites, Blacks | Original tonal-point lattices and adaptive strong Whites |
@@ -35,7 +36,7 @@ undo history.
 
 The installer does not replace ordinary `GrainFeature`. Its slot remains
 available to hosts. Other Brightroom types retain their standard recipes.
-Missing authored controls (Vibrance, Parametric Curve, Color Calibration) are
+Missing authored controls (Parametric Curve, Color Calibration) are
 not counted as supported. The three `lightroomAmount:` convenience
 initializers only convert units; they do not choose an implementation.
 
@@ -46,9 +47,9 @@ calculations are now lightweight, not calibrated substitutes.
 
 ## Resources, errors and identity
 
-The seven models, their readers and specialized Swift/Metal moved here without
+The seven original models, their readers and specialized Swift/Metal moved here without
 changing model bytes. They total **16,984,622 bytes / 16.20 MiB**, plus compiled
-kernels. [Provenance and hashes](calibration-provenance.md) distinguish migration
+kernels. The additional Vibrance atlas occupies 3,442,267 bytes. [Provenance and hashes](calibration-provenance.md) distinguish migration
 parity from Lightroom fidelity.
 
 Only `Sources/BrightroomGradingKit` and plugin-generated metallibs belong to the
@@ -69,8 +70,8 @@ Missing required data/metallib, malformed data and failed image construction
 throw. They never become identity or a standard fallback. Immutable models and
 kernels may be shared; per-frame image/time/scale/Feature state is not shared.
 Per-Feature identity includes implementation version and calibration revision:
-Exposure is version 3 (`gk3-sdr-positive-exposure-v1`) and includes its shoulder;
-the twelve other implementations remain version 2. The snapshot identity includes the final
+Exposure is version 3 (`gk3-sdr-positive-exposure-v1`) and includes its shoulder.
+Vibrance uses version 1 (`gk3-sdr-vibrance-v1`), and the twelve migrated implementations retain version 2. The snapshot identity includes the final
 installed choices. Update identity whenever math, model bytes or settings
 change output.
 
@@ -78,7 +79,7 @@ change output.
 
 The independent `brightroom-integration` CI job runs `GradingSetupIntegrationTests`,
 `GradingRenderingTests`, `ExposureCalibrationTests` and `ColorAdjustmentContextTests`
-on macOS and iOS. All thirteen installed Features
+on macOS and iOS. All fourteen installed Features
 are compared with explicit individual registration through graph, export and
 video-frame rendering. Selective installation, immutable configuration identity
 and the editor document's Undo/Redo are checked through public APIs. These are

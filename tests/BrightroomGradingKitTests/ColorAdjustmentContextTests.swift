@@ -23,6 +23,7 @@ struct ColorAdjustmentContextTests {
     case colorMixer
     case calibratedColorMixer
     case calibratedSaturation
+    case calibratedVibrance
     case colorGrading
     case exposure
 
@@ -35,6 +36,7 @@ struct ColorAdjustmentContextTests {
       case .colorMixer: AnyImageEffect(ColorAdjustmentContextTests.mixer)
       case .calibratedColorMixer: AnyImageEffect(ColorMixerFeature(
         bands: ColorAdjustmentContextTests.mixer.bands))
+      case .calibratedVibrance: AnyImageEffect(VibranceFeature(amount: 65))
       case .calibratedSaturation: AnyImageEffect(SaturationFeature(lightroomAmount: 35))
       case .colorGrading: AnyImageEffect(ColorGradingFeature(
         shadows: .init(hue: 220, saturation: 25),

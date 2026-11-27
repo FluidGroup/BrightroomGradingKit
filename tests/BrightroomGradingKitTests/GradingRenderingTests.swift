@@ -163,6 +163,8 @@ struct GradingRenderingTests {
       feature = AnyImageEffect(WhitesFeature(amount: -22))
     case "StrongWhitesCalibration.lzfse":
       feature = AnyImageEffect(WhitesFeature(amount: 75))
+    case "VibranceCalibration.lzfse":
+      feature = AnyImageEffect(VibranceFeature(amount: 30))
     case "SaturationCalibration.lzfse":
       feature = AnyImageEffect(SaturationFeature(value: 0.3))
     case "ColorGradingCalibration.bin":

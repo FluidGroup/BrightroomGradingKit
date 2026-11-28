@@ -8,6 +8,8 @@ to 0.029262 (historical validation, 2 cases), without changing negative EV or
 the relocated H/S models. These measurements do not establish an unseen
 photographic, RAW or HDR holdout.
 
+[XMP Lab](Demo/README.md) is a separate iPhone/iPad demo for importing Lightroom XMPs and previewing approximate mappings through BrightroomParametric. It does not bundle the reference corpus or reproduce Adobe rendering.
+
 ## Dataset
 
 - `assets/`: original TIFF, XMP and ICC bytes, deduplicated by SHA-256 filename.

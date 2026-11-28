@@ -1,0 +1,9 @@
+# XMP Lab
+
+An iPhone and iPad playground for opening Lightroom preset XMPs or photo sidecars and trying them on an RGB photo. Choose a photo or image file, open an XMP, then switch between Original, Applied and Split. Amount blends the rendered preview over the original; it is not Lightroom's preset amount. The example uses a generated color chart and a small hand-authored XMP, not the reference corpus.
+
+From the repository root, run `mise install` and `mise run generate`, then open `Demo/GradingDemo.xcodeproj` and run **GradingDemo**. Select your signing team for a physical device. Xcode with Swift 6.3 and the Metal Toolchain is needed by the pinned Brightroom dependency. `mise run build` builds for Simulator; `mise run test` runs the import/render tests. Override `SIMULATOR_DESTINATION` when the default iPhone 17 / iOS 26.5 runtime is not installed.
+
+Exposure, contrast, highlights, shadows, saturation, PV2012 point curves and the eight color-mixer bands map approximately to BrightroomParametric. Its scene-linear curves and OKLCh mixer deliberately differ from Adobe's algorithms. Invalid or out-of-range values and curves outside Brightroom's point-count/spacing limits are not applied. The settings disclosure labels every imported top-level Camera Raw field as approximate, metadata or not applied, including unsupported zero/default fields. Local-mask settings never become global adjustments.
+
+White balance, camera/creative profiles (including companion LUTs), vibrance, whites/blacks, parametric curves, color grading, geometry, sharpening, noise reduction, grain, masks and other unmapped settings are not rendered. Process Version is shown as metadata, not used to select an Adobe pipeline. Previews are oriented, downsampled to 2048 pixels and converted to SDR sRGB before comparison, so Original and Applied share the same gamut; RAW development, HDR parity, full-resolution export and matching Lightroom output are outside this demo.

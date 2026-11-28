@@ -7,3 +7,6 @@ runs/
 Packages/
 .swiftpm/
 Package.resolved
+Demo/*.xcodeproj/
+Demo/*.xcworkspace/
+Demo/Derived/

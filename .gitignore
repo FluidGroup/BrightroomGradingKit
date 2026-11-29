@@ -3,6 +3,10 @@ __pycache__/
 *.pyc
 .tmp/
 runs/
+.build/
+Packages/
+.swiftpm/
+Package.resolved
 Demo/*.xcodeproj/
 Demo/*.xcworkspace/
 Demo/Derived/

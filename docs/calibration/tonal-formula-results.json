@@ -1,0 +1,1829 @@
+{
+  "modelSHA256": "c26810d4444f91334833db59f9e6d9facfcff001df3745e715647b7e8bfe1aae",
+  "summary": [
+    {
+      "family": "black-positive",
+      "role": "calibration",
+      "cases": 8,
+      "regressions": 7,
+      "formula": {
+        "absoluteMAE": 0.0026634250673731865,
+        "responseMAE": 0.002634225795938757,
+        "absoluteP99": 0.009447192937620443,
+        "responseP99": 0.009454395526666937,
+        "grayResponseMAE": 0.0003570034635448964,
+        "colorResponseMAE": 0.005653622842088158
+      },
+      "lut": {
+        "absoluteMAE": 0.00016796855330984394,
+        "responseMAE": 0.00011456619028856073,
+        "absoluteP99": 0.0007413722487399355,
+        "responseP99": 0.0004539289802778512,
+        "grayResponseMAE": 8.455234198244158e-05,
+        "colorResponseMAE": 0.0001997243935634148
+      },
+      "standard": {
+        "absoluteMAE": 0.08436311946817684,
+        "responseMAE": 0.08434651155907753,
+        "absoluteP99": 0.16939370564944056,
+        "responseP99": 0.1693952221867221,
+        "grayResponseMAE": 0.07758685070067066,
+        "colorResponseMAE": 0.07363630294803655
+      }
+    },
+    {
+      "family": "black-positive",
+      "role": "validation",
+      "cases": 3,
+      "regressions": 3,
+      "formula": {
+        "absoluteMAE": 0.001821323416554497,
+        "responseMAE": 0.0018149772820116776,
+        "absoluteP99": 0.006494404015743423,
+        "responseP99": 0.00648921795044521,
+        "grayResponseMAE": 0.00030122567481663965,
+        "colorResponseMAE": 0.005622676133093048
+      },
+      "lut": {
+        "absoluteMAE": 0.00033576048671524195,
+        "responseMAE": 0.0002982874027480202,
+        "absoluteP99": 0.0009987950325012207,
+        "responseP99": 0.000929457445939382,
+        "grayResponseMAE": 0.00021651594069501908,
+        "colorResponseMAE": 0.000591492894637396
+      },
+      "standard": {
+        "absoluteMAE": 0.07231464300418618,
+        "responseMAE": 0.07231961130428353,
+        "absoluteP99": 0.15439071129852286,
+        "responseP99": 0.15436943562235683,
+        "grayResponseMAE": 0.06762248177599584,
+        "colorResponseMAE": 0.07429419619613892
+      }
+    },
+    {
+      "family": "black-negative",
+      "role": "calibration",
+      "cases": 8,
+      "regressions": 7,
+      "formula": {
+        "absoluteMAE": 0.0022194657993434993,
+        "responseMAE": 0.0022080726671601485,
+        "absoluteP99": 0.01050707935145307,
+        "responseP99": 0.010468092523547549,
+        "grayResponseMAE": 0.0004141822899474865,
+        "colorResponseMAE": 0.004692914713623762
+      },
+      "lut": {
+        "absoluteMAE": 0.0016389944362914673,
+        "responseMAE": 0.0015614335718332293,
+        "absoluteP99": 0.0037130169973806915,
+        "responseP99": 0.003478224686205067,
+        "grayResponseMAE": 0.000979036990790085,
+        "colorResponseMAE": 0.0034178701229370394
+      },
+      "standard": {
+        "absoluteMAE": 0.08432558489549914,
+        "responseMAE": 0.08429662897664128,
+        "absoluteP99": 0.1687454902286163,
+        "responseP99": 0.16871316239655698,
+        "grayResponseMAE": 0.07731375838990315,
+        "colorResponseMAE": 0.07309063172499994
+      }
+    },
+    {
+      "family": "black-negative",
+      "role": "validation",
+      "cases": 3,
+      "regressions": 0,
+      "formula": {
+        "absoluteMAE": 0.0005695127900795188,
+        "responseMAE": 0.0005402515053752994,
+        "absoluteP99": 0.0019032727324206592,
+        "responseP99": 0.0018382453435756851,
+        "grayResponseMAE": 0.00029899025108085935,
+        "colorResponseMAE": 0.0012696434638488823
+      },
+      "lut": {
+        "absoluteMAE": 0.0010670715251696317,
+        "responseMAE": 0.0010312633364295565,
+        "absoluteP99": 0.0017502238818754752,
+        "responseP99": 0.001715714732805888,
+        "grayResponseMAE": 0.0009065847103697618,
+        "colorResponseMAE": 0.001342270040599655
+      },
+      "standard": {
+        "absoluteMAE": 0.047010160279193115,
+        "responseMAE": 0.04697235092542892,
+        "absoluteP99": 0.08939652905489008,
+        "responseP99": 0.08938557567004561,
+        "grayResponseMAE": 0.04522125212470898,
+        "colorResponseMAE": 0.04546514669600875
+      }
+    },
+    {
+      "family": "white-negative",
+      "role": "calibration",
+      "cases": 8,
+      "regressions": 5,
+      "formula": {
+        "absoluteMAE": 0.0032186115450476725,
+        "responseMAE": 0.0031951507277904316,
+        "absoluteP99": 0.016655283490007763,
+        "responseP99": 0.016636467707522196,
+        "grayResponseMAE": 0.00026514343360050426,
+        "colorResponseMAE": 0.007002534062634638
+      },
+      "lut": {
+        "absoluteMAE": 0.0009948916971094666,
+        "responseMAE": 0.0009437883159994457,
+        "absoluteP99": 0.002966873950754234,
+        "responseP99": 0.0029311254620552063,
+        "grayResponseMAE": 0.0009413893266276463,
+        "colorResponseMAE": 0.0007050377149341468
+      },
+      "standard": {
+        "absoluteMAE": 0.06940131384929549,
+        "responseMAE": 0.0693547655570254,
+        "absoluteP99": 0.1955050677061081,
+        "responseP99": 0.19539588689804077,
+        "grayResponseMAE": 0.06917278950305467,
+        "colorResponseMAE": 0.031270276882963174
+      }
+    },
+    {
+      "family": "white-negative",
+      "role": "validation",
+      "cases": 3,
+      "regressions": 1,
+      "formula": {
+        "absoluteMAE": 0.0011049662651456571,
+        "responseMAE": 0.0010829867300599795,
+        "absoluteP99": 0.00531247594562001,
+        "responseP99": 0.005282765663168089,
+        "grayResponseMAE": 0.00013345452860446313,
+        "colorResponseMAE": 0.003444261589522985
+      },
+      "lut": {
+        "absoluteMAE": 0.00045831161218516035,
+        "responseMAE": 0.0004491890660663221,
+        "absoluteP99": 0.0013085603713989258,
+        "responseP99": 0.0012925465901692708,
+        "grayResponseMAE": 0.000358535948481685,
+        "colorResponseMAE": 0.0008121623289609039
+      },
+      "standard": {
+        "absoluteMAE": 0.014901668249825991,
+        "responseMAE": 0.014880267158607635,
+        "absoluteP99": 0.11364291111628215,
+        "responseP99": 0.11348130305608113,
+        "grayResponseMAE": 0.014677748391023732,
+        "colorResponseMAE": 0.02427527782684206
+      }
+    }
+  ],
+  "cases": [
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 256,
+      "id": "gk3-rgb-fit-0a4d596d4651",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "5c59e666245760e53393c067886ab8cf0dd970c0fa9d95611a78df796adcabc1",
+      "neutralReferenceSHA256": "ff80c5f2b9d1104148b9336db50dc8e31d7b4adda863d0496b2dc401469d6fec",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "b8f8e4f6093d94c40075eafd267b865fea942adae153acd53d21a2360f320204",
+      "parameters": {
+        "Blacks2012": 50
+      },
+      "parentID": "gk3-rgb-fit-8297b3f17f17",
+      "processVersion": "15.4",
+      "referenceSHA256": "71e501027b78e30edf29f770ff08a94a1b0468e65d4cd6764845930baed91ee1",
+      "requestedSettingsSHA256": "38f13c6e54c443aa811400bc5e5c7b261fca16a2b7edcc4895795c33baf8ece4",
+      "role": "calibration",
+      "width": 1024,
+      "family": "black-positive",
+      "formula": {
+        "absoluteMAE": 0.0038948677790236067,
+        "responseMAE": 0.003889617877987127,
+        "absoluteP99": 0.014499307993450117,
+        "responseP99": 0.014525173621563803,
+        "grayResponseMAE": 0.00026651862453576375,
+        "colorResponseMAE": 0.004471735923359807
+      },
+      "float32MaximumDifference": 4.410929352882675e-06,
+      "lut": {
+        "absoluteMAE": 0.00011732282047624912,
+        "responseMAE": 2.8165945247906178e-05,
+        "absoluteP99": 0.0009117212612181902,
+        "responseP99": 0.00020429491996765137,
+        "grayResponseMAE": 4.239350210118294e-05,
+        "colorResponseMAE": 2.2829521617689507e-05
+      },
+      "standard": {
+        "absoluteMAE": 0.06226303684871749,
+        "responseMAE": 0.06227983736199252,
+        "absoluteP99": 0.12494890977995965,
+        "responseP99": 0.1249216963769868,
+        "grayResponseMAE": 0.051426662042600164,
+        "colorResponseMAE": 0.05885875124331498
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 256,
+      "id": "gk3-rgb-fit-27f272a0742a",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "5c59e666245760e53393c067886ab8cf0dd970c0fa9d95611a78df796adcabc1",
+      "neutralReferenceSHA256": "ff80c5f2b9d1104148b9336db50dc8e31d7b4adda863d0496b2dc401469d6fec",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "9e580d97b8e81b5a339386657b96b436d14ac793589f29148a6a629724f37a50",
+      "parameters": {
+        "Blacks2012": 75
+      },
+      "parentID": "gk3-rgb-fit-8297b3f17f17",
+      "processVersion": "15.4",
+      "referenceSHA256": "e746664c57aa4c79329e5ed6f2992a58324ed75d8fc3c487943bf9dd88b073a1",
+      "requestedSettingsSHA256": "32f58aad8b005145d8244afd018b6fe64c20719169c98906587e57ec6b21d594",
+      "role": "calibration",
+      "width": 1024,
+      "family": "black-positive",
+      "formula": {
+        "absoluteMAE": 0.005899918568590215,
+        "responseMAE": 0.005895745747462429,
+        "absoluteP99": 0.021620253968074987,
+        "responseP99": 0.021656577981237324,
+        "grayResponseMAE": 0.0004370923689076457,
+        "colorResponseMAE": 0.006773628921344105
+      },
+      "float32MaximumDifference": 7.279527632464422e-06,
+      "lut": {
+        "absoluteMAE": 0.000697424391995851,
+        "responseMAE": 0.0006722241513643702,
+        "absoluteP99": 0.00237920880317688,
+        "responseP99": 0.0023098960518836975,
+        "grayResponseMAE": 0.00038405749128269984,
+        "colorResponseMAE": 0.0007228914966352938
+      },
+      "standard": {
+        "absoluteMAE": 0.09339795018733668,
+        "responseMAE": 0.09341712011177394,
+        "absoluteP99": 0.1874613935360685,
+        "responseP99": 0.1874590695806546,
+        "grayResponseMAE": 0.07717958134386402,
+        "colorResponseMAE": 0.08832516638693445
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 256,
+      "id": "gk3-rgb-fit-32db57b431a5",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "5c59e666245760e53393c067886ab8cf0dd970c0fa9d95611a78df796adcabc1",
+      "neutralReferenceSHA256": "ff80c5f2b9d1104148b9336db50dc8e31d7b4adda863d0496b2dc401469d6fec",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "caa36bb6737a23eac4d04514cbf499114744ddc8d66d0f5dab54e6ac6d938cf3",
+      "parameters": {
+        "Blacks2012": -75
+      },
+      "parentID": "gk3-rgb-fit-8297b3f17f17",
+      "processVersion": "15.4",
+      "referenceSHA256": "4d4d5c31c34d148c47c22ff4d34d68d1f31fe0529ee7f298a64ffad54a96f865",
+      "requestedSettingsSHA256": "e67f1a33ad5dc011b199a8b39f2079cc201be314f73fab11938a6a83788faa79",
+      "role": "calibration",
+      "width": 1024,
+      "family": "black-negative",
+      "formula": {
+        "absoluteMAE": 0.003639115622890954,
+        "responseMAE": 0.0036475789333606976,
+        "absoluteP99": 0.01649736733865987,
+        "responseP99": 0.016629515775688122,
+        "grayResponseMAE": 0.0003728236962719869,
+        "colorResponseMAE": 0.00418515737371399
+      },
+      "float32MaximumDifference": 2.602868480960918e-05,
+      "lut": {
+        "absoluteMAE": 0.012205797814243467,
+        "responseMAE": 0.012175505810225244,
+        "absoluteP99": 0.025961190462112427,
+        "responseP99": 0.026020407676696777,
+        "grayResponseMAE": 0.007493356963667861,
+        "colorResponseMAE": 0.01353871255145932
+      },
+      "standard": {
+        "absoluteMAE": 0.09140596736475982,
+        "responseMAE": 0.09138124023621769,
+        "absoluteP99": 0.1872422993183136,
+        "responseP99": 0.18718821962011134,
+        "grayResponseMAE": 0.07527391105489685,
+        "colorResponseMAE": 0.0862480775621949
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 256,
+      "id": "gk3-rgb-fit-4602641c8c7d",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "5c59e666245760e53393c067886ab8cf0dd970c0fa9d95611a78df796adcabc1",
+      "neutralReferenceSHA256": "ff80c5f2b9d1104148b9336db50dc8e31d7b4adda863d0496b2dc401469d6fec",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "4c26f59fcc5b01ddf23dd821d4f7df66bf498547e87fd4aef18a8018c6c6b17c",
+      "parameters": {
+        "Blacks2012": 100
+      },
+      "parentID": "gk3-rgb-fit-8297b3f17f17",
+      "processVersion": "15.4",
+      "referenceSHA256": "a33bf6d85a05ace0fe48e13634ed20ea6b67193c7856783c8477350fc8cd123c",
+      "requestedSettingsSHA256": "82b8cdf488762b7032dbac5b2814e57849d2da1c2b8d5c0779efd509f1258b07",
+      "role": "calibration",
+      "width": 1024,
+      "family": "black-positive",
+      "formula": {
+        "absoluteMAE": 0.00798229632676571,
+        "responseMAE": 0.007976941846239018,
+        "absoluteP99": 0.028653258016124394,
+        "responseP99": 0.028690222124299836,
+        "grayResponseMAE": 0.0006394324604224184,
+        "colorResponseMAE": 0.009158184616435121
+      },
+      "float32MaximumDifference": 9.388915693797628e-06,
+      "lut": {
+        "absoluteMAE": 0.00013134729249633832,
+        "responseMAE": 4.9681590068426454e-05,
+        "absoluteP99": 0.0009162230417132378,
+        "responseP99": 0.0003205353859812021,
+        "grayResponseMAE": 7.428720863339557e-05,
+        "colorResponseMAE": 3.885774174353459e-05
+      },
+      "standard": {
+        "absoluteMAE": 0.12462202580641654,
+        "responseMAE": 0.12464321250396954,
+        "absoluteP99": 0.249999654450221,
+        "responseP99": 0.25003738488885574,
+        "grayResponseMAE": 0.10308501861882291,
+        "colorResponseMAE": 0.11791611508494783
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 256,
+      "id": "gk3-rgb-fit-56137cf6a194",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "5c59e666245760e53393c067886ab8cf0dd970c0fa9d95611a78df796adcabc1",
+      "neutralReferenceSHA256": "ff80c5f2b9d1104148b9336db50dc8e31d7b4adda863d0496b2dc401469d6fec",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "abc718c003ce17f9e8dc3a1c90c0d23bc86b094a1a9d9257732caf7022d0f22a",
+      "parameters": {
+        "Blacks2012": -25
+      },
+      "parentID": "gk3-rgb-fit-8297b3f17f17",
+      "processVersion": "15.4",
+      "referenceSHA256": "e927a5c29ad6a2ea5c840862ab77b9e9044dd52586d0013203e87db5829fd8d8",
+      "requestedSettingsSHA256": "d4e3c47430491244f0d76d1b31c0a1f2f8940b32b273c50d37a2b54a09ffea0a",
+      "role": "calibration",
+      "width": 1024,
+      "family": "black-negative",
+      "formula": {
+        "absoluteMAE": 0.0008441521171214775,
+        "responseMAE": 0.0008164231162826667,
+        "absoluteP99": 0.0027176063044394017,
+        "responseP99": 0.002184873508462099,
+        "grayResponseMAE": 0.00042153694992919663,
+        "colorResponseMAE": 0.0008280743825090894
+      },
+      "float32MaximumDifference": 6.193184432401466e-06,
+      "lut": {
+        "absoluteMAE": 0.0001182711755094417,
+        "responseMAE": 3.777131745076235e-05,
+        "absoluteP99": 0.0009214166548190406,
+        "responseP99": 0.0003345413424540311,
+        "grayResponseMAE": 3.492770764779961e-05,
+        "colorResponseMAE": 3.130615550105757e-05
+      },
+      "standard": {
+        "absoluteMAE": 0.03265627919903722,
+        "responseMAE": 0.03261858941398832,
+        "absoluteP99": 0.06238354417382652,
+        "responseP99": 0.06234620295435889,
+        "grayResponseMAE": 0.029331830637241246,
+        "colorResponseMAE": 0.03094077703968551
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 256,
+      "id": "gk3-rgb-fit-74238481c730",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "5c59e666245760e53393c067886ab8cf0dd970c0fa9d95611a78df796adcabc1",
+      "neutralReferenceSHA256": "ff80c5f2b9d1104148b9336db50dc8e31d7b4adda863d0496b2dc401469d6fec",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "511b395845db4a4c932eb2f0c78ada8d1c5a398ad11464a6bdbfc55e2e12a3b4",
+      "parameters": {
+        "Blacks2012": -50
+      },
+      "parentID": "gk3-rgb-fit-8297b3f17f17",
+      "processVersion": "15.4",
+      "referenceSHA256": "7f8b9fe690fa74e14f5e9bc328425461e5ae3be9ef940763a94215cc68b1d4b6",
+      "requestedSettingsSHA256": "e5a1b4b0a08986b77f276eb7b2d067b00c055260ff67ba2c399beea3d1f468e5",
+      "role": "calibration",
+      "width": 1024,
+      "family": "black-negative",
+      "formula": {
+        "absoluteMAE": 0.0018241401401450589,
+        "responseMAE": 0.0018146093731170108,
+        "absoluteP99": 0.005536452940893057,
+        "responseP99": 0.005552556278400133,
+        "grayResponseMAE": 0.0006492681522872396,
+        "colorResponseMAE": 0.001981909620774895
+      },
+      "float32MaximumDifference": 1.3928410758312637e-05,
+      "lut": {
+        "absoluteMAE": 0.00011988449002376159,
+        "responseMAE": 4.14413986482814e-05,
+        "absoluteP99": 0.0009238122001988813,
+        "responseP99": 0.0003190393508702982,
+        "grayResponseMAE": 3.6317665138971385e-05,
+        "colorResponseMAE": 3.4531232643228275e-05
+      },
+      "standard": {
+        "absoluteMAE": 0.06361638194196347,
+        "responseMAE": 0.06358214269242925,
+        "absoluteP99": 0.12481360882520676,
+        "responseP99": 0.1247398729174165,
+        "grayResponseMAE": 0.05585382406036529,
+        "colorResponseMAE": 0.06017446385038654
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 256,
+      "id": "gk3-rgb-fit-853a705d9224",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "5c59e666245760e53393c067886ab8cf0dd970c0fa9d95611a78df796adcabc1",
+      "neutralReferenceSHA256": "ff80c5f2b9d1104148b9336db50dc8e31d7b4adda863d0496b2dc401469d6fec",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "23a9a73586864fe958cdce21b717c864b5ff53a48606f554e040862a37e05d47",
+      "parameters": {
+        "Blacks2012": 25
+      },
+      "parentID": "gk3-rgb-fit-8297b3f17f17",
+      "processVersion": "15.4",
+      "referenceSHA256": "54d9bcd4780ec6d7bd08b313d162aefb85c9a1aa20197f20dbb20a7f517bde57",
+      "requestedSettingsSHA256": "d2c299c156d09cf2f4a830a1a2a74ef3591bd4e556fa3c3cf9b651607f9e97bf",
+      "role": "calibration",
+      "width": 1024,
+      "family": "black-positive",
+      "formula": {
+        "absoluteMAE": 0.001932920063044866,
+        "responseMAE": 0.0019223560624907184,
+        "absoluteP99": 0.007318634240617405,
+        "responseP99": 0.007341124413061562,
+        "grayResponseMAE": 0.0001238394211625747,
+        "colorResponseMAE": 0.0022109419072136012
+      },
+      "float32MaximumDifference": 1.786991724150866e-06,
+      "lut": {
+        "absoluteMAE": 0.00011103110133353904,
+        "responseMAE": 1.714978681603604e-05,
+        "absoluteP99": 0.0009191621793434024,
+        "responseP99": 0.00013238191604614258,
+        "grayResponseMAE": 2.6372485030507214e-05,
+        "colorResponseMAE": 1.4318814257141208e-05
+      },
+      "standard": {
+        "absoluteMAE": 0.031153424128987636,
+        "responseMAE": 0.031166636149645037,
+        "absoluteP99": 0.06246913404902443,
+        "responseP99": 0.06245316554850433,
+        "grayResponseMAE": 0.02573825725483896,
+        "colorResponseMAE": 0.029445179076948914
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 256,
+      "id": "gk3-rgb-fit-d3dcb277f9af",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "5c59e666245760e53393c067886ab8cf0dd970c0fa9d95611a78df796adcabc1",
+      "neutralReferenceSHA256": "ff80c5f2b9d1104148b9336db50dc8e31d7b4adda863d0496b2dc401469d6fec",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "0368e1e9e5a5aeef035472aeec70bec725ef4b3d291c5fd6ce58960a5692a364",
+      "parameters": {
+        "Blacks2012": -100
+      },
+      "parentID": "gk3-rgb-fit-8297b3f17f17",
+      "processVersion": "15.4",
+      "referenceSHA256": "91fb32c0951a3b79f65fbca252dc949b27727dca7bc4f997052275e6a59f8b9b",
+      "requestedSettingsSHA256": "c61b9ca95aa313818a3a5f9e0342b87acccd5c352b8b2192cf07d259f1a5170c",
+      "role": "calibration",
+      "width": 1024,
+      "family": "black-negative",
+      "formula": {
+        "absoluteMAE": 0.010132736622833082,
+        "responseMAE": 0.010155629290361335,
+        "absoluteP99": 0.05337357238859127,
+        "responseP99": 0.053430322109724246,
+        "grayResponseMAE": 0.000639488896931991,
+        "colorResponseMAE": 0.011776517477497073
+      },
+      "float32MaximumDifference": 1.0885126084048125e-05,
+      "lut": {
+        "absoluteMAE": 0.00014620390178644556,
+        "responseMAE": 7.858790338353895e-05,
+        "absoluteP99": 0.0009236575569957495,
+        "responseP99": 0.00044167041778564453,
+        "grayResponseMAE": 0.00010953144490804073,
+        "colorResponseMAE": 6.693055214455112e-05
+      },
+      "standard": {
+        "absoluteMAE": 0.12150597036308756,
+        "responseMAE": 0.12149713907716071,
+        "absoluteP99": 0.2496664673089981,
+        "responseP99": 0.2495929080323549,
+        "grayResponseMAE": 0.09275658097338747,
+        "colorResponseMAE": 0.11499920844773283
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 512,
+      "id": "gk3-surround-dark-26e6391d028e",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "428aee473427e0cf8aae28ea490d524ac3f3813a179f208db3a0ee8f17eabd8a",
+      "neutralReferenceSHA256": "32b86f1b506fbc788ce29c4f2e0c741de595720358a78c7105c17571f6874f7d",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "0a86954b3ca39d9abbd3a6cdb2dc386e40480dd9699aa9d62b25ef92739391be",
+      "parameters": {
+        "Blacks2012": 100
+      },
+      "parentID": "gk3-surround-dark-a546f29489b5",
+      "processVersion": "15.4",
+      "referenceSHA256": "658bdf7f8fd961b58ee5850acf1e6305227c781bb211701aca593a9708654485",
+      "requestedSettingsSHA256": "82b8cdf488762b7032dbac5b2814e57849d2da1c2b8d5c0779efd509f1258b07",
+      "role": "calibration",
+      "width": 512,
+      "family": "black-positive",
+      "formula": {
+        "absoluteMAE": 0.0008211538403247691,
+        "responseMAE": 0.0008566579840378287,
+        "absoluteP99": 0.001236460991671226,
+        "responseP99": 0.0012324254479741115,
+        "grayResponseMAE": 0.0008566579840378287,
+        "colorResponseMAE": null
+      },
+      "float32MaximumDifference": 6.5473286169348555e-06,
+      "lut": {
+        "absoluteMAE": 3.588279891886259e-05,
+        "responseMAE": 2.5842517196394965e-05,
+        "absoluteP99": 0.0002460777759552002,
+        "responseP99": 0.00021617114543914795,
+        "grayResponseMAE": 2.5842517196394965e-05,
+        "colorResponseMAE": null
+      },
+      "standard": {
+        "absoluteMAE": 0.2289500596205727,
+        "responseMAE": 0.22898680053281595,
+        "absoluteP99": 0.24701210483908653,
+        "responseP99": 0.2470558003988117,
+        "grayResponseMAE": 0.22898680053281595,
+        "colorResponseMAE": null
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 512,
+      "id": "gk3-surround-dark-4d0b6ecde0f4",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "428aee473427e0cf8aae28ea490d524ac3f3813a179f208db3a0ee8f17eabd8a",
+      "neutralReferenceSHA256": "32b86f1b506fbc788ce29c4f2e0c741de595720358a78c7105c17571f6874f7d",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "d21a21ea40b5b938231eeedc987809538f333efa033b5612ea838af2e8f3c626",
+      "parameters": {
+        "Blacks2012": 50
+      },
+      "parentID": "gk3-surround-dark-a546f29489b5",
+      "processVersion": "15.4",
+      "referenceSHA256": "5f2cbde519a3aee1d98e7d767611213e8ca5e519a21b7f6678d4ada025e81740",
+      "requestedSettingsSHA256": "38f13c6e54c443aa811400bc5e5c7b261fca16a2b7edcc4895795c33baf8ece4",
+      "role": "calibration",
+      "width": 512,
+      "family": "black-positive",
+      "formula": {
+        "absoluteMAE": 0.0003283101792524425,
+        "responseMAE": 0.000363191845587732,
+        "absoluteP99": 0.0005065836496770948,
+        "responseP99": 0.00047860758861237133,
+        "grayResponseMAE": 0.000363191845587732,
+        "colorResponseMAE": null
+      },
+      "float32MaximumDifference": 3.2651280474915723e-06,
+      "lut": {
+        "absoluteMAE": 4.4222061784893185e-05,
+        "responseMAE": 1.03489035119253e-05,
+        "absoluteP99": 0.00015625357627868652,
+        "responseP99": 0.00011599063873291016,
+        "grayResponseMAE": 1.03489035119253e-05,
+        "colorResponseMAE": null
+      },
+      "standard": {
+        "absoluteMAE": 0.11457018668117058,
+        "responseMAE": 0.11460634184089002,
+        "absoluteP99": 0.12362986896187067,
+        "responseP99": 0.12367356475442648,
+        "grayResponseMAE": 0.11460634184089002,
+        "colorResponseMAE": null
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 512,
+      "id": "gk3-surround-dark-84402d716416",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "428aee473427e0cf8aae28ea490d524ac3f3813a179f208db3a0ee8f17eabd8a",
+      "neutralReferenceSHA256": "32b86f1b506fbc788ce29c4f2e0c741de595720358a78c7105c17571f6874f7d",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "88a2b825b49e60df39af0a2c712be47b01ab3a26a5d6405298f89c1213e38ba0",
+      "parameters": {
+        "Blacks2012": -50
+      },
+      "parentID": "gk3-surround-dark-a546f29489b5",
+      "processVersion": "15.4",
+      "referenceSHA256": "53fbf8c304ea8cedcb81c86342aa2af5c621c2d1f080a8a076d105169d85e8db",
+      "requestedSettingsSHA256": "e5a1b4b0a08986b77f276eb7b2d067b00c055260ff67ba2c399beea3d1f468e5",
+      "role": "calibration",
+      "width": 512,
+      "family": "black-negative",
+      "formula": {
+        "absoluteMAE": 0.0007547334894671795,
+        "responseMAE": 0.0007915650100187154,
+        "absoluteP99": 0.0013991968679444647,
+        "responseP99": 0.0014028015560213353,
+        "grayResponseMAE": 0.0007915650100187154,
+        "colorResponseMAE": null
+      },
+      "float32MaximumDifference": 6.987979658368282e-06,
+      "lut": {
+        "absoluteMAE": 5.1107188767496314e-05,
+        "responseMAE": 7.973399633598444e-06,
+        "absoluteP99": 0.00017535686492919922,
+        "responseP99": 8.311867713928223e-05,
+        "grayResponseMAE": 7.973399633598444e-06,
+        "colorResponseMAE": null
+      },
+      "standard": {
+        "absoluteMAE": 0.11379098408711918,
+        "responseMAE": 0.1137478832501504,
+        "absoluteP99": 0.12209827452898026,
+        "responseP99": 0.12205457896925509,
+        "grayResponseMAE": 0.1137478832501504,
+        "colorResponseMAE": null
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 512,
+      "id": "gk3-surround-dark-a1abaae476f7",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "428aee473427e0cf8aae28ea490d524ac3f3813a179f208db3a0ee8f17eabd8a",
+      "neutralReferenceSHA256": "32b86f1b506fbc788ce29c4f2e0c741de595720358a78c7105c17571f6874f7d",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "ed98ee6a00d27f984d72b4cd5bb769ee2fc791c443da751328839649ab077e9d",
+      "parameters": {
+        "Blacks2012": -100
+      },
+      "parentID": "gk3-surround-dark-a546f29489b5",
+      "processVersion": "15.4",
+      "referenceSHA256": "daa727c8e2b6af41934567dbd35afb89c094f635a881a4db2df5b6af07c05722",
+      "requestedSettingsSHA256": "c61b9ca95aa313818a3a5f9e0342b87acccd5c352b8b2192cf07d259f1a5170c",
+      "role": "calibration",
+      "width": 512,
+      "family": "black-negative",
+      "formula": {
+        "absoluteMAE": 8.267440603314987e-05,
+        "responseMAE": 0.00011900936721853019,
+        "absoluteP99": 0.001566621051576015,
+        "responseP99": 0.0015709347020315609,
+        "grayResponseMAE": 0.00011900936721853019,
+        "colorResponseMAE": null
+      },
+      "float32MaximumDifference": 8.498993200878324e-06,
+      "lut": {
+        "absoluteMAE": 5.843298836999411e-05,
+        "responseMAE": 1.7767673505308945e-05,
+        "absoluteP99": 0.0003116726875305176,
+        "responseP99": 0.00027195067377761006,
+        "grayResponseMAE": 1.7767673505308945e-05,
+        "colorResponseMAE": null
+      },
+      "standard": {
+        "absoluteMAE": 0.22721380224703758,
+        "responseMAE": 0.2271744171355099,
+        "absoluteP99": 0.24651846289634705,
+        "responseP99": 0.24647476733662188,
+        "grayResponseMAE": 0.2271744171355099,
+        "colorResponseMAE": null
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 512,
+      "id": "gk3-surround-light-7153273bc62b",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "8f54f6c2dcd5906f3daa45b3b1effc83c5aa86e55bef4178478b9b8f62578807",
+      "neutralReferenceSHA256": "83f48c4639046984e734f8c56217b0f88943b81bb1e8c4a29bc2567770a53a15",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "ec59e1fb615fb04588205d38aebacf2957084e57e415ba58670e8ca3f0df0245",
+      "parameters": {
+        "Blacks2012": 50
+      },
+      "parentID": "gk3-surround-light-71244481583e",
+      "processVersion": "15.4",
+      "referenceSHA256": "aeb4358d19689f227761a12e92829b91f725faaeb28e905eec8e3dcdb372bc5e",
+      "requestedSettingsSHA256": "38f13c6e54c443aa811400bc5e5c7b261fca16a2b7edcc4895795c33baf8ece4",
+      "role": "calibration",
+      "width": 512,
+      "family": "black-positive",
+      "formula": {
+        "absoluteMAE": 0.0001834195002910859,
+        "responseMAE": 4.3788773825227896e-05,
+        "absoluteP99": 0.0005065836496770948,
+        "responseP99": 0.00047860758861237133,
+        "grayResponseMAE": 4.3788773825227896e-05,
+        "colorResponseMAE": null
+      },
+      "float32MaximumDifference": 3.2651280474915723e-06,
+      "lut": {
+        "absoluteMAE": 0.00011140118216346195,
+        "responseMAE": 4.147489721262332e-05,
+        "absoluteP99": 0.00015625357627868652,
+        "responseP99": 0.00011599063873291016,
+        "grayResponseMAE": 4.147489721262332e-05,
+        "colorResponseMAE": null
+      },
+      "standard": {
+        "absoluteMAE": 0.006740354325678766,
+        "responseMAE": 0.006601997097213541,
+        "absoluteP99": 0.12042595818638802,
+        "responseP99": 0.1203922163695097,
+        "grayResponseMAE": 0.006601997097213541,
+        "colorResponseMAE": null
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 512,
+      "id": "gk3-surround-light-954cce181f5c",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "8f54f6c2dcd5906f3daa45b3b1effc83c5aa86e55bef4178478b9b8f62578807",
+      "neutralReferenceSHA256": "83f48c4639046984e734f8c56217b0f88943b81bb1e8c4a29bc2567770a53a15",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "18af6adfdbd9e22601e9c920c35a4417a51fcafb4d54fb1169c9c627f2f8873c",
+      "parameters": {
+        "Blacks2012": -50
+      },
+      "parentID": "gk3-surround-light-71244481583e",
+      "processVersion": "15.4",
+      "referenceSHA256": "4bf3f8ce88e500e71465528cb681f366e6492626c5398f814af1139f0f0ff1dc",
+      "requestedSettingsSHA256": "e5a1b4b0a08986b77f276eb7b2d067b00c055260ff67ba2c399beea3d1f468e5",
+      "role": "calibration",
+      "width": 512,
+      "family": "black-negative",
+      "formula": {
+        "absoluteMAE": 0.00016557476749553388,
+        "responseMAE": 0.00014534464866549734,
+        "absoluteP99": 0.0013991968679444647,
+        "responseP99": 0.0014028015560213353,
+        "grayResponseMAE": 0.00014534464866549734,
+        "colorResponseMAE": null
+      },
+      "float32MaximumDifference": 6.987979658368282e-06,
+      "lut": {
+        "absoluteMAE": 0.00015724849237158667,
+        "responseMAE": 1.612190236305322e-05,
+        "absoluteP99": 0.00017535686492919922,
+        "responseP99": 8.311867713928223e-05,
+        "grayResponseMAE": 1.612190236305322e-05,
+        "colorResponseMAE": null
+      },
+      "standard": {
+        "absoluteMAE": 0.0076726337973571646,
+        "responseMAE": 0.0076489389579794675,
+        "absoluteP99": 0.11769344587810338,
+        "responseP99": 0.11772718816064298,
+        "grayResponseMAE": 0.0076489389579794675,
+        "colorResponseMAE": null
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 512,
+      "id": "gk3-surround-light-a6135c5f89e7",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "8f54f6c2dcd5906f3daa45b3b1effc83c5aa86e55bef4178478b9b8f62578807",
+      "neutralReferenceSHA256": "83f48c4639046984e734f8c56217b0f88943b81bb1e8c4a29bc2567770a53a15",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "498ff42fed444eb09fffbe7544a7d6334226c3acd78530b7f481a960c03dda26",
+      "parameters": {
+        "Blacks2012": 100
+      },
+      "parentID": "gk3-surround-light-71244481583e",
+      "processVersion": "15.4",
+      "referenceSHA256": "29b504cc8f012c47392a55f4bc43b3a49a84303316594e7d3c7ccab0aeecf672",
+      "requestedSettingsSHA256": "82b8cdf488762b7032dbac5b2814e57849d2da1c2b8d5c0779efd509f1258b07",
+      "role": "calibration",
+      "width": 512,
+      "family": "black-positive",
+      "formula": {
+        "absoluteMAE": 0.0002645142816927967,
+        "responseMAE": 0.00012550622987998007,
+        "absoluteP99": 0.001236460991671226,
+        "responseP99": 0.0012324254479741115,
+        "grayResponseMAE": 0.00012550622987998007,
+        "colorResponseMAE": null
+      },
+      "float32MaximumDifference": 6.76847081515497e-06,
+      "lut": {
+        "absoluteMAE": 9.511677730955626e-05,
+        "responseMAE": 7.16417308908035e-05,
+        "absoluteP99": 0.0002460777759552002,
+        "responseP99": 0.00021617114543914795,
+        "grayResponseMAE": 7.16417308908035e-05,
+        "colorResponseMAE": null
+      },
+      "standard": {
+        "absoluteMAE": 0.013207918146534325,
+        "responseMAE": 0.013070146874319732,
+        "absoluteP99": 0.2392026213929057,
+        "responseP99": 0.2391688795760274,
+        "grayResponseMAE": 0.013070146874319732,
+        "colorResponseMAE": null
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 512,
+      "id": "gk3-surround-light-cd10aab2219c",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "8f54f6c2dcd5906f3daa45b3b1effc83c5aa86e55bef4178478b9b8f62578807",
+      "neutralReferenceSHA256": "83f48c4639046984e734f8c56217b0f88943b81bb1e8c4a29bc2567770a53a15",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "9511bb9be4942937a6821caa1861eee67f5b0e53170e692d28cb557fb184faaf",
+      "parameters": {
+        "Blacks2012": -100
+      },
+      "parentID": "gk3-surround-light-71244481583e",
+      "processVersion": "15.4",
+      "referenceSHA256": "a34a1b008e2675ff149b442c9f8e1db68f630e96e5a31a9aa5488aaab28bbe41",
+      "requestedSettingsSHA256": "c61b9ca95aa313818a3a5f9e0342b87acccd5c352b8b2192cf07d259f1a5170c",
+      "role": "calibration",
+      "width": 512,
+      "family": "black-negative",
+      "formula": {
+        "absoluteMAE": 0.00031259922876155873,
+        "responseMAE": 0.00017442159825673518,
+        "absoluteP99": 0.001566621051576015,
+        "responseP99": 0.0015709347020315609,
+        "grayResponseMAE": 0.00017442159825673518,
+        "colorResponseMAE": null
+      },
+      "float32MaximumDifference": 8.498993200878324e-06,
+      "lut": {
+        "absoluteMAE": 0.0002550094392595459,
+        "responseMAE": 0.00011629916945604668,
+        "absoluteP99": 0.0003116726875305176,
+        "responseP99": 0.00027195067377761006,
+        "grayResponseMAE": 0.00011629916945604668,
+        "colorResponseMAE": null
+      },
+      "standard": {
+        "absoluteMAE": 0.01674266016363113,
+        "responseMAE": 0.016722681049694543,
+        "absoluteP99": 0.23954781889915466,
+        "responseP99": 0.23958156118169427,
+        "grayResponseMAE": 0.016722681049694543,
+        "colorResponseMAE": null
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 256,
+      "id": "gk3-rgb-fit-364829d16967",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "5c59e666245760e53393c067886ab8cf0dd970c0fa9d95611a78df796adcabc1",
+      "neutralReferenceSHA256": "ff80c5f2b9d1104148b9336db50dc8e31d7b4adda863d0496b2dc401469d6fec",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "5a98848ebbe4f2525c9b37a2c96763a7e66a296eb78ac9410726e51d3956c3f3",
+      "parameters": {
+        "Whites2012": -25
+      },
+      "parentID": "gk3-rgb-fit-8297b3f17f17",
+      "processVersion": "15.4",
+      "referenceSHA256": "ff234fc5eae2451ee05adf52195ae28363e24341ceb30fc067d866d582b24392",
+      "requestedSettingsSHA256": "53aec27359a1428ef1b61011f97213fdf905d7799c9e70a036cbd1f1906135b4",
+      "role": "calibration",
+      "width": 1024,
+      "family": "white-negative",
+      "formula": {
+        "absoluteMAE": 0.0019861575810936876,
+        "responseMAE": 0.001966403955778003,
+        "absoluteP99": 0.010883506411230037,
+        "responseP99": 0.010907364862748126,
+        "grayResponseMAE": 0.00010839504566826783,
+        "colorResponseMAE": 0.0022787661383338064
+      },
+      "float32MaximumDifference": 2.1278356007181642e-06,
+      "lut": {
+        "absoluteMAE": 0.000123374232350314,
+        "responseMAE": 3.687421085266015e-05,
+        "absoluteP99": 0.0010753322203527205,
+        "responseP99": 0.0008096098899841309,
+        "grayResponseMAE": 9.367225395698834e-05,
+        "colorResponseMAE": 2.7148548742541087e-05
+      },
+      "standard": {
+        "absoluteMAE": 0.018110197215345264,
+        "responseMAE": 0.018094467232396307,
+        "absoluteP99": 0.11376839876174927,
+        "responseP99": 0.1137990951538086,
+        "grayResponseMAE": 0.017469495521614566,
+        "colorResponseMAE": 0.01867254510965159
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 256,
+      "id": "gk3-rgb-fit-437544f42d8a",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "5c59e666245760e53393c067886ab8cf0dd970c0fa9d95611a78df796adcabc1",
+      "neutralReferenceSHA256": "ff80c5f2b9d1104148b9336db50dc8e31d7b4adda863d0496b2dc401469d6fec",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "40d5268ce2cdeaebbe6e155d0738e79795b3425fd5c8aafa3612f700099e0e3d",
+      "parameters": {
+        "Whites2012": -50
+      },
+      "parentID": "gk3-rgb-fit-8297b3f17f17",
+      "processVersion": "15.4",
+      "referenceSHA256": "f48ff01ebcb90113ce89c7962188ae11f546d4004ba54056e9f07bc7f95e77ec",
+      "requestedSettingsSHA256": "ed045b77dc8ddd33911df4258125864329f4841bf2397cea2b06726077cb3121",
+      "role": "calibration",
+      "width": 1024,
+      "family": "white-negative",
+      "formula": {
+        "absoluteMAE": 0.004450293016709466,
+        "responseMAE": 0.0044462209940970415,
+        "absoluteP99": 0.021715996632601042,
+        "responseP99": 0.021726070322075186,
+        "grayResponseMAE": 0.00017496213612016052,
+        "colorResponseMAE": 0.005150810719133937
+      },
+      "float32MaximumDifference": 2.267936575761631e-06,
+      "lut": {
+        "absoluteMAE": 0.00016066422098497292,
+        "responseMAE": 7.586052589628661e-05,
+        "absoluteP99": 0.002062678337097168,
+        "responseP99": 0.002071857452392578,
+        "grayResponseMAE": 0.00021413698241103232,
+        "colorResponseMAE": 5.017739788683384e-05
+      },
+      "standard": {
+        "absoluteMAE": 0.029827011328659975,
+        "responseMAE": 0.02981251695249966,
+        "absoluteP99": 0.20078140497207642,
+        "responseP99": 0.20064526796340942,
+        "grayResponseMAE": 0.0292684940360299,
+        "colorResponseMAE": 0.030558294149733788
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 256,
+      "id": "gk3-rgb-fit-5ea3043586a2",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "5c59e666245760e53393c067886ab8cf0dd970c0fa9d95611a78df796adcabc1",
+      "neutralReferenceSHA256": "ff80c5f2b9d1104148b9336db50dc8e31d7b4adda863d0496b2dc401469d6fec",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "678929d6b209d5a05a71b2a86c6bc820a456510d1240d9b3d64b6b997727a9c1",
+      "parameters": {
+        "Whites2012": -100
+      },
+      "parentID": "gk3-rgb-fit-8297b3f17f17",
+      "processVersion": "15.4",
+      "referenceSHA256": "697112b8cb46532b9c9f3601e00f1cf76ab5634679c64b882b89d52b3f0910bd",
+      "requestedSettingsSHA256": "50be0402045d03524b986f239be71760a4b9f6b5d50bc26d0a908e450eaad882",
+      "role": "calibration",
+      "width": 1024,
+      "family": "white-negative",
+      "formula": {
+        "absoluteMAE": 0.010407679327262125,
+        "responseMAE": 0.010408148384557996,
+        "absoluteP99": 0.05915641797931159,
+        "responseP99": 0.05911967606275825,
+        "grayResponseMAE": 0.00026734394531453825,
+        "colorResponseMAE": 0.012032195956955033
+      },
+      "float32MaximumDifference": 2.249235190276977e-05,
+      "lut": {
+        "absoluteMAE": 0.00029075031564743657,
+        "responseMAE": 0.00020505684630027165,
+        "absoluteP99": 0.006807506084442139,
+        "responseP99": 0.006841063499450684,
+        "grayResponseMAE": 0.000631513018630124,
+        "colorResponseMAE": 0.00010036794862052856
+      },
+      "standard": {
+        "absoluteMAE": 0.03892962987410434,
+        "responseMAE": 0.038915702538707034,
+        "absoluteP99": 0.2956872582435608,
+        "responseP99": 0.295521080493927,
+        "grayResponseMAE": 0.03875350730317535,
+        "colorResponseMAE": 0.0392773898824847
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 256,
+      "id": "gk3-rgb-fit-c3d0b7b55104",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "5c59e666245760e53393c067886ab8cf0dd970c0fa9d95611a78df796adcabc1",
+      "neutralReferenceSHA256": "ff80c5f2b9d1104148b9336db50dc8e31d7b4adda863d0496b2dc401469d6fec",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "28bc5af00eb25a54e9e6a631407633462ec64d52a32732eda9b19e938d4319ad",
+      "parameters": {
+        "Whites2012": -75
+      },
+      "parentID": "gk3-rgb-fit-8297b3f17f17",
+      "processVersion": "15.4",
+      "referenceSHA256": "dff5f9bbbba0fac3d129c07933fdda157b957114295c6774acf77ecdddb2613a",
+      "requestedSettingsSHA256": "f3b82bc0c0e00b904bad09d125b8f6df1195c818a92b2019d247b4e5622a220d",
+      "role": "calibration",
+      "width": 1024,
+      "family": "white-negative",
+      "formula": {
+        "absoluteMAE": 0.007386916886609935,
+        "responseMAE": 0.007384307641818426,
+        "absoluteP99": 0.038539527926596984,
+        "responseP99": 0.038559281400984635,
+        "grayResponseMAE": 0.00021432149562908157,
+        "colorResponseMAE": 0.00854836343611578
+      },
+      "float32MaximumDifference": 5.479753500292617e-06,
+      "lut": {
+        "absoluteMAE": 0.0024225314084743072,
+        "responseMAE": 0.0023985344134737985,
+        "absoluteP99": 0.006063699722290039,
+        "responseP99": 0.006083846092224121,
+        "grayResponseMAE": 0.0017578118265504782,
+        "colorResponseMAE": 0.0026424569644866837
+      },
+      "standard": {
+        "absoluteMAE": 0.03600021538435276,
+        "responseMAE": 0.03598648610850971,
+        "absoluteP99": 0.261247456073761,
+        "responseP99": 0.2612556219100952,
+        "grayResponseMAE": 0.03586186753952704,
+        "colorResponseMAE": 0.036572878389982626
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 512,
+      "id": "gk3-surround-dark-b77c7d9257fb",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "428aee473427e0cf8aae28ea490d524ac3f3813a179f208db3a0ee8f17eabd8a",
+      "neutralReferenceSHA256": "32b86f1b506fbc788ce29c4f2e0c741de595720358a78c7105c17571f6874f7d",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "5a2e7446a57faf2f78d2b45225114911dcebb5a2590883f2b51ffb58d8a067f5",
+      "parameters": {
+        "Whites2012": -50
+      },
+      "parentID": "gk3-surround-dark-a546f29489b5",
+      "processVersion": "15.4",
+      "referenceSHA256": "5646ddc27e80a3560bb1b8053499798be7b89d46f45571a74929eb3bfb4415cd",
+      "requestedSettingsSHA256": "ed045b77dc8ddd33911df4258125864329f4841bf2397cea2b06726077cb3121",
+      "role": "calibration",
+      "width": 512,
+      "family": "white-negative",
+      "formula": {
+        "absoluteMAE": 6.870070722526338e-05,
+        "responseMAE": 2.6821665437573923e-05,
+        "absoluteP99": 0.0004934814022790057,
+        "responseP99": 0.00047769202835057367,
+        "grayResponseMAE": 2.6821665437573923e-05,
+        "colorResponseMAE": null
+      },
+      "float32MaximumDifference": 1.2291548021625687e-06,
+      "lut": {
+        "absoluteMAE": 6.85734225136514e-05,
+        "responseMAE": 2.782239279142118e-05,
+        "absoluteP99": 0.0007587075233459473,
+        "responseP99": 0.0007459521293640137,
+        "grayResponseMAE": 2.782239279142118e-05,
+        "colorResponseMAE": null
+      },
+      "standard": {
+        "absoluteMAE": 0.0035960583459271334,
+        "responseMAE": 0.0035795368109887704,
+        "absoluteP99": 0.09300464391708374,
+        "responseP99": 0.09285539388656616,
+        "grayResponseMAE": 0.0035795368109887704,
+        "colorResponseMAE": null
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 512,
+      "id": "gk3-surround-dark-f471f56d52df",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "428aee473427e0cf8aae28ea490d524ac3f3813a179f208db3a0ee8f17eabd8a",
+      "neutralReferenceSHA256": "32b86f1b506fbc788ce29c4f2e0c741de595720358a78c7105c17571f6874f7d",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "bc6d0aad826bfbe7a2c9e565b8d62f8b3da128a3cdc5a6551ee1f51d3752ee18",
+      "parameters": {
+        "Whites2012": -100
+      },
+      "parentID": "gk3-surround-dark-a546f29489b5",
+      "processVersion": "15.4",
+      "referenceSHA256": "1c8c5f4eb1bbb932521508e450ee4485daa791d2e3d0a1d327ea10d6c78767ef",
+      "requestedSettingsSHA256": "50be0402045d03524b986f239be71760a4b9f6b5d50bc26d0a908e450eaad882",
+      "role": "calibration",
+      "width": 512,
+      "family": "white-negative",
+      "formula": {
+        "absoluteMAE": 0.00012070754382800637,
+        "responseMAE": 0.00015551134691023228,
+        "absoluteP99": 0.0006831669265873197,
+        "responseP99": 0.0005687929924970136,
+        "grayResponseMAE": 0.00015551134691023228,
+        "colorResponseMAE": null
+      },
+      "float32MaximumDifference": 1.787808687248038e-05,
+      "lut": {
+        "absoluteMAE": 0.00012260932303220784,
+        "responseMAE": 8.10469800960334e-05,
+        "absoluteP99": 0.00164717435836792,
+        "responseP99": 0.0016198158264160156,
+        "grayResponseMAE": 8.10469800960334e-05,
+        "colorResponseMAE": null
+      },
+      "standard": {
+        "absoluteMAE": 0.004702489874240712,
+        "responseMAE": 0.004685920031576529,
+        "absoluteP99": 0.12435513734817505,
+        "responseP99": 0.12420588731765747,
+        "grayResponseMAE": 0.004685920031576529,
+        "colorResponseMAE": null
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 512,
+      "id": "gk3-surround-light-848fc1750b96",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "8f54f6c2dcd5906f3daa45b3b1effc83c5aa86e55bef4178478b9b8f62578807",
+      "neutralReferenceSHA256": "83f48c4639046984e734f8c56217b0f88943b81bb1e8c4a29bc2567770a53a15",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "5b60e6a08137db49eee59f878129431826c90dae4b6d0e61a14c49bcdaee6ae6",
+      "parameters": {
+        "Whites2012": -50
+      },
+      "parentID": "gk3-surround-light-71244481583e",
+      "processVersion": "15.4",
+      "referenceSHA256": "c4df1dd036ad0f9e8f503643109945ef439d7400393e03357832f9c97259d1ea",
+      "requestedSettingsSHA256": "ed045b77dc8ddd33911df4258125864329f4841bf2397cea2b06726077cb3121",
+      "role": "calibration",
+      "width": 512,
+      "family": "white-negative",
+      "formula": {
+        "absoluteMAE": 0.00017411921621108477,
+        "responseMAE": 4.173158330726754e-05,
+        "absoluteP99": 0.0004934814022790057,
+        "responseP99": 0.00047769202835057367,
+        "grayResponseMAE": 4.173158330726754e-05,
+        "colorResponseMAE": null
+      },
+      "float32MaximumDifference": 1.2291548021625687e-06,
+      "lut": {
+        "absoluteMAE": 0.0009157941925970192,
+        "responseMAE": 0.0008934401015601168,
+        "absoluteP99": 0.0010113716125488281,
+        "responseP99": 0.0009898543357849121,
+        "grayResponseMAE": 0.0008934401015601168,
+        "colorResponseMAE": null
+      },
+      "standard": {
+        "absoluteMAE": 0.1727816685720498,
+        "responseMAE": 0.1726409820637258,
+        "absoluteP99": 0.19338375329971313,
+        "responseP99": 0.19322800636291504,
+        "grayResponseMAE": 0.1726409820637258,
+        "colorResponseMAE": null
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 512,
+      "id": "gk3-surround-light-d4412c76015a",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "8f54f6c2dcd5906f3daa45b3b1effc83c5aa86e55bef4178478b9b8f62578807",
+      "neutralReferenceSHA256": "83f48c4639046984e734f8c56217b0f88943b81bb1e8c4a29bc2567770a53a15",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "6a9767b73c4802d73a217d200dbe658330da2c85ce4b8000831aefcfce7aa81d",
+      "parameters": {
+        "Whites2012": -100
+      },
+      "parentID": "gk3-surround-light-71244481583e",
+      "processVersion": "15.4",
+      "referenceSHA256": "8f0c056656df1012834a8751e58c85e8d99aee2c29025012e858b9603d7c050a",
+      "requestedSettingsSHA256": "50be0402045d03524b986f239be71760a4b9f6b5d50bc26d0a908e450eaad882",
+      "role": "calibration",
+      "width": 512,
+      "family": "white-negative",
+      "formula": {
+        "absoluteMAE": 0.0011543180814418091,
+        "responseMAE": 0.0011320602504169123,
+        "absoluteP99": 0.00127668923917712,
+        "responseP99": 0.001255171962413204,
+        "grayResponseMAE": 0.0011320602504169123,
+        "colorResponseMAE": null
+      },
+      "float32MaximumDifference": 1.787808687248038e-05,
+      "lut": {
+        "absoluteMAE": 0.0038548364612758235,
+        "responseMAE": 0.003831671057024977,
+        "absoluteP99": 0.004308521747589111,
+        "responseP99": 0.004287004470825195,
+        "grayResponseMAE": 0.003831671057024977,
+        "colorResponseMAE": null
+      },
+      "standard": {
+        "absoluteMAE": 0.25126324019968393,
+        "responseMAE": 0.2511225127177994,
+        "absoluteP99": 0.28181248903274536,
+        "responseP99": 0.28165674209594727,
+        "grayResponseMAE": 0.2511225127177994,
+        "colorResponseMAE": null
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 256,
+      "id": "gk3-rgb-validation-4743191891db",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "84da6871124d9420be9483ad5d299e1f4f7337decf7127bd0d817d7c63d1f905",
+      "neutralReferenceSHA256": "b55c81a17cc7ec7fd25ef57603d557997de67cb93c042b5bbddae3ea1f6c9b36",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "e09f3aadcf16de4d7950e3a736107aadeb8d98a344ca582e1ce7f222dc386563",
+      "parameters": {
+        "Blacks2012": 63
+      },
+      "parentID": "gk3-rgb-validation-0048a8b1ee93",
+      "processVersion": "15.4",
+      "referenceSHA256": "041070571fb9e7a2501548f9e807bd05ea6f4a73adafef15c50176b333e4371f",
+      "requestedSettingsSHA256": "b77f8c9bde92cc87df9afbc2b46970ddc2106c738ee708eb5093f6742e4d38cc",
+      "role": "validation",
+      "width": 1024,
+      "family": "black-positive",
+      "formula": {
+        "absoluteMAE": 0.004900986460623962,
+        "responseMAE": 0.004897130196385659,
+        "absoluteP99": 0.018136446528364714,
+        "responseP99": 0.018161576917725464,
+        "grayResponseMAE": 0.00035587537480054554,
+        "colorResponseMAE": 0.005622676133093048
+      },
+      "float32MaximumDifference": 5.460656421041321e-06,
+      "lut": {
+        "absoluteMAE": 0.0005750397018043918,
+        "responseMAE": 0.0005484052552384468,
+        "absoluteP99": 0.001836240291595459,
+        "responseP99": 0.0017556026577949524,
+        "grayResponseMAE": 0.00030309086907944345,
+        "colorResponseMAE": 0.000591492894637396
+      },
+      "standard": {
+        "absoluteMAE": 0.07848210442442438,
+        "responseMAE": 0.07850017435456533,
+        "absoluteP99": 0.1574475512607023,
+        "responseP99": 0.15743248129729182,
+        "grayResponseMAE": 0.0644087857697022,
+        "colorResponseMAE": 0.07429419619613892
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 256,
+      "id": "gk3-rgb-validation-ddc9f06569c8",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "84da6871124d9420be9483ad5d299e1f4f7337decf7127bd0d817d7c63d1f905",
+      "neutralReferenceSHA256": "b55c81a17cc7ec7fd25ef57603d557997de67cb93c042b5bbddae3ea1f6c9b36",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "39de9150ba0c2e05bb5a58d4ec70041ab12c26b3fff62508e5d17de81cefa53d",
+      "parameters": {
+        "Blacks2012": -37
+      },
+      "parentID": "gk3-rgb-validation-0048a8b1ee93",
+      "processVersion": "15.4",
+      "referenceSHA256": "54dec14044c0540a40a583305ced1ffb0ecfcc8b8dc061563a246916f025df39",
+      "requestedSettingsSHA256": "630213a65f9d78aecad7473e521524f4343d332003e83146bc2e4aa0d44ef81b",
+      "role": "validation",
+      "width": 1024,
+      "family": "black-negative",
+      "formula": {
+        "absoluteMAE": 0.0012191720353417518,
+        "responseMAE": 0.001193215050136833,
+        "absoluteP99": 0.0036056920966644705,
+        "responseP99": 0.003421276819719288,
+        "grayResponseMAE": 0.0004694312872535129,
+        "colorResponseMAE": 0.0012696434638488823
+      },
+      "float32MaximumDifference": 7.84915383800211e-06,
+      "lut": {
+        "absoluteMAE": 0.0012637844168719957,
+        "responseMAE": 0.0012329661573117247,
+        "absoluteP99": 0.0022264362778514624,
+        "responseP99": 0.002215832471847534,
+        "grayResponseMAE": 0.0008589302791323402,
+        "colorResponseMAE": 0.001342270040599655
+      },
+      "standard": {
+        "absoluteMAE": 0.047959148448842255,
+        "responseMAE": 0.04792294852980593,
+        "absoluteP99": 0.09233959764242172,
+        "responseP99": 0.09228102863380627,
+        "grayResponseMAE": 0.042669652127646146,
+        "colorResponseMAE": 0.04546514669600875
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 512,
+      "id": "gk3-surround-middle-997fdd5a3a35",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "da5a9fa1d4a92579801acc065e7d33f3c5355e4a1582fd8470c04472c3c9b867",
+      "neutralReferenceSHA256": "e4e116d4bf15bd4d20285cfd924f6563f1b05f58b1d0900190a7b1b4c4b5f131",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "16a9bb807b5bb3e819c0860ea8ecfee7b3eaeb51d24e0946c98fb66843224c5d",
+      "parameters": {
+        "Blacks2012": -37
+      },
+      "parentID": "gk3-surround-middle-cdf52b1654ad",
+      "processVersion": "15.4",
+      "referenceSHA256": "143dd54375d30941cbd77115f066f6872d2031b413373db42c10d624c6f793c3",
+      "requestedSettingsSHA256": "630213a65f9d78aecad7473e521524f4343d332003e83146bc2e4aa0d44ef81b",
+      "role": "validation",
+      "width": 512,
+      "family": "black-negative",
+      "formula": {
+        "absoluteMAE": 0.0002455447376031113,
+        "responseMAE": 0.00024203415635276203,
+        "absoluteP99": 0.0010369094167682336,
+        "responseP99": 0.001030444823045743,
+        "grayResponseMAE": 0.00024203415635276203,
+        "colorResponseMAE": null
+      },
+      "float32MaximumDifference": 5.07392745241475e-06,
+      "lut": {
+        "absoluteMAE": 0.0013040301315141445,
+        "responseMAE": 0.0012701488647477444,
+        "absoluteP99": 0.001497611403465271,
+        "responseP99": 0.0014454126358032227,
+        "grayResponseMAE": 0.0012701488647477444,
+        "colorResponseMAE": null
+      },
+      "standard": {
+        "absoluteMAE": 0.05050759383521708,
+        "responseMAE": 0.05047346383421214,
+        "absoluteP99": 0.08730572508648038,
+        "responseP99": 0.0873394669033587,
+        "grayResponseMAE": 0.05047346383421214,
+        "colorResponseMAE": null
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 512,
+      "id": "gk3-surround-middle-aa2cacd119d5",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "da5a9fa1d4a92579801acc065e7d33f3c5355e4a1582fd8470c04472c3c9b867",
+      "neutralReferenceSHA256": "e4e116d4bf15bd4d20285cfd924f6563f1b05f58b1d0900190a7b1b4c4b5f131",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "9712020bb2379b17be3a6bfd755eef514301e076d0b8624cd09911de89874a66",
+      "parameters": {
+        "Blacks2012": 63
+      },
+      "parentID": "gk3-surround-middle-cdf52b1654ad",
+      "processVersion": "15.4",
+      "referenceSHA256": "0e1905f718299f5655e0726619f51fd244a78251a5a58e1d1f39f339ee94f830",
+      "requestedSettingsSHA256": "b77f8c9bde92cc87df9afbc2b46970ddc2106c738ee708eb5093f6742e4d38cc",
+      "role": "validation",
+      "width": 512,
+      "family": "black-positive",
+      "formula": {
+        "absoluteMAE": 0.00021172958399523893,
+        "responseMAE": 0.00019267115905249237,
+        "absoluteP99": 0.0006493678640006051,
+        "responseP99": 0.000642086552237962,
+        "grayResponseMAE": 0.00019267115905249237,
+        "colorResponseMAE": null
+      },
+      "float32MaximumDifference": 5.785312599981829e-06,
+      "lut": {
+        "absoluteMAE": 8.051439337819488e-05,
+        "responseMAE": 5.842387048815567e-05,
+        "absoluteP99": 0.0005748569965362549,
+        "responseP99": 0.000512927770614624,
+        "grayResponseMAE": 5.842387048815567e-05,
+        "colorResponseMAE": null
+      },
+      "standard": {
+        "absoluteMAE": 0.06954899438196094,
+        "responseMAE": 0.06955920149579953,
+        "absoluteP99": 0.15149663016200066,
+        "responseP99": 0.15146288834512234,
+        "grayResponseMAE": 0.06955920149579953,
+        "colorResponseMAE": null
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 512,
+      "id": "gk3-surround-validation-64acfa920f2f",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "aa18c43b8103259b071da878296c60ecc15a34405144d62f2bedc2bfcd40cc25",
+      "neutralReferenceSHA256": "bf1e96576112115239924b240b6b25a1ef49b2ddcf9f5bfced2988ba1e379def",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "af7e9794d2c8e3dfd2c5843960f1f0955e096303cc009d55437a766c0780610c",
+      "parameters": {
+        "Blacks2012": -37
+      },
+      "parentID": "gk3-surround-validation-cefc19dc644d",
+      "processVersion": "15.4",
+      "referenceSHA256": "15754456bd16bcc5f79d6877e478ec733194dff35e7bead7a62c0ba8ff63f918",
+      "requestedSettingsSHA256": "630213a65f9d78aecad7473e521524f4343d332003e83146bc2e4aa0d44ef81b",
+      "role": "validation",
+      "width": 512,
+      "family": "black-negative",
+      "formula": {
+        "absoluteMAE": 0.0002438215972936934,
+        "responseMAE": 0.00018550530963630315,
+        "absoluteP99": 0.0010672166838292738,
+        "responseP99": 0.0010630143879620246,
+        "grayResponseMAE": 0.00018550530963630315,
+        "colorResponseMAE": null
+      },
+      "float32MaximumDifference": 5.07392745241475e-06,
+      "lut": {
+        "absoluteMAE": 0.0006334000271227547,
+        "responseMAE": 0.0005906749872292005,
+        "absoluteP99": 0.0015266239643096924,
+        "responseP99": 0.0014858990907669067,
+        "grayResponseMAE": 0.0005906749872292005,
+        "colorResponseMAE": null
+      },
+      "standard": {
+        "absoluteMAE": 0.042563738553520025,
+        "responseMAE": 0.04252064041226866,
+        "absoluteP99": 0.08854426443576813,
+        "responseP99": 0.08853623147297185,
+        "grayResponseMAE": 0.04252064041226866,
+        "colorResponseMAE": null
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 512,
+      "id": "gk3-surround-validation-c5a891eb69c4",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "aa18c43b8103259b071da878296c60ecc15a34405144d62f2bedc2bfcd40cc25",
+      "neutralReferenceSHA256": "bf1e96576112115239924b240b6b25a1ef49b2ddcf9f5bfced2988ba1e379def",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "a29281c5f246be304b8528a07bbada1ccf4093457f9af9125c9a0907984643c7",
+      "parameters": {
+        "Blacks2012": 63
+      },
+      "parentID": "gk3-surround-validation-cefc19dc644d",
+      "processVersion": "15.4",
+      "referenceSHA256": "5cffec9c0cef44058b8f41ac2c1089257b8ad8798873469bedb6df5634cb2c28",
+      "requestedSettingsSHA256": "b77f8c9bde92cc87df9afbc2b46970ddc2106c738ee708eb5093f6742e4d38cc",
+      "role": "validation",
+      "width": 512,
+      "family": "black-positive",
+      "formula": {
+        "absoluteMAE": 0.0003512542050442891,
+        "responseMAE": 0.00035513049059688093,
+        "absoluteP99": 0.0006973976548649485,
+        "responseP99": 0.0006639903813722026,
+        "grayResponseMAE": 0.00035513049059688093,
+        "colorResponseMAE": null
+      },
+      "float32MaximumDifference": 5.785312599981829e-06,
+      "lut": {
+        "absoluteMAE": 0.00035172736496313917,
+        "responseMAE": 0.0002880330825174582,
+        "absoluteP99": 0.0005852878093719482,
+        "responseP99": 0.0005198419094085693,
+        "grayResponseMAE": 0.0002880330825174582,
+        "colorResponseMAE": null
+      },
+      "standard": {
+        "absoluteMAE": 0.06891283020617323,
+        "responseMAE": 0.06889945806248576,
+        "absoluteP99": 0.15422795247286558,
+        "responseP99": 0.15421293722465634,
+        "grayResponseMAE": 0.06889945806248576,
+        "colorResponseMAE": null
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 256,
+      "id": "gk3-rgb-validation-9c039094ab41",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "84da6871124d9420be9483ad5d299e1f4f7337decf7127bd0d817d7c63d1f905",
+      "neutralReferenceSHA256": "b55c81a17cc7ec7fd25ef57603d557997de67cb93c042b5bbddae3ea1f6c9b36",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "718050ed2502a27d7985588e42132f7559d241be3e451c2a6c143c8ff1b73929",
+      "parameters": {
+        "Whites2012": -37
+      },
+      "parentID": "gk3-rgb-validation-0048a8b1ee93",
+      "processVersion": "15.4",
+      "referenceSHA256": "329572f4b3ec83cfa96ad911abf9682bfdd70e8572006deb58fde42e8ebd5cc5",
+      "requestedSettingsSHA256": "0190ba636bdd425812382e9c106ce3aa7385d8acec2ceed99eedc386266a2940",
+      "role": "validation",
+      "width": 1024,
+      "family": "white-negative",
+      "formula": {
+        "absoluteMAE": 0.0029838758406386533,
+        "responseMAE": 0.0029747059001124627,
+        "absoluteP99": 0.015195786616749696,
+        "responseP99": 0.01519173688573372,
+        "grayResponseMAE": 0.0001261092957459136,
+        "colorResponseMAE": 0.003444261589522985
+      },
+      "float32MaximumDifference": 2.556695646527274e-06,
+      "lut": {
+        "absoluteMAE": 0.0007619867643726639,
+        "responseMAE": 0.0007352490271500683,
+        "absoluteP99": 0.0017603635787963867,
+        "responseP99": 0.0017009377479553223,
+        "grayResponseMAE": 0.00046328967439615717,
+        "colorResponseMAE": 0.0008121623289609039
+      },
+      "standard": {
+        "absoluteMAE": 0.02372031410260461,
+        "responseMAE": 0.023704924395127128,
+        "absoluteP99": 0.15330272912979126,
+        "responseP99": 0.15311533212661743,
+        "grayResponseMAE": 0.023097368092375423,
+        "colorResponseMAE": 0.02427527782684206
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 512,
+      "id": "gk3-surround-middle-fa5e8ed4a8fc",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "da5a9fa1d4a92579801acc065e7d33f3c5355e4a1582fd8470c04472c3c9b867",
+      "neutralReferenceSHA256": "e4e116d4bf15bd4d20285cfd924f6563f1b05f58b1d0900190a7b1b4c4b5f131",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "448fc255267c1c2be300bcc4e437d1ff9794900c1f471e4388c26194dc42d326",
+      "parameters": {
+        "Whites2012": -37
+      },
+      "parentID": "gk3-surround-middle-cdf52b1654ad",
+      "processVersion": "15.4",
+      "referenceSHA256": "1a5f0b1e8a193f1776363c2a9f09474656372a7e51190215fc2eb7e0b3aa006a",
+      "requestedSettingsSHA256": "0190ba636bdd425812382e9c106ce3aa7385d8acec2ceed99eedc386266a2940",
+      "role": "validation",
+      "width": 512,
+      "family": "white-negative",
+      "formula": {
+        "absoluteMAE": 0.00018641872346068358,
+        "responseMAE": 0.0001689506919093209,
+        "absoluteP99": 0.0003557029795936417,
+        "responseP99": 0.0002968403982825385,
+        "grayResponseMAE": 0.0001689506919093209,
+        "colorResponseMAE": null
+      },
+      "float32MaximumDifference": 1.9713533282450513e-06,
+      "lut": {
+        "absoluteMAE": 0.0004007985744785003,
+        "responseMAE": 0.0004126749485173775,
+        "absoluteP99": 0.0010763704776763916,
+        "responseP99": 0.001083672046661377,
+        "grayResponseMAE": 0.0004126749485173775,
+        "colorResponseMAE": null
+      },
+      "standard": {
+        "absoluteMAE": 0.012716583888511934,
+        "responseMAE": 0.01272675675569701,
+        "absoluteP99": 0.07605808973312378,
+        "responseP99": 0.0759088397026062,
+        "grayResponseMAE": 0.01272675675569701,
+        "colorResponseMAE": null
+      }
+    },
+    {
+      "captureVersion": "19",
+      "configuration": "lightweight-standard-1;15:ExposureFeature31:org.brightroom.grading.exposure1:354:calibration=gk3-sdr-positive-exposure-v1;shoulder=0.7517:SaturationFeature33:org.brightroom.grading.saturation1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:HighlightsFeature33:org.brightroom.grading.highlights1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ShadowsFeature30:org.brightroom.grading.shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;24:HighlightsShadowsFeature41:org.brightroom.grading.highlights-shadows1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:WhitesFeature29:org.brightroom.grading.whites1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:BlacksFeature29:org.brightroom.grading.blacks1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;17:ColorMixerFeature34:org.brightroom.grading.color-mixer1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;19:ColorGradingFeature36:org.brightroom.grading.color-grading1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:ClarityFeature30:org.brightroom.grading.clarity1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;14:TextureFeature30:org.brightroom.grading.texture1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;13:DehazeFeature29:org.brightroom.grading.dehaze1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;22:GrainFeature.CameraRaw39:org.brightroom.grading.camera-raw-grain1:253:calibration=b92ea6b110b9e920e90109974d54f20b4b06f50d;",
+      "height": 512,
+      "id": "gk3-surround-validation-39a737139710",
+      "implementation": "grading-shoulder-0.75",
+      "implementationVersion": "2",
+      "inputSHA256": "aa18c43b8103259b071da878296c60ecc15a34405144d62f2bedc2bfcd40cc25",
+      "neutralReferenceSHA256": "bf1e96576112115239924b240b6b25a1ef49b2ddcf9f5bfced2988ba1e379def",
+      "outputBits": 16,
+      "outputICC_SHA256": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+      "outputSettingsSHA256": "1e2bee36fa6e895e9c68e1d29709ba084297ac2da38c14c575ca88f2d183150c",
+      "parameters": {
+        "Whites2012": -37
+      },
+      "parentID": "gk3-surround-validation-cefc19dc644d",
+      "processVersion": "15.4",
+      "referenceSHA256": "956e2f9819bdb4d0bc87c1cdedeb47a652f266c9708156407c6aa3351c3f778c",
+      "requestedSettingsSHA256": "0190ba636bdd425812382e9c106ce3aa7385d8acec2ceed99eedc386266a2940",
+      "role": "validation",
+      "width": 512,
+      "family": "white-negative",
+      "formula": {
+        "absoluteMAE": 0.00014460423133763454,
+        "responseMAE": 0.00010530359815815493,
+        "absoluteP99": 0.00038593824051669223,
+        "responseP99": 0.0003597197054880097,
+        "grayResponseMAE": 0.00010530359815815493,
+        "colorResponseMAE": null
+      },
+      "float32MaximumDifference": 1.9713533282450513e-06,
+      "lut": {
+        "absoluteMAE": 0.00021214949770431701,
+        "responseMAE": 0.00019964322253152034,
+        "absoluteP99": 0.001088947057723999,
+        "responseP99": 0.0010930299758911133,
+        "grayResponseMAE": 0.00019964322253152034,
+        "colorResponseMAE": null
+      },
+      "standard": {
+        "absoluteMAE": 0.008268106758361427,
+        "responseMAE": 0.008209120324998764,
+        "absoluteP99": 0.1115679144859314,
+        "responseP99": 0.11141973733901978,
+        "grayResponseMAE": 0.008209120324998764,
+        "colorResponseMAE": null
+      }
+    }
+  ],
+  "validationProvenance": {
+    "blacks-validation.json": "0a8c3c2f89edf36dea19d2b519ab85e2a44b7243a9e0b7abec77e989d6fd54d3",
+    "blacks-validation/gk3-rgb-validation-4743191891db-grading.f32": "6639474f02e42f62815f6a000cd0223878c18bdf736001558007953f20e9152b",
+    "blacks-validation/gk3-rgb-validation-4743191891db-input.f32": "cc119d0aa9199cf859da072851caf6cd1c6a0cae0495bfc50c580d5959738d0b",
+    "blacks-validation/gk3-rgb-validation-4743191891db-neutral.f32": "9fce9709e2a7774e19391c19937b776deaccf906a75ffcee903b264fc72cfbf5",
+    "blacks-validation/gk3-rgb-validation-4743191891db-standard.f32": "57460f67f52ca882cf556d6d9dd2acb4cd2db4c2631696c06a496799f1bb4346",
+    "blacks-validation/gk3-rgb-validation-4743191891db-target.f32": "6d1638e7745130244e9e39a9a521067c16965193c5af7944b7fb8643f9a9c14b",
+    "blacks-validation/gk3-rgb-validation-ddc9f06569c8-grading.f32": "e61b0b22f5990a3f41539d1574403711c41042df6aff8846ba82bb2247f55fe0",
+    "blacks-validation/gk3-rgb-validation-ddc9f06569c8-input.f32": "cc119d0aa9199cf859da072851caf6cd1c6a0cae0495bfc50c580d5959738d0b",
+    "blacks-validation/gk3-rgb-validation-ddc9f06569c8-neutral.f32": "9fce9709e2a7774e19391c19937b776deaccf906a75ffcee903b264fc72cfbf5",
+    "blacks-validation/gk3-rgb-validation-ddc9f06569c8-standard.f32": "cf6012190673ff6ab5a0105e24fb9798e69ac7f4bcba73af362baf9dbd50f41b",
+    "blacks-validation/gk3-rgb-validation-ddc9f06569c8-target.f32": "8fe6648b11d29a1501c0ea30fdc8f1ca20c1d39b92576f6e4c219511cae1caef",
+    "blacks-validation/gk3-surround-middle-997fdd5a3a35-grading.f32": "e39efa138c7610903de4e75a474a10f00c1d1faba7edb5a9f96e3c8675943c5c",
+    "blacks-validation/gk3-surround-middle-997fdd5a3a35-input.f32": "aa036d8f7664891ea666cc1747b3c299d6c22cf4f475d117bde75901b3b087dd",
+    "blacks-validation/gk3-surround-middle-997fdd5a3a35-neutral.f32": "ddc610a42d26fcc61e50496d604201b37429f9dfc34d5eb2bf204c8577e921ef",
+    "blacks-validation/gk3-surround-middle-997fdd5a3a35-standard.f32": "e4dd9aecd51e91bd190d53c89dd2a25a93f0a06c7eab09723ef2de2682a74e40",
+    "blacks-validation/gk3-surround-middle-997fdd5a3a35-target.f32": "6ebd0c444fe78cb5afcbeefb0ea834eb6ed1dbdfeb072b2175f9033c419219f6",
+    "blacks-validation/gk3-surround-middle-aa2cacd119d5-grading.f32": "fcff5f2a95e82e1884f6a8780bb81cc89b481f89da89cceea28144ebd218181e",
+    "blacks-validation/gk3-surround-middle-aa2cacd119d5-input.f32": "aa036d8f7664891ea666cc1747b3c299d6c22cf4f475d117bde75901b3b087dd",
+    "blacks-validation/gk3-surround-middle-aa2cacd119d5-neutral.f32": "ddc610a42d26fcc61e50496d604201b37429f9dfc34d5eb2bf204c8577e921ef",
+    "blacks-validation/gk3-surround-middle-aa2cacd119d5-standard.f32": "c9c722c332d2f2f5098cef40b88ad10a80ebd4301615aa7bf168fa6455dfd71b",
+    "blacks-validation/gk3-surround-middle-aa2cacd119d5-target.f32": "e1553096fbfd7b4bc8c9781f40b17e85da6eaf587b7a42124641508b4f7f35a3",
+    "blacks-validation/gk3-surround-validation-64acfa920f2f-grading.f32": "373dc54154512e00abbb49d75f207ec5d999c066ee20dfd8f99557b8777bfbdc",
+    "blacks-validation/gk3-surround-validation-64acfa920f2f-input.f32": "2f3ff4237a993b7e57800afbabaf0f25ce260e1d2f38f7f2603f3036683b4bb2",
+    "blacks-validation/gk3-surround-validation-64acfa920f2f-neutral.f32": "d3e90bb348703981bd720beda2e2251c16aef4ab2eb741e94cc77b28663a6bb1",
+    "blacks-validation/gk3-surround-validation-64acfa920f2f-standard.f32": "9980379ecc45bf3d828cfc563a132f118f1bf6bba0e8f369ae42dd188419715b",
+    "blacks-validation/gk3-surround-validation-64acfa920f2f-target.f32": "4550ab8a39724b3184ae5e81230f5c2e1670c81e9c7faa97164f7002ea3ae365",
+    "blacks-validation/gk3-surround-validation-c5a891eb69c4-grading.f32": "e09e427bbffceee32726f5517d38ee7b09bc153533cb453c8fa0bd51fc2c2a9a",
+    "blacks-validation/gk3-surround-validation-c5a891eb69c4-input.f32": "2f3ff4237a993b7e57800afbabaf0f25ce260e1d2f38f7f2603f3036683b4bb2",
+    "blacks-validation/gk3-surround-validation-c5a891eb69c4-neutral.f32": "d3e90bb348703981bd720beda2e2251c16aef4ab2eb741e94cc77b28663a6bb1",
+    "blacks-validation/gk3-surround-validation-c5a891eb69c4-standard.f32": "e7b79ec8fcd15ec79118494d54f67a436010b2c490f1eb0fce057aec273a5254",
+    "blacks-validation/gk3-surround-validation-c5a891eb69c4-target.f32": "e27edb82048200018881ace0eb728c9ef4cb755b96d7d4b6c39d092dc2ecee08",
+    "negative-whites-validation.json": "f1d1218fe397f77fb89af76effaa59e4b8c007b29ee3cc19b4cbdf0cfa4425c7",
+    "negative-whites-validation/gk3-rgb-validation-9c039094ab41-grading.f32": "6aa6521e9c4a19a2a91caa8f334f315e2941ae52912a322ef7b9b81d57e6123d",
+    "negative-whites-validation/gk3-rgb-validation-9c039094ab41-input.f32": "cc119d0aa9199cf859da072851caf6cd1c6a0cae0495bfc50c580d5959738d0b",
+    "negative-whites-validation/gk3-rgb-validation-9c039094ab41-neutral.f32": "9fce9709e2a7774e19391c19937b776deaccf906a75ffcee903b264fc72cfbf5",
+    "negative-whites-validation/gk3-rgb-validation-9c039094ab41-standard.f32": "fae74da3400f18d8380d967bb6ca4661a5366df5abbabdaeb1609beff3efbfd5",
+    "negative-whites-validation/gk3-rgb-validation-9c039094ab41-target.f32": "4d172c5f54e46eeee63c68f7190ec9e7504007fc112635e8e0a55a95fd3b66f9",
+    "negative-whites-validation/gk3-surround-middle-fa5e8ed4a8fc-grading.f32": "1ae99dd309957809d4b38d634dba92cfa4584e3849014242cf4130d308aa0129",
+    "negative-whites-validation/gk3-surround-middle-fa5e8ed4a8fc-input.f32": "aa036d8f7664891ea666cc1747b3c299d6c22cf4f475d117bde75901b3b087dd",
+    "negative-whites-validation/gk3-surround-middle-fa5e8ed4a8fc-neutral.f32": "ddc610a42d26fcc61e50496d604201b37429f9dfc34d5eb2bf204c8577e921ef",
+    "negative-whites-validation/gk3-surround-middle-fa5e8ed4a8fc-standard.f32": "98963512e3ebedded6329c2cb1dfc43a50a14502cd274f82411d2f11acd1af4c",
+    "negative-whites-validation/gk3-surround-middle-fa5e8ed4a8fc-target.f32": "6944ad03fd316460c34cdb4ab5fa8fd13695ea3bef1d1eb46c61f517477cc50d",
+    "negative-whites-validation/gk3-surround-validation-39a737139710-grading.f32": "5e6a5d92e669b7b7c645bca325f99bf7c7bc581f2bbd9fe1e220507459d59805",
+    "negative-whites-validation/gk3-surround-validation-39a737139710-input.f32": "2f3ff4237a993b7e57800afbabaf0f25ce260e1d2f38f7f2603f3036683b4bb2",
+    "negative-whites-validation/gk3-surround-validation-39a737139710-neutral.f32": "d3e90bb348703981bd720beda2e2251c16aef4ab2eb741e94cc77b28663a6bb1",
+    "negative-whites-validation/gk3-surround-validation-39a737139710-standard.f32": "1877e3ed58ebbdba58562bfe82385a430787659db44059fbbaa9945b873f5285",
+    "negative-whites-validation/gk3-surround-validation-39a737139710-target.f32": "481d7d529640abf3bf1aabc7a3c1b016cbf617ee242f59e554420c1894c1cb73"
+  },
+  "originalPreValidationFreezeSHA256": "973dce63ce89be5ba513406f2dbb42cd45f0c951fcfb482fc5736116f7431cb3",
+  "reproducerSHA256": "9482a8a2b4bccfecf34e301b0dacc77a28e6d2b0cc2bb9e5d9a19c04aa5254a3",
+  "corpus": {
+    "studies/gk3-sdr/cases.json": "adb77eba0ecc20b8878e63eb7956b77f01bb7fd372e9c6da08f6a26fb87826f0",
+    "studies/gk3-sdr/references.json": "588440fd96cf65d10745d3611d7e0ace1f7ea90c5279d1d78e28f090ed9dbe09",
+    "studies/gk3-sdr/parent-pairs.json": "2f0131e3bfc3d98eb72b95ca2ddda6b66051a19f3a26b93b10d6ada7aade6101",
+    "studies/gk3-sdr/case-audit.json": "77e9836c2d3dc9497f3b43749fc041f0d77a1d9f66e4e23febe99a6641bf4f26"
+  },
+  "scope": "Research-only CPU formula evaluation; runtime, models and migration fixtures unchanged. Synthetic developed SDR only."
+}

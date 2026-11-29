@@ -18,7 +18,7 @@ For target coverage or a new acquisition, read `coverage-and-acquisition.md`. It
 
 ## Compare
 
-Materialize a study into a new directory using `scripts/references.py materialize`. Use Brightroom's existing A10 runner (the compatible revision is in README). Keep outputs outside this repository. Report absolute error and response relative to the matching neutral/parent separately, with the comparator's color space and units. Preserve unsuccessful experiments. New run directories avoid overwriting evidence.
+Materialize a study into a new directory using `scripts/references.py materialize`. Use this repository's `tools/LightroomComparison/A10/run.py` with `--grading-products` for installed calculations; README describes pinned Brightroom checkout resolution. Keep outputs outside this repository. Report absolute error and response relative to the matching neutral/parent separately, with the comparator's color space and units. Preserve unsuccessful experiments. New run directories avoid overwriting evidence.
 
 Geometry/crop cases can change dimensions; the existing SDR comparator rejects them. Nested mask XMP and other controls may be unsupported by the adapter. Classify unsupported cases explicitly rather than counting ignored parameters as successful reproductions. Grain needs statistical/frequency evaluation in addition to pixel errors.
 

@@ -1,5 +1,5 @@
 [tools]
-tuist = "4.205.0"
+tuist = "4.218.2"
 
 [tasks.generate]
 description = "Generate the XMP demo Xcode project"

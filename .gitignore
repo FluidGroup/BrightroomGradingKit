@@ -10,3 +10,9 @@ Package.resolved
 Demo/*.xcodeproj/
 Demo/*.xcworkspace/
 Demo/Derived/
+# What Tuist writes for tools/TuistHost, and into this package, which it uses by path.
+/tools/TuistHost/Derived/
+/tools/TuistHost/TuistHost.xcodeproj/
+/tools/TuistHost/TuistHost.xcworkspace/
+/BrightroomGradingKit.xcodeproj/
+/Derived/

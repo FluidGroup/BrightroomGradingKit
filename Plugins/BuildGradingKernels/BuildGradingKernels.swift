@@ -25,6 +25,8 @@ struct BuildGradingKernels: BuildToolPlugin {
         executable: URL(fileURLWithPath: "/usr/bin/xcrun"),
         arguments: [
           "--sdk", platform.sdk, "metal", "-target", platform.target,
+          // Tuist hosts compile the kernels with these flags too (runtime.md,
+          // "Tuist external packages"); change both together.
           "-fcikernel", "-fmetal-math-mode=fast", "-fmetal-math-fp32-functions=fast",
         ] + inputs.map(\.path) + ["-o", output.path],
         inputFiles: inputs + [header],

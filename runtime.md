@@ -52,8 +52,9 @@ changing model bytes. They total **16,984,622 bytes / 16.20 MiB**, plus compiled
 kernels. The additional Vibrance atlas occupies 3,442,267 bytes. [Provenance and hashes](calibration-provenance.md) distinguish migration
 parity from Lightroom fidelity.
 
-Only `Sources/BrightroomGradingKit` and plugin-generated metallibs belong to the
-runtime product. The example, comparison executable, frozen test output and
+Only `Sources/BrightroomGradingKit` and its compiled kernels (plugin-generated
+metallibs, or a Tuist host's `default.metallib`) belong to the runtime product.
+The example, comparison executable, frozen test output and
 `tools/LightroomComparison/`, `docs/calibration/` and the
 `assets/`, `studies/`, `acquisition/` research corpus are excluded. SwiftPM
 still fetches the repository: its 2.49 GiB research corpus is a download/storage
@@ -74,6 +75,70 @@ Exposure is version 3 (`gk3-sdr-positive-exposure-v1`) and includes its shoulder
 Vibrance uses version 1 (`gk3-sdr-vibrance-v1`), and the twelve migrated implementations retain version 2. The snapshot identity includes the final
 installed choices. Update identity whenever math, model bytes or settings
 change output.
+
+## Tuist external packages
+
+SwiftPM and native Xcode package integration need no settings: the
+`BuildGradingKernels` build-tool plugin compiles the kernels into
+`GradingKernels-<platform>.metallib`. Tuist's `Tuist/Package.swift` plus
+`.external(name:)` integration converts the package into Xcode targets and does
+not run build-tool plugins. Configure the targets in `PackageSettings` instead:
+
+```swift
+let packageSettings = PackageSettings(
+  productTypes: [
+    "BrightroomParametric": .framework,
+    "BrightroomGradingKit": .framework,
+  ],
+  targetSettings: [
+    // Brightroom's kernel target, as Brightroom's docs/color-adjustment-kernels.md describes.
+    "BrightroomColorAdjustmentKernels": .settings(base: [
+      "MTL_COMPILER_FLAGS": "$(inherited) -fcikernel -fmetal-math-mode=fast -fmetal-math-fp32-functions=fast",
+      "MTLLINKER_FLAGS": "$(inherited) -fcikernel",
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS": "$(inherited) BRIGHTROOM_COLOR_ADJUSTMENTS_DEFAULT_LIBRARY",
+    ]),
+    "BrightroomGradingKit": .settings(base: [
+      "MTL_COMPILER_FLAGS": "$(inherited) -fcikernel -fmetal-math-mode=fast -fmetal-math-fp32-functions=fast",
+      "MTLLINKER_FLAGS": "$(inherited) -fcikernel",
+      "SWIFT_ACTIVE_COMPILATION_CONDITIONS": "$(inherited) BRIGHTROOM_GRADINGKIT_DEFAULT_LIBRARY",
+    ]),
+  ]
+)
+```
+
+Xcode then compiles the same sources with the plugin's flags into the
+framework's `default.metallib`, and `BRIGHTROOM_GRADINGKIT_DEFAULT_LIBRARY`
+makes the loader read it. Keep these flags equal to the plugin's.
+
+Both targets that hold kernels must be dynamic frameworks. For a static target,
+Tuist moves the `.metal` sources into a generated resource bundle that receives
+none of the target's settings, so the kernels compile without `-fcikernel`.
+`BrightroomColorAdjustmentKernels` is not a product and takes
+`BrightroomParametric`'s product type.
+
+The condition, not the presence of a default library, selects it. A native
+build also has a `default.metallib`: SwiftPM's ordinary Metal pass compiles the
+sources without `-fcikernel`, and their `__METAL_CIKERNEL__` guards leave it
+empty. Missing settings fail closed. Without the condition, the loader throws
+`GradingImplementation.RenderingError.missingLibrary("GradingKernels-<platform>")`:
+Exposure rethrows it, and the other calculations throw Brightroom's
+`FeatureEvaluationError.kernelUnavailable` with it as the reason. Without the
+Metal flags, Core Image reports "Function does not exist in library data"
+because the library holds no kernels.
+
+The `tuist-external-package` CI job checks this with
+`scripts/test-tuist-host.py`. `tools/TuistHost` consumes the package through
+`.external(name:)` with the settings above, verbatim (the script compares
+them), and runs `GradingSetupIntegrationTests` on macOS and the iOS Simulator.
+Each build's default library must hold the plugin library's kernels, and on
+macOS every installed calculation must render exactly the pixels of a native
+build (`InstalledOutputTests`, which writes them only when
+`GRADINGKIT_OUTPUT_DIRECTORY` is set). Run it locally with mise.toml's Tuist:
+
+```sh
+mise exec -- \
+  python3 scripts/test-tuist-host.py 'platform=iOS Simulator,name=iPhone 17,OS=26.5'
+```
 
 ## Verification and replay
 

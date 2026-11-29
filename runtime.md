@@ -133,10 +133,10 @@ them), and runs `GradingSetupIntegrationTests` on macOS and the iOS Simulator.
 Each build's default library must hold the plugin library's kernels, and on
 macOS every installed calculation must render exactly the pixels of a native
 build (`InstalledOutputTests`, which writes them only when
-`GRADINGKIT_OUTPUT_DIRECTORY` is set). Run it locally with Tuist on `PATH`:
+`GRADINGKIT_OUTPUT_DIRECTORY` is set). Run it locally with mise.toml's Tuist:
 
 ```sh
-mise exec tuist@4.218.2 -- \
+mise exec -- \
   python3 scripts/test-tuist-host.py 'platform=iOS Simulator,name=iPhone 17,OS=26.5'
 ```
 

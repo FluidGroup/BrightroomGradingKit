@@ -35,11 +35,9 @@ jobs:
         with:
           xcode-version: '26.5'
       - uses: jdx/mise-action@v3
-        with:
-          install_args: tuist@4.218.2
       - name: Verify the kernels under Tuist's external-package integration
         run: >-
-          mise exec tuist@4.218.2 --
+          mise exec --
           python3 scripts/test-tuist-host.py
           'platform=iOS Simulator,name=iPhone 17 Pro,OS=26.5'
 

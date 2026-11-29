@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Check the kernels under Tuist's external-package integration (runtime.md,
-"Tuist external packages"). Needs `tuist` on PATH.
+"Tuist external packages"). Needs mise.toml's `tuist` on PATH.
 
 1. tools/TuistHost/Tuist/Package.swift holds runtime.md's settings verbatim.
 2. A native build writes what every installed calculation renders on macOS
@@ -10,7 +10,7 @@
 4. The default library of each Tuist build holds the plugin library's kernels.
 5. On macOS the Tuist build renders exactly the native build's pixels.
 
-Usage: python3 scripts/test-tuist-host.py '<iOS Simulator destination>'
+Usage: mise exec -- python3 scripts/test-tuist-host.py '<iOS Simulator destination>'
 Outputs and DerivedData go to .tmp/tuist-host.
 """
 import array

@@ -5,7 +5,7 @@ let project = Project(
   packages: [
     .remote(
       url: "https://github.com/FluidGroup/Brightroom",
-      requirement: .revision("88a734b3a24730fce6e1779c4970dc7a0b7395d0")
+      requirement: .revision("3e58abb088fd51efe96b9ad6d12b85ea8e985bfd")
     ),
     .local(path: ".."),
   ],

@@ -43,6 +43,8 @@ public struct GradingImplementation: Sendable {
     setup.replace(ExposureFeature.self, with: exposure)
     setup.replace(SaturationFeature.self, with: saturation)
     setup.replace(VibranceFeature.self, with: vibrance)
+    setup.replace(ParametricCurveFeature.self, with: parametricCurve)
+    setup.replace(ColorCalibrationFeature.self, with: colorCalibration)
     setup.replace(HighlightsFeature.self, with: highlights)
     setup.replace(ShadowsFeature.self, with: shadows)
     setup.replace(HighlightsShadowsFeature.self, with: highlightsShadows)
@@ -84,6 +86,23 @@ public struct GradingImplementation: Sendable {
   public var vibrance: AdjustmentRendering.Implementation<VibranceFeature> {
     Self.implementation("vibrance", version: "1", calibration: "gk3-sdr-vibrance-v1") { feature, image, _ in
       try ColorIntensityRecipe.apply(to: image, control: .vibrance, strength: feature.amount / 100)
+    }
+  }
+
+  /// Four overlapping tonal regions with independently movable splits.
+  public var parametricCurve: AdjustmentRendering.Implementation<ParametricCurveFeature> {
+    Self.implementation("parametric-curve", version: "1", calibration: "gk4-curves-primaries-curve-v1") {
+      feature, image, _ in
+      try ParametricCurveRecipe.apply(to: image, curve: feature)
+    }
+  }
+
+  /// Primary hue and saturation after RGB development. The SDR fit treats
+  /// Shadow Tint as neutral and makes no prediction for RAW development.
+  public var colorCalibration: AdjustmentRendering.Implementation<ColorCalibrationFeature> {
+    Self.implementation("color-calibration", version: "1", calibration: "gk4-curves-primaries-color-v1") {
+      feature, image, _ in
+      try ColorCalibrationRecipe.apply(to: image, calibration: feature)
     }
   }
 

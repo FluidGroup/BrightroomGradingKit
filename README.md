@@ -2,7 +2,14 @@
 
 Optional per-Feature calculations, calibration models and Lightroom research tools for Brightroom's host-owned setup; see [runtime design, usage and comparison results](runtime.md). The separate reference corpus contains synthetic charts, not photographic cases or RAW files. It does not claim Lightroom equivalence.
 
-[Positive Exposure calibration](docs/calibration/exposure.md) now reduces fixed
+[Parametric Curve and RGB Primary calibration](docs/calibration/curves-and-primaries.md)
+use 241 new Lightroom Classic 16.1 exports. On a separate SDR chart, all 55
+active validation settings reduced response error relative to standard
+Brightroom. Another 22 settings improved on the older 16.0 validation chart.
+Shadow Tint is tracked separately because the measured RGB response was
+negligible.
+
+[Positive Exposure calibration](docs/calibration/exposure.md) reduces fixed
 chart response MAE from 0.104380 to 0.026887 (calibration, 9 cases) and 0.054997
 to 0.029262 (historical validation, 2 cases), without changing negative EV or
 the relocated H/S models. These measurements do not establish an unseen
@@ -13,7 +20,7 @@ photographic, RAW or HDR holdout.
 ## Dataset
 
 - `assets/`: original TIFF, XMP and ICC bytes, deduplicated by SHA-256 filename.
-- `studies/`: 24 historical studies and 2 new captures, with cases, references, parent comparisons, audits and provenance.
+- `studies/` contains 24 historical studies and 3 registered captures, with cases, references, parent comparisons, audits and provenance.
 - `generators/`: the new synthetic chart suite plus four historical spatial/frequency chart generators, with source hashes. They support new acquisitions; byte-identical reproduction of every historical input has not been established.
 - `catalog.json`: asset inventory, study selection and excluded replay packs.
 - `.agents/skills/brightroom-grading-references/SKILL.md`: reusable curation and comparison workflow.
@@ -33,7 +40,12 @@ See [target coverage and acquisition plan](coverage-and-acquisition.md). The new
 
 ## New acquisition
 
-[Acquisition instructions](acquisition/README.md) describe the new 920-condition, 15-source SDR plan and the 8-condition smoke job. Charts, metadata embedding, the SDK plugin, export audits and portable registration are prepared. **Both captures are acquired, audited and registered** as `gk3-smoke` and `gk3-sdr`. The new captures contain 928 registrations (920 distinct conditions). The complete corpus has 1,387 registrations, 3,616 assets and 2,670,794,791 bytes (about 2.49 GiB); its largest asset is about 6.02 MiB. The original 459 registrations are unchanged. See `acquisition/validation.json` for preparation checks.
+[Acquisition instructions](acquisition/README.md) cover the 8-condition smoke job
+and the 920-condition, 15-source SDR plan (`gk3-smoke` and `gk3-sdr`), plus
+the 241-condition curve and primary study (`gk4-curves-primaries`).
+The complete corpus has 1,628 registrations, 4,323 assets and 2,691,189,095
+bytes (about 2.51 GiB). The largest asset is about 6.02 MiB. The original
+459 registrations are unchanged.
 
 `tools/compare.swift` and `scripts/compare-study.py` compare host-rendered candidates against frozen references without Lightroom. They currently require macOS/Xcode; no Linux renderer is claimed.
 

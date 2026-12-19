@@ -38,6 +38,8 @@ jobs:
           python3 -m unittest discover -s tools/LightroomComparison/A10 -p 'test_*.py'
           python3 -m unittest discover -s tests -p 'test_exposure_accuracy.py'
           python3 -m unittest discover -s tests -p 'test_tonal_formulas.py'
+          python3 -m unittest discover -s tests -p 'test_curve_primary_accuracy.py'
+          python3 -m unittest discover -s tests -p 'test_acquisition.py'
           python3 tools/LightroomComparison/A10/check_evidence_guards.py .tmp/evidence-guards
           test ! -e "$BRIGHTROOM_CHECKOUT/Tools/LightroomComparison"
       - name: Replay the original calibrated chart checks
@@ -57,6 +59,11 @@ jobs:
           swift run grading-compare "$PWD" "$GITHUB_WORKSPACE/.tmp/exposure-calibration.json" calibration exposure 0.75
           swift run grading-compare "$PWD" "$GITHUB_WORKSPACE/.tmp/exposure-validation.json" validation exposure 0.75
           python3 scripts/check-exposure-accuracy.py .tmp/exposure-calibration.json .tmp/exposure-validation.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Check curves and primaries against both Lightroom versions
+        run: |
+          swift build --product grading-compare
+          python3 scripts/check_curve_primary_accuracy.py .tmp/curve-primary \
+            --renderer .build/debug/grading-compare --report .tmp/curve-primary-summary.json >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -72,4 +79,6 @@ jobs:
             .tmp/evidence-guards/report.json
             .tmp/evidence-guards/**/process.log
             .tmp/exposure-*.json
+            .tmp/curve-primary/*.json
+            .tmp/curve-primary-summary.json
           include-hidden-files: true

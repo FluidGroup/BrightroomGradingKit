@@ -4,6 +4,16 @@ Scope requested 2026-11-15: Exposure, Contrast, Highlights, Shadows, Whites, Bla
 
 This is an inventory of the selected synthetic corpus, not a claim of matching Brightroom output. Values below are authored values in the retained manifests. Inspect resolved output settings/audits before using a case for fitting. A compound recipe is not evidence for each control independently. Historical validation cases must stay validation cases.
 
+## Follow-up measurements
+
+[The 16.1 study](docs/calibration/curves-and-primaries.md) adds 140
+parametric-curve and 42 calibration-panel measurements for model development,
+57 held-out measurements and two neutral controls. The validation chart
+includes non-default splits, six primary controls, three compound settings
+and two separate Shadow Tint diagnostics. The supported runtime calculations
+operate on developed SDR RGB. Camera-dependent Shadow Tint, photographic
+generalization, RAW and HDR still need separate evidence.
+
 ## Existing evidence
 
 | Target | Available selected evidence | Acquisition gap |

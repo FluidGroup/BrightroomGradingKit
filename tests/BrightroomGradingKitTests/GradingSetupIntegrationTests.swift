@@ -21,6 +21,14 @@ struct GradingSetupIntegrationTests {
       .init(testDescription: "Vibrance", feature: AnyImageEffect(VibranceFeature(amount: 65))) {
         $0.replace(VibranceFeature.self, with: $1.vibrance)
       },
+      .init(testDescription: "Parametric curve", feature: AnyImageEffect(
+        ParametricCurveFeature(shadows: 15, darks: -37, lights: 40, highlights: -20))) {
+        $0.replace(ParametricCurveFeature.self, with: $1.parametricCurve)
+      },
+      .init(testDescription: "Color calibration", feature: AnyImageEffect(
+        ColorCalibrationFeature(red: .init(hue: -32), green: .init(saturation: 15), blue: .init(hue: 23)))) {
+        $0.replace(ColorCalibrationFeature.self, with: $1.colorCalibration)
+      },
       .init(testDescription: "Saturation", feature: AnyImageEffect(SaturationFeature(value: 0.4))) {
         $0.replace(SaturationFeature.self, with: $1.saturation)
       },

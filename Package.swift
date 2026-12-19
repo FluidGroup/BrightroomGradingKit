@@ -12,7 +12,7 @@ let package = Package(
     .executable(name: "grading-compare", targets: ["GradingCompare"]),
   ],
   dependencies: [
-    .package(url: "https://github.com/FluidGroup/Brightroom", revision: "3e58abb088fd51efe96b9ad6d12b85ea8e985bfd"),
+    .package(url: "https://github.com/FluidGroup/Brightroom", revision: "1ed052a3f5d6ef540250cc1733a4c70f5fe174e4"),
   ],
   targets: [
     .target(

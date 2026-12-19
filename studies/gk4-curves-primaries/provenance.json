@@ -1,0 +1,2181 @@
+{
+  "acquisitionLogSHA256": "9be96ce775dceab052d3afebb4a3fcc81f8ed455266740e1f37c1f401aee8ec8",
+  "baselineSHA256": "b8663c76c46b5f0d9bda0dc1c9f6f9892ef565232aced15b234fd37fafb3496c",
+  "cameraRawVersion": "19.1",
+  "edition": "gk4-curves-primaries",
+  "exporterSHA256": "064d043a36f3d4c12869f77e2ce2ee20734b98583d34aa1cb4e07a04fbf72683",
+  "generatorSHA256": "3b174b13a3d89c6f4889251ce76fc3013ad91cbe4157e0e5bd4fb1132af89aa7",
+  "inputProof": {
+    "gk4-compact-fit-00f9ff78c1bf": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "39d319587dda49d04c715a39c55b2362aeb3583b6caaebe1f4b7654d89ce91a1",
+      "height": 64,
+      "id": "gk4-compact-fit-00f9ff78c1bf",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-02415b6ca6bc": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "95c2921ab6f58b5a73ac32c92828b417f329f5dcbd1bf7e1ccf39d8d119bd5c5",
+      "height": 64,
+      "id": "gk4-compact-fit-02415b6ca6bc",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-07aead4d7cfc": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "1c7f9d25594f0c8fb08002d89963fa6859a253ac5c8cc4c2e7ee700f51a20f0d",
+      "height": 64,
+      "id": "gk4-compact-fit-07aead4d7cfc",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-08baf2aba6ec": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "019d60cbccd57094f80976c18fef3d31cdda106950270c58337ea2daf4e7849d",
+      "height": 64,
+      "id": "gk4-compact-fit-08baf2aba6ec",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-0bdcd8a36b55": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "2765b33a738293ca30f550f9a449a9727e1946a1ee067aaf0ef1198f3470625c",
+      "height": 64,
+      "id": "gk4-compact-fit-0bdcd8a36b55",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-0c174a7a1f46": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "3bf6e61bfbb50eccaf0fdefc24dd5e9080388ef8accca907cd0ef939ab8bbe5f",
+      "height": 64,
+      "id": "gk4-compact-fit-0c174a7a1f46",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-10681f8c8156": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "1abd9c86563b046cad051fd943e99357e303825a7754bc581c9c8662fd702fd4",
+      "height": 64,
+      "id": "gk4-compact-fit-10681f8c8156",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-11f2434c6687": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "6ad4f5df2ee589ce7ad230552b5f73342c63dbf0cdbe999b2d49229e5ce893bc",
+      "height": 64,
+      "id": "gk4-compact-fit-11f2434c6687",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-133c9cf9cbda": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "27000b7115bcd1f1f5c99b2b224a0e537616146a0148272ffda4d757db72e707",
+      "height": 64,
+      "id": "gk4-compact-fit-133c9cf9cbda",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-138cf668626c": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "9bcd1a299dc35eed958167f4aaca83f4311b85127683fabdc15116c5e180a942",
+      "height": 64,
+      "id": "gk4-compact-fit-138cf668626c",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-153ffbd3dfe1": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "eee1c1aa92d20c5fb921b82bf31c5a9cae25ced25facf3651391c4b65223e35c",
+      "height": 64,
+      "id": "gk4-compact-fit-153ffbd3dfe1",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-15ebada8b703": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "65d983d6cab5f5f1598ed489cac9d27bea6806545aa5c1d8428d051042870de4",
+      "height": 64,
+      "id": "gk4-compact-fit-15ebada8b703",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-1957caf8c629": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "f580192d56a66d00ca5f33e736ffd9d950aa7ee25e0cfa9bc1475ce0667ef342",
+      "height": 64,
+      "id": "gk4-compact-fit-1957caf8c629",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-1b16d6c63686": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "69f33849b3a1854aa81bcd8f1a2503070cda05c14470ed6762f6b08722d27ee5",
+      "height": 64,
+      "id": "gk4-compact-fit-1b16d6c63686",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-1b3fd56e75d9": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "321ca72524846054ee46fe08a98f4e540e32cb496b69cd5386b80411c0d7bdfd",
+      "height": 64,
+      "id": "gk4-compact-fit-1b3fd56e75d9",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-1ba6a97de1f4": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "08c8d6da89377bc41ff84183ca48e3bac0fecc9167a9c0d4cdb5327cdcc4e607",
+      "height": 64,
+      "id": "gk4-compact-fit-1ba6a97de1f4",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-1d8ed21bcf0b": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "84038ff9e35d36ea927a1b0a21cac4d6a78893425163a272062e942b6216aba4",
+      "height": 64,
+      "id": "gk4-compact-fit-1d8ed21bcf0b",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-1ef1ba15bcba": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "03f84d2b1ec63e1742dcdd506afffab6c59d92482a2ac267db9e0eb5153980d3",
+      "height": 64,
+      "id": "gk4-compact-fit-1ef1ba15bcba",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-27b1c535c76b": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "c69d7ed1333dad9a1df4b621673d803bf25799e93adb05ec2bb4a5966478fe8c",
+      "height": 64,
+      "id": "gk4-compact-fit-27b1c535c76b",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-284b5cd4f5ab": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "b0b486d4e5e380a01483a2806291e54b08a087b800283e24280836030bc6bb40",
+      "height": 64,
+      "id": "gk4-compact-fit-284b5cd4f5ab",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-28adfc2226ba": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "0db90bc0cbee4db6745a05ccfc48bd6cfe79b0576417013b5e160531bdd21d98",
+      "height": 64,
+      "id": "gk4-compact-fit-28adfc2226ba",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-2aedc0fd2e9c": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "2ae0784ea86f8812dd6867896e521f98ce9213f095d4bbe9d44c4353cad806c6",
+      "height": 64,
+      "id": "gk4-compact-fit-2aedc0fd2e9c",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-2b3fc390df4b": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "8fc87be6778cc1856846f0378a40934226fcef5dec08376fa63da3580860c355",
+      "height": 64,
+      "id": "gk4-compact-fit-2b3fc390df4b",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-2ed499142105": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "8d693802a8d10c7516410674a46b0ec7512982fe6b1b290236d883d5e661174b",
+      "height": 64,
+      "id": "gk4-compact-fit-2ed499142105",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-302b15b95ae0": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "349f1998d058b251e03031994bffbaa8006a527e5aae51ea5d07c87792f0d767",
+      "height": 64,
+      "id": "gk4-compact-fit-302b15b95ae0",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-314354f2e649": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "6116a931b38cbfabd6dcf7d25ddf1da71559397952a1cd33a64bc650dd6c26be",
+      "height": 64,
+      "id": "gk4-compact-fit-314354f2e649",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-329a6a80c4ec": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "fd8cf09a948bb29fd1372dc4781e37027f88ed9e655cfc063d87194af814ee00",
+      "height": 64,
+      "id": "gk4-compact-fit-329a6a80c4ec",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-35e1761863a9": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "fae0e12482442540fd8c15dce99288cc959eaeafd237d90b5104f0a2844d716b",
+      "height": 64,
+      "id": "gk4-compact-fit-35e1761863a9",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-3608615f5e7a": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "8a357a9ac41a71176e966bf58233329d8da3f4c477282a3a9934c059b8c81617",
+      "height": 64,
+      "id": "gk4-compact-fit-3608615f5e7a",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-36989d308e99": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "09868854e3cf19c0ea2802faf8e6cdbda0a96247c4f4f6ac7493f9e79c202cda",
+      "height": 64,
+      "id": "gk4-compact-fit-36989d308e99",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-36cf1396b105": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "43a93fae92f44a96788367d94aa9c854ecb6e7fccb2ed5e467e1f51cd871f880",
+      "height": 64,
+      "id": "gk4-compact-fit-36cf1396b105",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-38ca334e7822": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "d517f989e18e41449a37ff5750cdec73a1d467a473db162cad6b15650a83cee9",
+      "height": 64,
+      "id": "gk4-compact-fit-38ca334e7822",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-395311164578": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "7ae2642a47ca4ef69d3959d3ac38498ca5ceccafd2274f02dbf1275b240048d3",
+      "height": 64,
+      "id": "gk4-compact-fit-395311164578",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-3a4640e41eb8": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "7e985fa5a837bbb43d321d4391ab38f2f5088ab67f5830c449d3c80aeadf98e3",
+      "height": 64,
+      "id": "gk4-compact-fit-3a4640e41eb8",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-3a4cdbdfd7c9": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "edd8a83d6ac4dae1ec9a2d41fd906866aade41803bf1ab01c54eedb76eb7cde8",
+      "height": 64,
+      "id": "gk4-compact-fit-3a4cdbdfd7c9",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-3dd3f6ef5b29": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "45c7f6b151006568f0010f348a460b77cd6917dee5348634acc42ef9652a3a6e",
+      "height": 64,
+      "id": "gk4-compact-fit-3dd3f6ef5b29",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-3e9a7050ba02": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "be72dcb938df0408874ac553c89593a02864f638c04ebf978092db6b33adf6ae",
+      "height": 64,
+      "id": "gk4-compact-fit-3e9a7050ba02",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-3ee94254d044": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "ca24deca361179cbf7486464bb508c9c82f2b481edf60df96bd1a92a0f7e5cd1",
+      "height": 64,
+      "id": "gk4-compact-fit-3ee94254d044",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-4183d8655f03": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "cf916b6d92298acd51728148a74108ef73c1aa415958b5de9a7b81e7e54ee648",
+      "height": 64,
+      "id": "gk4-compact-fit-4183d8655f03",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-41cc5e2d799a": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "813018425d3ffd3b9c6c8337cb24c7f400368b44216bb0d9475bd5b3164a950e",
+      "height": 64,
+      "id": "gk4-compact-fit-41cc5e2d799a",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-43cb96f959fb": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "74585010fb22dbf0c4d9f6b17011662291370e978396b30becbbfca1599343ac",
+      "height": 64,
+      "id": "gk4-compact-fit-43cb96f959fb",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-446ee52b0029": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "56fdab427146c2f57904f11019b980602c04996b5418f6119bae877f9bbc2c61",
+      "height": 64,
+      "id": "gk4-compact-fit-446ee52b0029",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-457457e21e0a": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "331a8747d297a6ddcb15cdfb5f692c3a1dfd4a26d6fe2861304df7ea8a2889da",
+      "height": 64,
+      "id": "gk4-compact-fit-457457e21e0a",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-4609f4f168ec": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "a4796a0e1d2ed7c9ba84d277eedde52a8b996b800d056f266156903f42be2035",
+      "height": 64,
+      "id": "gk4-compact-fit-4609f4f168ec",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-46169d155ecd": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "a795a3c4b80bea6468dd80f0eb08a7161bdf73fd93d556677429fca1fccbba79",
+      "height": 64,
+      "id": "gk4-compact-fit-46169d155ecd",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-4684c84a83e9": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "6a4747c789db1afe9fc60bb83d0c73868eed7981493581660f88c64b89b8056f",
+      "height": 64,
+      "id": "gk4-compact-fit-4684c84a83e9",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-48084176af0b": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "933317238234795bacb501820d15241c0282ca14774c2342d0e820b012256d95",
+      "height": 64,
+      "id": "gk4-compact-fit-48084176af0b",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-48ae92821ae6": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "dbc067a134e77c4219220e80f07d2a9d0e2c4e71d395546b6ed425600bebfdfb",
+      "height": 64,
+      "id": "gk4-compact-fit-48ae92821ae6",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-48bf5cbf836a": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "dd1307616e6cba87252c94f609afc6393d02707076fbe573aecd4c2e0164b016",
+      "height": 64,
+      "id": "gk4-compact-fit-48bf5cbf836a",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-495c00af07a5": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "6cb5aa79824d4a076035164dc7c964fdc0c9143fa683c33d70287f86e46a8336",
+      "height": 64,
+      "id": "gk4-compact-fit-495c00af07a5",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-49e7845e2a02": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "41327661a7ca0e6b5604b1335b007b77c73fbacf591ed237d009981a5d275d2d",
+      "height": 64,
+      "id": "gk4-compact-fit-49e7845e2a02",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-49e908f3beb1": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "5e60635d2263bd88f685384b481d5f6633465671f65f46fc8710fded1f9bc028",
+      "height": 64,
+      "id": "gk4-compact-fit-49e908f3beb1",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-4a5c8aa65974": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "bb82126c4b4333dc24fdbf357a5ca3e2127dee58d163a1245e79f5023c9a184c",
+      "height": 64,
+      "id": "gk4-compact-fit-4a5c8aa65974",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-4dbd16f61b72": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "96f1f6137da3fe4f8f76eb9161f5ad71af63204d14dd16027b51f996d132192d",
+      "height": 64,
+      "id": "gk4-compact-fit-4dbd16f61b72",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-52ea3c5da4ae": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "eec76a4d1977ca06a1bd3c1f04bc579a7a5641d61b9266f3f64d1c3c9d27975f",
+      "height": 64,
+      "id": "gk4-compact-fit-52ea3c5da4ae",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-53bbbd2b1c26": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "7a24b04ff248f81b8e3e08269e3b011e4c9cca81253450c6a24408c3b4060189",
+      "height": 64,
+      "id": "gk4-compact-fit-53bbbd2b1c26",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-53e2e0759f1f": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "7c3a3175e69e27102da1fb0a2055ff579561f28dd19fd474ddc04fadc5858f59",
+      "height": 64,
+      "id": "gk4-compact-fit-53e2e0759f1f",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-5506df1ccbcf": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "e69644f631613ee18c1963058cac4bfac8a21e26d863dcc261b90997b8fdea7c",
+      "height": 64,
+      "id": "gk4-compact-fit-5506df1ccbcf",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-55fb51542ce9": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "4569101931c9340828adedd8406acb501c79eb6e710a149233945daeef284a36",
+      "height": 64,
+      "id": "gk4-compact-fit-55fb51542ce9",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-571e8221ca0c": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "06adcc45831f98f19d50d7a2b5f936c452b01c4058a5b584e4e2ed911eb9a3bf",
+      "height": 64,
+      "id": "gk4-compact-fit-571e8221ca0c",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-57f61e1a743c": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "9b90fd9e5e5318444bdecde3971ad2a59db9941b4208590d2012417aec88719c",
+      "height": 64,
+      "id": "gk4-compact-fit-57f61e1a743c",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-59f1781113a9": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "221f650be9ae9fb7140a29480e99477b982e0944b00d2172451fcf6594f7c384",
+      "height": 64,
+      "id": "gk4-compact-fit-59f1781113a9",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-5a21d606f82a": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "ed2ffc2d72b27bea299f36b171541f8d7338c17b5d4f64784d6efebd470870eb",
+      "height": 64,
+      "id": "gk4-compact-fit-5a21d606f82a",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-5bc6e705306b": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "6157195e7a41f07575ffa9d75a464e1f4a1db3bb65f2e30f301291b6a86d06f4",
+      "height": 64,
+      "id": "gk4-compact-fit-5bc6e705306b",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-5c875ad245c4": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "c76e5d147c3c0307c3b2742ebeb71d3aa024fef86f871f8a9758f8392ea040b5",
+      "height": 64,
+      "id": "gk4-compact-fit-5c875ad245c4",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-5ee655cd3938": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "6aaf07589295c790c301d2040a7808028b02a9adf00366c087462af376e5dcd2",
+      "height": 64,
+      "id": "gk4-compact-fit-5ee655cd3938",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-5ffd62e33633": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "df55487da1806ff894b37469358f9b92878c57679d724c21da6269aa1affb7b8",
+      "height": 64,
+      "id": "gk4-compact-fit-5ffd62e33633",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-63237c310c0a": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "10b3c6901fd952c318b6a9c129e9328fcbd01848963092b0ea6ed3b97c809dde",
+      "height": 64,
+      "id": "gk4-compact-fit-63237c310c0a",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-63eaea2dcdb0": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "79ee14256a7a9da59f14c1a83819e0c97bd1a00e9de75046acea8033aa1df0ee",
+      "height": 64,
+      "id": "gk4-compact-fit-63eaea2dcdb0",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-645857e9081b": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "5387724bc3b03979b77802e1596e910c3da2b66ce137a3a4c3ae544c42b8fcfc",
+      "height": 64,
+      "id": "gk4-compact-fit-645857e9081b",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-6c97fbf82a30": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "7504b7d6a9fa5593a185300d4cfd4f7230fe89974dc1e24e698893e46d3bc09e",
+      "height": 64,
+      "id": "gk4-compact-fit-6c97fbf82a30",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-6e631d8f9a0f": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "48ea31e925b20c6eae43242cc72955cb52429c29bb2795334bc9b2174cfcab90",
+      "height": 64,
+      "id": "gk4-compact-fit-6e631d8f9a0f",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-6ffa1be5ba05": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "12697f4eed99fef6f95cbffc2d973d6f51ae7c7db062000c7f638e5cb34ae9f5",
+      "height": 64,
+      "id": "gk4-compact-fit-6ffa1be5ba05",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-70d779a5a1c4": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "26b08011a7d0ff80719cabe8e026e37d3e33b74719f8fc2cca723a64a185220b",
+      "height": 64,
+      "id": "gk4-compact-fit-70d779a5a1c4",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-73cd35bba87c": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "036694a81718c3995d1a24cecd1c1a4eb48dfe4daaf4090d01c0a7e5fbb6794f",
+      "height": 64,
+      "id": "gk4-compact-fit-73cd35bba87c",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-742d6b1a9eba": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "5ad48015267dd99a2702445112fe7ec253e77e4ba3e61ff93b5db877f125c06a",
+      "height": 64,
+      "id": "gk4-compact-fit-742d6b1a9eba",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-747597e72148": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "0a51d5371c0d42b1a23a8e10eefd582d6f9ff67f1c25bba2976ab900440d55eb",
+      "height": 64,
+      "id": "gk4-compact-fit-747597e72148",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-74f6d4565347": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "f725afcbca0a6065e462a32e19b457ca4781d5fa681f647a64489d4785cf25df",
+      "height": 64,
+      "id": "gk4-compact-fit-74f6d4565347",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-750f2b4c676b": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "0608520fe77773d0adedb0d29877853077cea4c620118783eeb7ae1827560103",
+      "height": 64,
+      "id": "gk4-compact-fit-750f2b4c676b",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-757f9061ea38": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "8927468576d1e9284586f159e2a92a9e496f82556bc01b7a6d349c192915b36f",
+      "height": 64,
+      "id": "gk4-compact-fit-757f9061ea38",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-789ac3c06dab": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "9a7dab7dbf199b0f9d6e9adc0dddaeb2df04d886bd4d0759015730723d6a1999",
+      "height": 64,
+      "id": "gk4-compact-fit-789ac3c06dab",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-79dc41573961": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "3a5f3df300f56d6c0590750084e0e3257eb4e8bae45d6da8b142ff0c0946c188",
+      "height": 64,
+      "id": "gk4-compact-fit-79dc41573961",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-79f869997593": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "4699fe4dd03035b464192d221af666fcd1488bc852b2617bc2676d6b3e1cabca",
+      "height": 64,
+      "id": "gk4-compact-fit-79f869997593",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-7a515d242759": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "9abc5f13a8958cafc9854b167b9f72d3b584cd3aa2ae9fad0bd967d3c56f875e",
+      "height": 64,
+      "id": "gk4-compact-fit-7a515d242759",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-7b4437e439a7": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "8ba10db79c0f112d5dac5d6b673dfba9209783a297c976ed052bce53ef8074b0",
+      "height": 64,
+      "id": "gk4-compact-fit-7b4437e439a7",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-7c879c558833": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "b9e62eccae95e8acae1d81845a382df4b665032216b0ee0001b00792cd36799b",
+      "height": 64,
+      "id": "gk4-compact-fit-7c879c558833",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-7fc716582789": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "43a45a6c28803695e35af8ccf49d4cf0ca32e784c660e81403fbb869e7e8ecda",
+      "height": 64,
+      "id": "gk4-compact-fit-7fc716582789",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-8054061274af": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "51abef1f31e40e07a9445e455036c9bdd0af719c5f4d0323d491f600c913ebb2",
+      "height": 64,
+      "id": "gk4-compact-fit-8054061274af",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-808117fe73d6": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "07a63a5f447aa046895fb4844d210ed7f48e78ab39e381688563525da929a3b7",
+      "height": 64,
+      "id": "gk4-compact-fit-808117fe73d6",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-80cb6fcd6bc1": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "893adf6fa67006f78534a1da984932be8ee5c17f9b2395962432eb19c8e05563",
+      "height": 64,
+      "id": "gk4-compact-fit-80cb6fcd6bc1",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-82066bcd6c22": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "c92e892fff5e0e3758c5e4644fdebed93fe7ee0e65a34f98f7f9c6ebbb27bd3a",
+      "height": 64,
+      "id": "gk4-compact-fit-82066bcd6c22",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-821c4d3ebed2": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "1dd21af48f3560a7f9226d1d93fe50bacb98dff005d7ba22116721b9c4c0c976",
+      "height": 64,
+      "id": "gk4-compact-fit-821c4d3ebed2",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-83036d1fa22f": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "2d3b15569938f8a404d1fe69a462029a699f272915ad079465baa70dd2c38ef6",
+      "height": 64,
+      "id": "gk4-compact-fit-83036d1fa22f",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-84a1420dab41": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "b9cb08fbe8b1dc37585008075274759694a68044839902a3101b236a2d143f56",
+      "height": 64,
+      "id": "gk4-compact-fit-84a1420dab41",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-84f63414d560": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "37aa14dee450d7ce760437b4991e917f0f3dd588920bb45472d2f23b2f727047",
+      "height": 64,
+      "id": "gk4-compact-fit-84f63414d560",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-855494a70146": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "3497390579c9c96cfe3518c4fdeecbc8c372df513063f624fc851b40d119774d",
+      "height": 64,
+      "id": "gk4-compact-fit-855494a70146",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-8642b1cd9d91": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "a430bb37bafb9ce40723bbfee8bfdf684eec907b7bd7ed451142225e04bcf231",
+      "height": 64,
+      "id": "gk4-compact-fit-8642b1cd9d91",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-865319c3b662": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "1332c627a2437afddd5a50a76ca25e4151f26d5adaa8967d165668916604d575",
+      "height": 64,
+      "id": "gk4-compact-fit-865319c3b662",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-87be4fff8351": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "5d1a8ea004123cd6b4711aec42414a9838f25c7471b0b9251d452b4aba0217bf",
+      "height": 64,
+      "id": "gk4-compact-fit-87be4fff8351",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-8843981add8f": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "d182a8f212f1a5be186917fcb721f8d12851fcb1109c725373b937c37300fd46",
+      "height": 64,
+      "id": "gk4-compact-fit-8843981add8f",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-88a7a7c04962": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "ad528ec5d9d0cfc7e933abb5f180336e4d524ebcb12defd92b3ce363ef7841ec",
+      "height": 64,
+      "id": "gk4-compact-fit-88a7a7c04962",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-88d7f685cd5b": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "cd3df5ab594c812119c27231b5ceab0a2fdc8f43ee8aee4f65820d4b12a0f806",
+      "height": 64,
+      "id": "gk4-compact-fit-88d7f685cd5b",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-8905b17a72e7": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "5ab793d09eab99c95389c4477b47440e5355f90d309707228c253040fbac5229",
+      "height": 64,
+      "id": "gk4-compact-fit-8905b17a72e7",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-8ac655edd2dc": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "2e777ff8685563fd9d73fe5f03886f253159eda719d7702980ec3ee83b0cf94d",
+      "height": 64,
+      "id": "gk4-compact-fit-8ac655edd2dc",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-8ea56ec110c6": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "b8d9b112f28aba4ece2796dae34acc18feaab72b55e302f70adf5b63f7ce3354",
+      "height": 64,
+      "id": "gk4-compact-fit-8ea56ec110c6",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-8eeeb18a2ffb": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "78ff6b3d55cf112520b92d2db9e2271e0ed475cd479471025648fb176e27b0d7",
+      "height": 64,
+      "id": "gk4-compact-fit-8eeeb18a2ffb",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-91e8495ec6c4": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "79668b0545ae0520fe1529d79924c2d88aefe414062d10ee06d4470506b70086",
+      "height": 64,
+      "id": "gk4-compact-fit-91e8495ec6c4",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-91f82daf7f88": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "75a925f10da310ad4284d1386cab9a74c84600d33e0e7aa8d2129c5be5d31f68",
+      "height": 64,
+      "id": "gk4-compact-fit-91f82daf7f88",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-94442c4e7af7": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "92631261f24ec124e92f27e84fefb1d0eed9a85df507fe3f75f42224edd2519a",
+      "height": 64,
+      "id": "gk4-compact-fit-94442c4e7af7",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-975b97581c19": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "6893b8bafecdbe18c53ca0a25f46e8f0afc2682ddaf5ed9cbfb8dbf7fc414eba",
+      "height": 64,
+      "id": "gk4-compact-fit-975b97581c19",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-97c1b9c13c26": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "e937a5449c76ee7df0d67d319c3a0e099f1b7a649f0b65c69e144662dd65aa6e",
+      "height": 64,
+      "id": "gk4-compact-fit-97c1b9c13c26",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-9887878111bc": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "72f18a810ab46a8ac915b4055e1367c206e710481f8b364aef36801f5f23f327",
+      "height": 64,
+      "id": "gk4-compact-fit-9887878111bc",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-9c5b593e1985": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "d3aea48284b0d56d1bf0eb465557ed9d33471af2aee42e12d29fee2d461a2e36",
+      "height": 64,
+      "id": "gk4-compact-fit-9c5b593e1985",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-a0e6478e1fa8": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "65698d68a145ad5a5421aead7f8254e1e400f4fb6b146c53b8efbd00e35307b9",
+      "height": 64,
+      "id": "gk4-compact-fit-a0e6478e1fa8",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-a3fd40a927e2": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "8389c53c3d952dba4d76eaeb312047c1c9250b7d64c0bda20c5a8ff13d61b774",
+      "height": 64,
+      "id": "gk4-compact-fit-a3fd40a927e2",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-a5dba08d731e": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "c25a8faa731a072e677a4dd49dfc22050bf6acded8a54ffb7e114c0ea29c7ce7",
+      "height": 64,
+      "id": "gk4-compact-fit-a5dba08d731e",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-a7985501c4cd": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "cb629a5d70a58f1cb7b0ed0e6dede88a60c5491255411c29e5c54c373ce5306e",
+      "height": 64,
+      "id": "gk4-compact-fit-a7985501c4cd",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-a811bc1d7eab": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "c2d3b3ceb8512111448bc019af06905253052c6f8c6300801e251e82a812ed20",
+      "height": 64,
+      "id": "gk4-compact-fit-a811bc1d7eab",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-ade8a2791553": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "1fbb1bdc9ebbabaeebc6b31ae538cb4e9d6a10644284291dcdbe38378421b0f1",
+      "height": 64,
+      "id": "gk4-compact-fit-ade8a2791553",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-ae0a525447c3": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "40c9706dc4282a7deee46597012b319ff3c725f759e6a9fac841cd20e3de5c08",
+      "height": 64,
+      "id": "gk4-compact-fit-ae0a525447c3",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-af8dfb047cbf": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "3b44bd8844ac569638331208eb9090516aa0acb464eaa9069ee8a2d0ac85246a",
+      "height": 64,
+      "id": "gk4-compact-fit-af8dfb047cbf",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-b056db8162a7": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "7e554b73b5e7c8d5ee2ff9cbdf02be17e7b719b557724cc8ced42da3a03fa73f",
+      "height": 64,
+      "id": "gk4-compact-fit-b056db8162a7",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-b0b3f7f74bfc": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "e4125c2fe4c89f9a0c7d7bf431e6100df4d3eed1f84a8f033dc17a136d681380",
+      "height": 64,
+      "id": "gk4-compact-fit-b0b3f7f74bfc",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-b14d6dab4fa7": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "764f28b8f3dd89eee215de722b10a742d6795f4cecb67f61932fe6647529166a",
+      "height": 64,
+      "id": "gk4-compact-fit-b14d6dab4fa7",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-b14f38342b71": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "47075a49cab1a347edd9149e80b2c91f148979019b7ea03c4f20d7285cb66662",
+      "height": 64,
+      "id": "gk4-compact-fit-b14f38342b71",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-b15eb22a01f8": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "8320941e216064f332dca17dea720d2e43dc5d70450b8fa6667cff50856ec725",
+      "height": 64,
+      "id": "gk4-compact-fit-b15eb22a01f8",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-b4c261b51363": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "1d454332d6a2bd120a205dbddd071416149bbdb62d99a7e9e7d57e751479cbd3",
+      "height": 64,
+      "id": "gk4-compact-fit-b4c261b51363",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-b621fd49b6df": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "585a709d4bbd481b1819a865a7ccfb928a631f724d53178b2e6aa3e621df8d96",
+      "height": 64,
+      "id": "gk4-compact-fit-b621fd49b6df",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-b90bfbb26d88": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "5ee94eb55738e860eeea448a99a17eee89f4464bc3836ccde0c68859765e466c",
+      "height": 64,
+      "id": "gk4-compact-fit-b90bfbb26d88",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-bca77e27d798": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "a8ad98c97078b0b04ec76a7fb26140a8b46c16dfe3ca79e271fb1e72392923a1",
+      "height": 64,
+      "id": "gk4-compact-fit-bca77e27d798",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-bd56bcb3174b": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "55eb2f387f7269dba3f883810cc00a63e621fbeb52ec995c65a0e10f1074fbba",
+      "height": 64,
+      "id": "gk4-compact-fit-bd56bcb3174b",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-bf1e3660ec70": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "f108f37cb1b8dd4c8b5d71a50c84bfcdd7038da48a7aa5df043359738d0f2364",
+      "height": 64,
+      "id": "gk4-compact-fit-bf1e3660ec70",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-c0bd7ab0bac5": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "c012a6ee8f794c59e8824a5572d2423523e47eb10df9ccc4addf7ea4669f6404",
+      "height": 64,
+      "id": "gk4-compact-fit-c0bd7ab0bac5",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-c27386cc5c46": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "4156c1e35b69bcf7766bb8fe9665b9de151164b79eb921cbe1e41cc32aaaf52e",
+      "height": 64,
+      "id": "gk4-compact-fit-c27386cc5c46",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-c60a6fb05ee8": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "68f6bdcf039aff275edd2f1c52629373c6e1a0357bd238f919b279b54b8f021e",
+      "height": 64,
+      "id": "gk4-compact-fit-c60a6fb05ee8",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-c696322986f5": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "007ad716d02ffa52993843ccc090281e932228dd604b890c076a403b669b9e3f",
+      "height": 64,
+      "id": "gk4-compact-fit-c696322986f5",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-c6a5a0c74bad": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "013981102144ea7cb7e73d40da543fa3bd858fa4cc641064baf22c500057ae8f",
+      "height": 64,
+      "id": "gk4-compact-fit-c6a5a0c74bad",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-c7df72833276": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "c5bc220f479cdb4a218532756c89648660202139facac2b079ae06ed72bfe225",
+      "height": 64,
+      "id": "gk4-compact-fit-c7df72833276",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-c86062cbcf7c": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "db60586984a4c2a37174561120a08398d7f4f1b0edde41f9d25edd662e4d0a6c",
+      "height": 64,
+      "id": "gk4-compact-fit-c86062cbcf7c",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-c94952e69734": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "228b77fd428024abd03a9bf4ff933885b2aaee43bf315515ec37156c214067c0",
+      "height": 64,
+      "id": "gk4-compact-fit-c94952e69734",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-cfc6e1679994": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "94ab4de3f9493aa721e88e9ab1794ac89310629d91bcd1ebbfa4cc99a8e917df",
+      "height": 64,
+      "id": "gk4-compact-fit-cfc6e1679994",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-d0432e6fcac4": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "1fdf5fc670aa80f946a445eeb976fd622327ce81d1cdb2397c0ab24dfc4e87b6",
+      "height": 64,
+      "id": "gk4-compact-fit-d0432e6fcac4",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-d0941306498c": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "41d942164be44d02ffbcd08742b8a64a366e55085ac7a422828bd0f06503fd65",
+      "height": 64,
+      "id": "gk4-compact-fit-d0941306498c",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-d278483f9a94": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "fec817cab5f281868207eda90881292818a856176cee0a6a45a69af72b658df5",
+      "height": 64,
+      "id": "gk4-compact-fit-d278483f9a94",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-d2e60d3c15c0": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "bc6171f99c6e917178fad8f18a629c0f80e1d705f22e1b5522e3428b6e582a6a",
+      "height": 64,
+      "id": "gk4-compact-fit-d2e60d3c15c0",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-d46052caf526": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "78989b7f8431be4f9489f65cff13c27335656572eda16458e5872efba25e6b11",
+      "height": 64,
+      "id": "gk4-compact-fit-d46052caf526",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-d786fa0047fb": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "2a481954635416d20b8767febab9cf1fe02b16103ee65305bad20cfc1a54dacf",
+      "height": 64,
+      "id": "gk4-compact-fit-d786fa0047fb",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-d92b667ee28c": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "b495188950232e002535eb91c9aad7d82bbfa057c605eebd546e9f114a99dcb0",
+      "height": 64,
+      "id": "gk4-compact-fit-d92b667ee28c",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-d948f78e272b": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "66b13bced3baf284dc16c9ecfcf3d92d69a4daed46a4f25c9ede8d55295e1575",
+      "height": 64,
+      "id": "gk4-compact-fit-d948f78e272b",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-da17d340a48c": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "719b37b19cf5267680ab0ad0e6eba4336a3a1d5b02bb8a171855e636a3f305b0",
+      "height": 64,
+      "id": "gk4-compact-fit-da17d340a48c",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-dcae1a161318": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "c29d22967ac3d07ac9cdf4bae8dedb502c5881ccfbb0e7f65182156381a7b19f",
+      "height": 64,
+      "id": "gk4-compact-fit-dcae1a161318",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-dde5ac9ef564": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "081c99177f231b8a9f59117dfde20e937c7ac61e5b52f497268a1624e5735a90",
+      "height": 64,
+      "id": "gk4-compact-fit-dde5ac9ef564",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-de0d152d44bb": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "831658299d60b68cf023c51f75fb69497f5becbf35dff9e9ac090cebb2473ac5",
+      "height": 64,
+      "id": "gk4-compact-fit-de0d152d44bb",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-de9e87f75b9f": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "466401bb06d31b61c995c86be3b5df71970ccd2d171c5434767d3d629f8105cd",
+      "height": 64,
+      "id": "gk4-compact-fit-de9e87f75b9f",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-df5264ccbddc": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "47a40a31e662c8bb764b328b81f9ea1dffff43256afbfacc2632a306ea52140b",
+      "height": 64,
+      "id": "gk4-compact-fit-df5264ccbddc",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-e15380994e56": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "d74f1ba317a0a94bd10615f702578faaea0720d9a740f64f94d3523947d9e4a9",
+      "height": 64,
+      "id": "gk4-compact-fit-e15380994e56",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-e489b24247db": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "cd925f1c1fa42d3011cad12588197068e68b462fe1755c920d19c056ab96bcc5",
+      "height": 64,
+      "id": "gk4-compact-fit-e489b24247db",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-e55b2fc5c7c9": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "069c50560fb8cb6437d5fcb9a3a95ec2236da63c2a6b8afde96bfee3c5fb4595",
+      "height": 64,
+      "id": "gk4-compact-fit-e55b2fc5c7c9",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-e6acf11b2e6a": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "4a773b125b5c5ff299cf3a075796fae95a4c350bd9307ce6b71e6b8a4502609c",
+      "height": 64,
+      "id": "gk4-compact-fit-e6acf11b2e6a",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-e81fdb9cf7c2": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "c68eb680c6d522c33ab1f59564ef2b29b17b2cf3f498d1ba39e004535f317efa",
+      "height": 64,
+      "id": "gk4-compact-fit-e81fdb9cf7c2",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-e8641366b1af": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "33040a7f6b9aec296097749d58bc899a3742511364af6e1f4cdff0bed67149e8",
+      "height": 64,
+      "id": "gk4-compact-fit-e8641366b1af",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-e8ad7808f486": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "9b5a66222c7f375f86bbbc04a28c112e4fac0c8291e7e131ba13b829299bd381",
+      "height": 64,
+      "id": "gk4-compact-fit-e8ad7808f486",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-e8ef9ff31192": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "007495831eb8100db835c9e4a2a8d764783a36b1ed0c1074980c110322012d0e",
+      "height": 64,
+      "id": "gk4-compact-fit-e8ef9ff31192",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-ea7c7401a72a": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "15620669694a9ee79eecbf2c52cdb2ca1843e8e2cde22be584d3120b1379a363",
+      "height": 64,
+      "id": "gk4-compact-fit-ea7c7401a72a",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-eb7bd3dd231b": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "a552f36f321ba2c63e1975be841406ebb877ded8de266c994270d9b9f838a778",
+      "height": 64,
+      "id": "gk4-compact-fit-eb7bd3dd231b",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-eba6a2cc431b": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "25a3d01079df5820aa95566acbcceb6649b3ae11dbd4cfb5d52bfea8fa971f85",
+      "height": 64,
+      "id": "gk4-compact-fit-eba6a2cc431b",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-ebc1bca86d17": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "1daf917c41619b3d92aea1aa5470c05e04633b18a85f4c7db3d22684131c5692",
+      "height": 64,
+      "id": "gk4-compact-fit-ebc1bca86d17",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-ec29f1533e54": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "597eb4eec411fadd63bb1cc3b355266339c6856141b4f181a1a49ced459a9023",
+      "height": 64,
+      "id": "gk4-compact-fit-ec29f1533e54",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-ef3a909c74b4": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "134aad0b8d9c93770996e496209b53a1193b6d50da82d6f313dc8baf3ade0a88",
+      "height": 64,
+      "id": "gk4-compact-fit-ef3a909c74b4",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-f0674d831516": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "36221b2640271d18e2c81254f7b9416397eefb11b36c6bc2d77e3ee40f0b5f57",
+      "height": 64,
+      "id": "gk4-compact-fit-f0674d831516",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-f0d4e58bbd30": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "30ec843686715596a0d2b2bdfb2a529242924457fd24280b6ae67f763b1deccb",
+      "height": 64,
+      "id": "gk4-compact-fit-f0d4e58bbd30",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-f1ed51203a4e": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "2e570d45acb7065c6e30323178de319b5c3d27af55e340c1f37e0fb2ea32b753",
+      "height": 64,
+      "id": "gk4-compact-fit-f1ed51203a4e",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-f212fb2ac403": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "10dd2cf01af836b31a87700f5b209066e767d5f7b37c6b11b775524891a5a7f3",
+      "height": 64,
+      "id": "gk4-compact-fit-f212fb2ac403",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-f434f11cd277": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "ce4ace59b1ad3cef77a0fa26f439bed6566144f5f6ad4c53995071be19902ea9",
+      "height": 64,
+      "id": "gk4-compact-fit-f434f11cd277",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-f4d70636c662": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "62b7108ab2d5a1e5e913cfde88057e08e9d88b88035a01e7c20ca09726cc231a",
+      "height": 64,
+      "id": "gk4-compact-fit-f4d70636c662",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-f56c31acb1e8": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "2063d53ed7d2d34ed4097a687b19f7a73dc1b10990e0f81bf225ad091751bf57",
+      "height": 64,
+      "id": "gk4-compact-fit-f56c31acb1e8",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-f6e5dbff4d21": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "94b98f6248b4405e1e891f9ecd07c25ed02efa1292bbb87ccecbf5bd6b377d81",
+      "height": 64,
+      "id": "gk4-compact-fit-f6e5dbff4d21",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-fadfc0ec2029": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "2b5cb139ed4e3b786b9640334d935f5c92b477a96f0de4fa729a2dd205a52c6c",
+      "height": 64,
+      "id": "gk4-compact-fit-fadfc0ec2029",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-fae698f0f62b": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "978d922b113fea35fc89b7fcd7141cf0f46081a60fc8d06442f9e0e9d0a14c8d",
+      "height": 64,
+      "id": "gk4-compact-fit-fae698f0f62b",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-fc6f8d2e6f6a": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "7e7f38277fb4298de5ea921ac33f76a67925e6143df2dac1f8e18d35f603d1dd",
+      "height": 64,
+      "id": "gk4-compact-fit-fc6f8d2e6f6a",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-fdc35f7b687f": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "a1b608edfab66dc0e48486d639b72d7d59e3fdc0727b9a58c179a64d245f89ad",
+      "height": 64,
+      "id": "gk4-compact-fit-fdc35f7b687f",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-fe7a5cc3c84c": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "9d3be4b580fb4d489118cb1c97aa2151a37a58a308c95d2bb9c59d818f1c6e83",
+      "height": 64,
+      "id": "gk4-compact-fit-fe7a5cc3c84c",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-fit-ff5277de320e": {
+      "bits": 16,
+      "decodedPixelSHA256": "116825f069c5dbea94c4dc93d5dadce3ded14cde7cc63714263db857b0bf8e9a",
+      "fileSHA256": "7f7e74c159f433f36c910008413fc9926af9a7270bcdc6b4e5c458d1f0d0a86e",
+      "height": 64,
+      "id": "gk4-compact-fit-ff5277de320e",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-0c7dc31ec275": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "cd43c5fb0fb5c0451bb0e1bc7843456ecaf9a1c5ac8d894733d44740a062e483",
+      "height": 64,
+      "id": "gk4-compact-validation-0c7dc31ec275",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-15d2ffe2a8b6": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "7e7d3d5232d675ae226343ccecb06c9a9f8ef82c6855e2fd03a3dd2dd78df9d6",
+      "height": 64,
+      "id": "gk4-compact-validation-15d2ffe2a8b6",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-1d2d2e4d13bc": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "dbf02150a608f049ce1f6c209ddf6702fbf527904b84d12b6bf4033339aea8ce",
+      "height": 64,
+      "id": "gk4-compact-validation-1d2d2e4d13bc",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-20a681f54c89": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "b8af8271b7716a1a7f578e8cf713247d1e08513b075c8fc98897d457a150ef53",
+      "height": 64,
+      "id": "gk4-compact-validation-20a681f54c89",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-23b95ca4a8d3": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "b228b9607272f2043dd2327ede8855d1bb1bc9e298fcbd0136a3229f7d142c52",
+      "height": 64,
+      "id": "gk4-compact-validation-23b95ca4a8d3",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-23db94a65aa6": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "12e1eb5b961cf8ef79682b7d4c598437bc566f9bee36a85be6b50c5bcf3bf63a",
+      "height": 64,
+      "id": "gk4-compact-validation-23db94a65aa6",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-3345b294d5ad": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "e6627d6a43959281c7e0cd86f08406b4bc6127a05fe8ffba0c0b03e1627eb545",
+      "height": 64,
+      "id": "gk4-compact-validation-3345b294d5ad",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-346bd7b30e4a": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "97d37ca6ca96d6dcd34d5097e77ef2268d9795083bdb69f89fd235f7b20ddf9b",
+      "height": 64,
+      "id": "gk4-compact-validation-346bd7b30e4a",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-39dadc4fcd0d": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "f8967c844e3b181c4680f95aca736d9586adb473c054438b4f1ced5294edf9b3",
+      "height": 64,
+      "id": "gk4-compact-validation-39dadc4fcd0d",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-3ba7c82af5fe": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "1ca5e109f387300dcaafd094d05ecd8a24e81136783966a55d3c3f0a8f4b6ecd",
+      "height": 64,
+      "id": "gk4-compact-validation-3ba7c82af5fe",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-3bf304a13536": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "f0f346a33adaedbf94b4bd37ae7a886dfbc3b776e55ccdc3288672e03231b219",
+      "height": 64,
+      "id": "gk4-compact-validation-3bf304a13536",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-4c6230b8c1de": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "1616c2697bff06b9249b63b6f41334c5e0d16c79f3e6fdd0f8257a9b85eed2b5",
+      "height": 64,
+      "id": "gk4-compact-validation-4c6230b8c1de",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-4e7ce6708772": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "e2348bb32f48d1acd7e7a56f8a188a7419d9d316e056dd3267165b081c3875ac",
+      "height": 64,
+      "id": "gk4-compact-validation-4e7ce6708772",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-561826c8b2a6": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "67efb20af702769cce0a2ad961fec2586b43755db7f54851fb03decc2011b66d",
+      "height": 64,
+      "id": "gk4-compact-validation-561826c8b2a6",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-5e4164728d9e": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "83960b71f6ad659656a1d90c8873746253cee3aa41921e6213379884992a0fb2",
+      "height": 64,
+      "id": "gk4-compact-validation-5e4164728d9e",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-606db94ea662": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "585cd305551b99adda79a555b9c2b6e7f13c72d7d56da02ad56f11ea76448cde",
+      "height": 64,
+      "id": "gk4-compact-validation-606db94ea662",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-61615712b1db": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "e8bd06b2ed5b670190e473056bd65d484b27c5103fb2777de0d59bcbf55966e4",
+      "height": 64,
+      "id": "gk4-compact-validation-61615712b1db",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-63169a11731b": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "08b3a260a091b720edb2dec2aefc7e4d83e540357c76bf3ac51f622a195a4f8c",
+      "height": 64,
+      "id": "gk4-compact-validation-63169a11731b",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-65d79d5f4322": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "5008490ca5dcf3c618042d018c525fd48ab193959d98c2e88ef4ad29695df4cb",
+      "height": 64,
+      "id": "gk4-compact-validation-65d79d5f4322",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-6734c354439f": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "f71c390a73f2557ce9bc41d2ece4a0c45f22d225bd7ab5250b9643c9a9a75b1b",
+      "height": 64,
+      "id": "gk4-compact-validation-6734c354439f",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-690302fef780": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "2a8a705ce929b9ba0b2b450350f7f2f28ad1b0fa619d1d9bc2f1e07c0d40cf9b",
+      "height": 64,
+      "id": "gk4-compact-validation-690302fef780",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-6a89bf871e10": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "32b88c071cbfa6bcf7b73f12fa002a02f51b1b367e7013b3fdc0f6e3c9585937",
+      "height": 64,
+      "id": "gk4-compact-validation-6a89bf871e10",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-6b3952eaaf3e": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "a588a7bcd91b3d3b3fb9f972d79384a14373fff610ad7d5c6c6e843f4ae9a4c2",
+      "height": 64,
+      "id": "gk4-compact-validation-6b3952eaaf3e",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-6c6f7861b972": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "3ab0946d1d1c9074eea7cac3d48b3db217a2fb9d038bbb0486935a797028beef",
+      "height": 64,
+      "id": "gk4-compact-validation-6c6f7861b972",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-6f274055828f": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "f08e34690d84d9df92b2aaa3148d8cd77fb58304e9e4c650d6a0a040d5375fe1",
+      "height": 64,
+      "id": "gk4-compact-validation-6f274055828f",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-706e96d58514": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "ba83a70326e842dee29f24ff857a0efed9338892936004c716d0f8c3c5ced8c2",
+      "height": 64,
+      "id": "gk4-compact-validation-706e96d58514",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-80729e667997": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "3f5b57816ee7c494fa72657dfa5a2aa5ef66f5d9240f74b8846eeb93bbe48b0c",
+      "height": 64,
+      "id": "gk4-compact-validation-80729e667997",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-818e334d8ca0": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "8f28b22fcb73aa337731d077bc834f46732ff1287ac58f6063e262b4418e9932",
+      "height": 64,
+      "id": "gk4-compact-validation-818e334d8ca0",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-8493438e2d4c": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "e90e5e214ad64adc01e92502433cabd17cd5353b688e205cbe1ec19555d794ab",
+      "height": 64,
+      "id": "gk4-compact-validation-8493438e2d4c",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-8a829736ac2c": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "6a14816fa801acbe09109ff0add67bc086b6832a1aed88fb08d3c257b970b023",
+      "height": 64,
+      "id": "gk4-compact-validation-8a829736ac2c",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-8e0b4faec69b": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "c87fe017fa8e316b2b4b77d0a24863792629d74ab700bf52bf1d209c046d86e8",
+      "height": 64,
+      "id": "gk4-compact-validation-8e0b4faec69b",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-91b02b914ed4": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "5e49df5360e5607f1f215aa2e4d0861d6d8b9d6e58850368b292057d56e57fa6",
+      "height": 64,
+      "id": "gk4-compact-validation-91b02b914ed4",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-931fd6048930": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "1d260bd4bd1387b14272ec0ffa78cec877d003f9429c3a3803414f7d7a4a134b",
+      "height": 64,
+      "id": "gk4-compact-validation-931fd6048930",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-946086de411a": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "4456b493bbd0664619115b1f4c33e7d515e81febc0c599156e0c594ec2de5134",
+      "height": 64,
+      "id": "gk4-compact-validation-946086de411a",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-9a0e6e46837f": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "557f3cd625d8be71c7202fe66681f30e9ea50ca92df667785bcf9dee77b68bce",
+      "height": 64,
+      "id": "gk4-compact-validation-9a0e6e46837f",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-aba83c654488": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "e50e71dff051d93cce1f589620ce359f80681fa218e06bdf4facf12a36deaf45",
+      "height": 64,
+      "id": "gk4-compact-validation-aba83c654488",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-ac127f068077": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "c698d27beea94e5d02ec3e577af17baa1459013e80cafa0b82fec509515cb2ba",
+      "height": 64,
+      "id": "gk4-compact-validation-ac127f068077",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-accaafe4dd93": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "cbc8aa4b96abb753d6af6c63773420307a827725fda073c213ea139a6d0af4e5",
+      "height": 64,
+      "id": "gk4-compact-validation-accaafe4dd93",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-b0b92b94cafe": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "2c65eb44e805bd281ce25ec0660d7a7ad2b038ddb94adb6a7f67a8660acea658",
+      "height": 64,
+      "id": "gk4-compact-validation-b0b92b94cafe",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-b1fae2e12793": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "c7b568a9460d28c19b0da959ce899175ebe4e8759da2a434417f8ce81ce5c3dd",
+      "height": 64,
+      "id": "gk4-compact-validation-b1fae2e12793",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-b53cbb0c519c": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "03c43f81343224ba612b674d619434bb2e17a0e064e2db01e863d7325120ccc8",
+      "height": 64,
+      "id": "gk4-compact-validation-b53cbb0c519c",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-bd0124d1fe1c": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "106f65ae20a80a6d96db1aad1c3d8ef9c4fe983bb11dc75b8893e7b4343840ff",
+      "height": 64,
+      "id": "gk4-compact-validation-bd0124d1fe1c",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-be2f9c4d79d0": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "e0466d96104aaefbf666b7d11ec436a697cff32e30cedd86fab190f477a996a6",
+      "height": 64,
+      "id": "gk4-compact-validation-be2f9c4d79d0",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-be5dd486b7c0": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "58c00d54cdd859dcc8cad43632bc9ad6d063a0c96d6c34282f7a8ee04a96db1e",
+      "height": 64,
+      "id": "gk4-compact-validation-be5dd486b7c0",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-c51a3b1fe2dd": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "4f42e5cbd11e727a2fca29680f9f4e31dfbf721f790e946fcc0d8cee459c3090",
+      "height": 64,
+      "id": "gk4-compact-validation-c51a3b1fe2dd",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-c9b75970d1f1": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "2dda73b89404dec99331c5206e21c4dd8fc9cdf4fff786adc3084bfafb2992cc",
+      "height": 64,
+      "id": "gk4-compact-validation-c9b75970d1f1",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-d12042faeb4d": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "21d747faf92d4c53fcb05f81443cc8ef92012762ba79d0b331ba56ef577c9fa8",
+      "height": 64,
+      "id": "gk4-compact-validation-d12042faeb4d",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-d4a8a86ab748": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "678da85036e92feeeb6c8ae04e65b330e43f3bbbf288e48b9b246c79409bc16a",
+      "height": 64,
+      "id": "gk4-compact-validation-d4a8a86ab748",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-dad34849a22d": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "59b04ae8f66d6ef1a1718ff4dc368704f662be7a8e44098bda31f84de7871508",
+      "height": 64,
+      "id": "gk4-compact-validation-dad34849a22d",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-ecfb55eb4ae6": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "8b9529b79b7e7fd12b9b63027fdcb9a9d8d7e1a4e3820a52ef0739d0c5205a72",
+      "height": 64,
+      "id": "gk4-compact-validation-ecfb55eb4ae6",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-eeb4a028a006": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "9b21cde08a6b71380004dd25774294c717b81b7d2ff22691cf9c0f6c155f55a5",
+      "height": 64,
+      "id": "gk4-compact-validation-eeb4a028a006",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-f06835d26ef7": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "286958baa0ff80cee54cadd27eacd2330835199abb0d2d2d1aa7c38c3000364f",
+      "height": 64,
+      "id": "gk4-compact-validation-f06835d26ef7",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-f4267a10f8ae": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "751524e590464b67c52e89653e85226c132e6bdc4a6b25e8438dee1d4456809e",
+      "height": 64,
+      "id": "gk4-compact-validation-f4267a10f8ae",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-f684ab11ab12": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "157af67633abe1eb12011c70e1a1bff0316c494c46854be7b7fa0b0da249eafe",
+      "height": 64,
+      "id": "gk4-compact-validation-f684ab11ab12",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-f6c27cc0b77f": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "7498b0b87297ee25d1bdf5da264701c90fad7329be9eb404e1d7c4e44e0eed57",
+      "height": 64,
+      "id": "gk4-compact-validation-f6c27cc0b77f",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-f6dd2e8c1d27": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "18b8a7d679efb032f4a75bdf2422a838ce336f45ad7daeb3b16738064cf2e6e2",
+      "height": 64,
+      "id": "gk4-compact-validation-f6dd2e8c1d27",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-f8d1d7bad202": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "95eda2a40cd5b919b38e5ea93b3a27e50cf7979865918a106d9c41e30b9c8afe",
+      "height": 64,
+      "id": "gk4-compact-validation-f8d1d7bad202",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    },
+    "gk4-compact-validation-f9ee1a6d0b3b": {
+      "bits": 16,
+      "decodedPixelSHA256": "c4a11358a49848736c310adf62d13845f7a700228296062dee4e2db34fb7f227",
+      "fileSHA256": "9fc73502243100535e3ff2e4da2adef3908c68acd21efb7df5e42eaf71b19ae9",
+      "height": 64,
+      "id": "gk4-compact-validation-f9ee1a6d0b3b",
+      "profile": "kCGColorSpaceDisplayP3",
+      "width": 128
+    }
+  },
+  "planSHA256": "fc4db47f84f812aa002676c41ff45b85d60f217807e6b31828e92e71745400a3",
+  "processVersion": "15.4"
+}

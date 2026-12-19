@@ -37,6 +37,33 @@ func write(_ name: String, _ width: Int, _ height: Int, _ sample: (Int, Int) -> 
   precondition(CGImageDestinationFinalize(writer))
 }
 
+// Compact charts keep large sweeps of global adjustments cheap to archive.
+// The validation chart samples the centres between grid values independently.
+if CommandLine.arguments.dropFirst(2).contains("--curves-primaries") {
+  for validation in [false, true] {
+    func step(_ index: Int, count: Int) -> Double {
+      validation ? (Double(index) + 0.5) / Double(count) : Double(index) / Double(count - 1)
+    }
+    try write(validation ? "compact-validation" : "compact-fit", 128, 64) { x, y in
+      let i = 128 * y + x
+      if i < 2048 {
+        return Array(repeating: step(i, count: 2048), count: 3)
+      }
+      if i < 4096 {
+        let ramp = step(i % 256, count: 256)
+        let band = (i - 2048) / 256
+        if band < 3 { return (0..<3).map { $0 == band ? ramp : 0 } }
+        if band < 6 { return (0..<3).map { $0 == band - 3 ? 0 : ramp } }
+        let hue = (validation ? 0.42 : 0.0) + Double(band) * 2.1
+        return (0..<3).map { ramp * ramp * (0.8 + 0.2 * cos(hue + Double($0) * 2 * .pi / 3)) }
+      }
+      let j = i - 4096
+      return [j % 16, j / 16 % 16, j / 256].map { step($0, count: 16) }
+    }
+  }
+  exit(0)
+}
+
 for validation in [false, true] {
   try write(validation ? "rgb-validation" : "rgb-fit", 1024, 256) { x, y in
     if y >= 128 {

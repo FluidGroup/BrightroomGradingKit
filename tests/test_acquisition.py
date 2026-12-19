@@ -1,5 +1,6 @@
 """Exercise registration with frozen historical exports, never a new Adobe capture."""
 from pathlib import Path
+from collections import Counter
 import shutil
 import subprocess
 import sys
@@ -9,6 +10,35 @@ import unittest
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO/'scripts'))
 import acquire
+import curve_primary_plan
+
+
+class CurvePrimaryPlanTests(unittest.TestCase):
+  def test_plan_matches_registered_cases_and_preserves_the_split(self):
+    edition = curve_primary_plan.EDITION
+    plan, checksum = acquire.acquisition_plan(edition)
+    study = REPO / 'studies' / edition
+    provenance = acquire.read(study / 'provenance.json')
+    self.assertEqual(checksum, provenance['planSHA256'])
+    records = acquire.read(study / 'cases.json')['cases']
+    registered = {c['id']: c for c in records}
+    self.assertEqual(len(records), len(registered))
+    self.assertEqual(set(registered), {c['id'] for c in plan['cases']})
+    self.assertEqual(Counter(c['role'] for c in records), dict(calibration=182, validation=57, control=2))
+    inputs = {}
+    for case in plan['cases']:
+      record = registered[case['id']]
+      self.assertEqual(case, {key: record[key] for key in case})
+      inputs.setdefault(case['split'], set()).add(record['inputSHA256'])
+      if case['role'] == 'control':
+        self.assertIsNone(case['parentID'])
+        self.assertEqual({}, case['parameters'])
+      else:
+        neutral = registered[case['parentID']]
+        self.assertEqual(neutral['role'], 'control')
+        self.assertEqual(neutral['split'], case['role'])
+        self.assertEqual(neutral['inputSHA256'], record['inputSHA256'])
+    self.assertTrue(inputs['calibration'].isdisjoint(inputs['validation']))
 
 
 class RegistrationTests(unittest.TestCase):
@@ -96,7 +126,7 @@ class RegistrationTests(unittest.TestCase):
     first, second = document['references']
     first['inspection']['metadata'] = second['inspection']['metadata']
     acquire.write(file, document)
-    result = subprocess.run(['python3', str(self.root/'scripts/references.py'), 'verify'], capture_output=True, text=True)
+    result = subprocess.run([sys.executable, str(self.root/'scripts/references.py'), 'verify'], capture_output=True, text=True)
     self.assertNotEqual(result.returncode, 0)
     self.assertIn('metadata hash differs', result.stderr)
 

@@ -37,6 +37,34 @@ The eight smoke conditions cover neutral inputs, Exposure, TIFF White Balance, a
 
 Only registered source/output TIFFs, authored/resolved XMP, ICC, parent links and provenance enter `assets/` and `studies/`. Prepared copies, catalogs, plugin jobs, compiled tools and acquisition workspaces remain under ignored `.tmp/`. No archive is committed. Keep the live acquisition workspace until registration is verified.
 
+## Compact curve and primary study
+
+The follow-up study [gk4-curves-primaries](../studies/gk4-curves-primaries/provenance.json)
+was exported using Lightroom Classic 16.1 with Camera Raw settings 19.1 and
+Process Version 15.4. Its 241 conditions cover two 128 × 64 developed RGB
+charts. The 16.1 smoke rerun first matched the decoded 16-bit pixels of
+all eight registered 16.0 smoke exports. The smoke rerun was a local check
+and contributes no extra registrations.
+
+Use a fresh run directory, a separate research catalog and a new study ID
+for a repeat. The first command prints the frozen plan digest. The command
+after the comment requires a completed Lightroom job using the same plug-in
+steps as above.
+
+```sh
+python3 scripts/curve_primary_plan.py | shasum -a 256
+python3 scripts/acquire.py prepare .tmp/curves-repeat --curves-primaries \
+  --catalog '/absolute/path/to/Research.lrcat'
+# Run GradingKitCapture.lrplugin in Lightroom Classic.
+python3 scripts/acquire.py register .tmp/curves-repeat --study curves-repeat
+python3 scripts/references.py verify
+```
+
+The plan SHA-256 is `fc4db47f84f812aa002676c41ff45b85d60f217807e6b31828e92e71745400a3`.
+Each split has its own neutral export and a distinct source hash. The
+[measurement report](../docs/calibration/curves-and-primaries.md) explains
+which cases were used for fitting and which cases were set aside.
+
 ## Work without Lightroom
 
 The frozen corpus, generated calibration models and Brightroom rendering can be used without an Adobe installation. macOS/Xcode are currently needed for the supplied ImageIO/Core Image comparator and Brightroom rendering path; this is not a claim of Linux rendering support.

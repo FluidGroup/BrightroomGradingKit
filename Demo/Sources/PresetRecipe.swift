@@ -1,7 +1,7 @@
 import BrightroomParametric
 import Foundation
 
-/// An exploratory mapping to Brightroom's algorithms, not an Adobe rendering recipe.
+/// Maps supported top-level XMP fields to developed-image adjustments.
 struct PresetRecipe {
 
   struct Setting: Identifiable, Sendable {
@@ -35,6 +35,18 @@ struct PresetRecipe {
       return value
     }
 
+    func primary(_ channel: String) -> ColorCalibrationFeature.Primary {
+      .init(hue: number(channel + "Hue", range: -100...100) ?? 0,
+        saturation: number(channel + "Saturation", range: -100...100) ?? 0)
+    }
+
+    // Shadow Tint stays in the disclosure as not applied for developed RGB.
+    let calibration = ColorCalibrationFeature(
+      red: primary("Red"), green: primary("Green"), blue: primary("Blue"))
+    if calibration != ColorCalibrationFeature() {
+      effects.append(.init(calibration))
+    }
+
     if let value = number("Exposure2012", range: -5...5), value != 0 {
       effects.append(.init(ExposureFeature(ev: value)))
     }
@@ -47,8 +59,18 @@ struct PresetRecipe {
     if let value = number("Shadows2012", range: -100...100), value != 0 {
       effects.append(.init(ShadowsFeature(value: value / 100)))
     }
+    if let value = number("Vibrance", range: -100...100), value != 0 {
+      effects.append(.init(VibranceFeature(amount: value)))
+    }
     if let value = number("Saturation", range: -100...100), value != 0 {
       effects.append(.init(SaturationFeature(value: value / 100)))
+    }
+
+    // The regions share split positions. Accept all supplied curve fields
+    // together so invalid positions never silently produce a different curve.
+    if let curve = Self.parametricCurve(preset, applied: &applied),
+      curve.shadows != 0 || curve.darks != 0 || curve.lights != 0 || curve.highlights != 0 {
+      effects.append(.init(curve))
     }
 
     var curves = ToneCurveFeature.Curves.neutral
@@ -112,6 +134,26 @@ struct PresetRecipe {
       }
       return .init(id: key, value: preset.settings[key, default: []].joined(separator: "; "), status: status)
     }
+  }
+
+  private static func parametricCurve(_ preset: XMPPreset, applied: inout Set<String>) -> ParametricCurveFeature? {
+    var fields: Set<String> = []
+    func value(_ key: String, default fallback: Double = 0) -> Double {
+      guard let values = preset.settings[key] else { return fallback }
+      fields.insert(key)
+      guard values.count == 1, let amount = Double(values[0]) else { return .nan }
+      return amount
+    }
+    guard let splits = ParametricCurveFeature.Splits(
+      shadow: value("ParametricShadowSplit", default: 25),
+      midtone: value("ParametricMidtoneSplit", default: 50),
+      highlight: value("ParametricHighlightSplit", default: 75)),
+      let curve = ParametricCurveFeature(
+        validatingShadows: value("ParametricShadows"), darks: value("ParametricDarks"),
+        lights: value("ParametricLights"), highlights: value("ParametricHighlights"), splits: splits)
+    else { return nil }
+    applied.formUnion(fields)
+    return curve
   }
 
 }

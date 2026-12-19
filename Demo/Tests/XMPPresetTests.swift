@@ -63,6 +63,50 @@ struct XMPPresetTests {
     #expect(recipe.settings.first { $0.id == "ProcessVersion" }?.status == .metadata)
   }
 
+  @Test func primaryCalibrationAndParametricCurveRenderInOrder() async throws {
+    let preset = try parse("""
+      <rdf:Description xmlns:c="http://ns.adobe.com/camera-raw-settings/1.0/"
+        c:RedHue="12" c:RedSaturation="-8" c:GreenHue="27" c:GreenSaturation="9"
+        c:BlueHue="-32" c:BlueSaturation="34" c:ShadowTint="45"
+        c:ParametricShadows="-21" c:ParametricDarks="19" c:ParametricLights="33" c:ParametricHighlights="-24"
+        c:ParametricShadowSplit="19" c:ParametricMidtoneSplit="48" c:ParametricHighlightSplit="81"/>
+      """)
+    let recipe = PresetRecipe(preset: preset)
+    try #require(recipe.effects.count == 2)
+    let calibration = try #require(recipe.effects.first?.base as? ColorCalibrationFeature)
+    #expect(calibration == ColorCalibrationFeature(red: .init(hue: 12, saturation: -8),
+      green: .init(hue: 27, saturation: 9), blue: .init(hue: -32, saturation: 34)))
+    let curve = try #require(recipe.effects.last?.base as? ParametricCurveFeature)
+    let splits = try #require(ParametricCurveFeature.Splits(shadow: 19, midtone: 48, highlight: 81))
+    #expect(curve == ParametricCurveFeature(shadows: -21, darks: 19, lights: 33, highlights: -24, splits: splits))
+    #expect(recipe.settings.filter { $0.status == .notApplied }.map(\.id) == ["ShadowTint"])
+
+    let renderer = PreviewRenderer()
+    let source = try await renderer.exampleImage()
+    let output = try await renderer.render(source: source, preset: preset)
+    let inputBytes = try #require(source.dataProvider?.data) as Data
+    let outputBytes = try #require(output.dataProvider?.data) as Data
+    #expect(inputBytes != outputBytes)
+  }
+
+  @Test func missingSplitsUseDefaultsAndInvalidCurvesStayUnapplied() throws {
+    let valid = try parse("""
+      <rdf:Description xmlns:c="http://ns.adobe.com/camera-raw-settings/1.0/" c:ParametricDarks="15"/>
+      """)
+    let curve = PresetRecipe(preset: valid).effects.first?.base as? ParametricCurveFeature
+    #expect(curve == ParametricCurveFeature(darks: 15))
+    for bad in ["ParametricMidtoneSplit=\"20\"", "ParametricHighlightSplit=\"NaN\"", "ParametricLights=\"101\""] {
+      let preset = try parse("""
+        <rdf:Description xmlns:c="http://ns.adobe.com/camera-raw-settings/1.0/"
+          c:ParametricDarks="15" c:\(bad) c:RedHue="-120" c:Vibrance="23"/>
+        """)
+      let recipe = PresetRecipe(preset: preset)
+      #expect(recipe.effects.count == 1)
+      #expect(recipe.effects.first?.base as? VibranceFeature == VibranceFeature(amount: 23))
+      #expect(recipe.settings.filter { $0.status == .approximate }.map(\.id) == ["Vibrance"])
+    }
+  }
+
   @Test func mixerChannelsMapIndependently() throws {
     let preset = try parse("""
       <rdf:Description xmlns:c="http://ns.adobe.com/camera-raw-settings/1.0/"

@@ -1,12 +1,12 @@
 {
-  "originHash" : "0eac951c8fbf771df60c03c04682100d70088e5fe9a22d75eda467bda660ee92",
+  "originHash" : "21402ff84694ca4bdd3dd813f39553ae435f3ecf55de4f8cdd9c51da921008f3",
   "pins" : [
     {
       "identity" : "brightroom",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/FluidGroup/Brightroom.git",
+      "location" : "https://github.com/FluidGroup/Brightroom",
       "state" : {
-        "revision" : "b98b73b286e7a97a68018799ac65c2c241e14177"
+        "revision" : "88a734b3a24730fce6e1779c4970dc7a0b7395d0"
       }
     },
     {
@@ -14,8 +14,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/VergeGroup/swift-state-graph",
       "state" : {
-        "revision" : "47e4f536c2e1ae75f00cb547934e43f3728e3bfc",
-        "version" : "0.17.0"
+        "revision" : "cd7dbe9fac6707c953b6401f43ae22baa3e3413e",
+        "version" : "1.0.2"
       }
     },
     {
@@ -23,8 +23,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/swiftlang/swift-syntax.git",
       "state" : {
-        "revision" : "4799286537280063c85a32f09884cfbca301b1a1",
-        "version" : "602.0.0"
+        "revision" : "050f1a346fbbac0ca2cfb15a95274f7bd1cf0ccf",
+        "version" : "604.0.0"
       }
     },
     {

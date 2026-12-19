@@ -4,9 +4,10 @@ let project = Project(
   name: "GradingDemo",
   packages: [
     .remote(
-      url: "https://github.com/FluidGroup/Brightroom.git",
-      requirement: .revision("b98b73b286e7a97a68018799ac65c2c241e14177")
-    )
+      url: "https://github.com/FluidGroup/Brightroom",
+      requirement: .revision("88a734b3a24730fce6e1779c4970dc7a0b7395d0")
+    ),
+    .local(path: ".."),
   ],
   settings: .settings(base: [
     "SWIFT_VERSION": "6.0",
@@ -43,7 +44,7 @@ let project = Project(
       ]),
       sources: ["Sources/**"],
       resources: ["Resources/**"],
-      dependencies: [.package(product: "BrightroomParametric")]
+      dependencies: [.package(product: "BrightroomParametric"), .package(product: "BrightroomGradingKit")]
     ),
     .target(
       name: "GradingDemoTests",

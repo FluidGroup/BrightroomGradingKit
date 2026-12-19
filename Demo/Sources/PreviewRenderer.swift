@@ -1,3 +1,4 @@
+import BrightroomGradingKit
 import BrightroomParametric
 import CoreImage
 import Foundation
@@ -6,6 +7,15 @@ import UniformTypeIdentifiers
 
 /// Serializes decoding and GPU work away from the screen; retains no imported files.
 actor PreviewRenderer {
+
+  private let renderer: FeatureRenderer = {
+    var setup = AdjustmentRendering.Setup()
+    let grading = GradingImplementation()
+    setup.replace(ParametricCurveFeature.self, with: grading.parametricCurve)
+    setup.replace(ColorCalibrationFeature.self, with: grading.colorCalibration)
+    setup.replace(VibranceFeature.self, with: grading.vibrance)
+    return FeatureRenderer(adjustmentRendering: setup.makeRendering())
+  }()
 
   private let context = CIContext(options: [
     .workingColorSpace: CGColorSpace(name: CGColorSpace.extendedLinearDisplayP3)!,
@@ -52,7 +62,7 @@ actor PreviewRenderer {
   func render(source: CGImage, preset: XMPPreset) throws -> CGImage {
     try Task.checkCancellation()
     let recipe = PresetRecipe(preset: preset)
-    let image = try FeatureRenderer().makeImage(
+    let image = try renderer.makeImage(
       from: CIImage(cgImage: source),
       feature: FilterFeature(name: preset.name, id: "imported-xmp", effects: recipe.effects)
     )

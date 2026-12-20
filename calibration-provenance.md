@@ -1,5 +1,11 @@
 # Relocated calibration
 
+The [Lightroom Classic 16.1 study](docs/calibration/curves-and-primaries.md)
+adds an analytic parametric curve and a fitted primary correction. The latter
+uses 257 [compiled samples](Sources/BrightroomGradingKit/Calibration/PrimaryToneSamples.swift)
+from [36 primary pairs](scripts/fit_primary_tone.py). Both calculations ship
+in the Swift and Metal sources and leave the existing binary resources unchanged.
+
 Positive Exposure now has a separate version-3 analytical calibration from
 `gk3-sdr`; see [its study and sample provenance](docs/calibration/exposure.md).
 It adds no runtime model. The seven relocated resources and both 45-case

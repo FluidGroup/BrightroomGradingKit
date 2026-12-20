@@ -7,7 +7,7 @@ permissions:
 
 jobs:
   charts:
-    runs-on: macos-26
+    runs-on: xcode-27
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
@@ -15,7 +15,7 @@ jobs:
           persist-credentials: false
       - uses: maxim-lobanov/setup-xcode@v1.6.0
         with:
-          xcode-version: '26.5'
+          xcode-version: '27.2'
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -38,6 +38,9 @@ jobs:
           python3 -m unittest discover -s tools/LightroomComparison/A10 -p 'test_*.py'
           python3 -m unittest discover -s tests -p 'test_exposure_accuracy.py'
           python3 -m unittest discover -s tests -p 'test_tonal_formulas.py'
+          python3 -m unittest discover -s tests -p 'test_curve_primary_accuracy.py'
+          python3 -m unittest discover -s tests -p 'test_contrast_accuracy.py'
+          python3 -m unittest discover -s tests -p 'test_acquisition.py'
           python3 tools/LightroomComparison/A10/check_evidence_guards.py .tmp/evidence-guards
           test ! -e "$BRIGHTROOM_CHECKOUT/Tools/LightroomComparison"
       - name: Replay the original calibrated chart checks
@@ -57,6 +60,19 @@ jobs:
           swift run grading-compare "$PWD" "$GITHUB_WORKSPACE/.tmp/exposure-calibration.json" calibration exposure 0.75
           swift run grading-compare "$PWD" "$GITHUB_WORKSPACE/.tmp/exposure-validation.json" validation exposure 0.75
           python3 scripts/check-exposure-accuracy.py .tmp/exposure-calibration.json .tmp/exposure-validation.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Check curves and primaries against both Lightroom versions
+        run: |
+          swift build --product grading-compare
+          python3 scripts/check_curve_primary_accuracy.py .tmp/curve-primary \
+            --renderer .build/debug/grading-compare --report .tmp/curve-primary-summary.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Check Contrast2012 including independent surrounds and strengths
+        run: |
+          python3 scripts/check_contrast_accuracy.py .tmp/contrast \
+            --renderer .build/debug/grading-compare --report .tmp/contrast-summary.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Check single and paired bitmap light controls
+        run: |
+          python3 scripts/check_bitmap_light.py .tmp/bitmap-light \
+            --renderer .build/debug/grading-compare --report .tmp/bitmap-light-summary.json >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -72,4 +88,10 @@ jobs:
             .tmp/evidence-guards/report.json
             .tmp/evidence-guards/**/process.log
             .tmp/exposure-*.json
+            .tmp/curve-primary/*.json
+            .tmp/curve-primary-summary.json
+            .tmp/contrast/*.json
+            .tmp/contrast-summary.json
+            .tmp/bitmap-light/*.json
+            .tmp/bitmap-light-summary.json
           include-hidden-files: true

@@ -2,6 +2,15 @@ import BrightroomParametric
 import CoreImage
 import Foundation
 
+extension ContrastFeature {
+
+  /// Converts Contrast2012 units to the common offset. Install the grading
+  /// implementation to select the image-dependent response.
+  public init(lightroomAmount amount: Double) {
+    self.init(value: amount / 100)
+  }
+}
+
 extension SaturationFeature {
 
   /// Converts XMP units only; install GradingImplementation to select its calibrated response.
@@ -29,9 +38,18 @@ extension ShadowsFeature {
 /// Supplies calibrated Feature calculations. Brightroom owns evaluation and rendering.
 public struct GradingImplementation: Sendable {
 
+  /// Select the calibrated response for developed RGB images. The original
+  /// model remains available for edits authored with earlier releases.
+  public enum BitmapLight: Sendable {
+    case legacy
+    case joint
+  }
+
+  private let bitmapLight: BitmapLight
   private let exposureShoulder: Double
 
-  public init(exposureShoulder: Double = 0.75) {
+  public init(exposureShoulder: Double = 0.75, bitmapLight: BitmapLight = .legacy) {
+    self.bitmapLight = bitmapLight
     if exposureShoulder.isFinite {
       self.exposureShoulder = min(1, max(0, exposureShoulder))
     } else {
@@ -41,8 +59,11 @@ public struct GradingImplementation: Sendable {
 
   public func install(into setup: inout AdjustmentRendering.Setup) {
     setup.replace(ExposureFeature.self, with: exposure)
+    setup.replace(ContrastFeature.self, with: contrast)
     setup.replace(SaturationFeature.self, with: saturation)
     setup.replace(VibranceFeature.self, with: vibrance)
+    setup.replace(ParametricCurveFeature.self, with: parametricCurve)
+    setup.replace(ColorCalibrationFeature.self, with: colorCalibration)
     setup.replace(HighlightsFeature.self, with: highlights)
     setup.replace(ShadowsFeature.self, with: shadows)
     setup.replace(HighlightsShadowsFeature.self, with: highlightsShadows)
@@ -74,6 +95,14 @@ public struct GradingImplementation: Sendable {
     }
   }
 
+  /// SDR contrast with a pivot measured over the feature's input.
+  public var contrast: AdjustmentRendering.Implementation<ContrastFeature> {
+    Self.implementation("contrast", version: "1", calibration: "gk5-contrast-v1") { feature, image, _ in
+      guard feature.value.isFinite, feature.value != 0 else { return image }
+      return try ContrastRecipe.apply(to: image, strength: min(1, max(-1, feature.value)))
+    }
+  }
+
   public var saturation: AdjustmentRendering.Implementation<SaturationFeature> {
     Self.implementation("saturation") { feature, image, _ in
       guard feature.value.isFinite, feature.value != 0 else { return image }
@@ -87,20 +116,52 @@ public struct GradingImplementation: Sendable {
     }
   }
 
+  /// Four overlapping tonal regions with independently movable splits.
+  public var parametricCurve: AdjustmentRendering.Implementation<ParametricCurveFeature> {
+    Self.implementation("parametric-curve", version: "1", calibration: "gk4-curves-primaries-curve-v1") {
+      feature, image, _ in
+      try ParametricCurveRecipe.apply(to: image, curve: feature)
+    }
+  }
+
+  /// Primary hue and saturation after RGB development. The SDR fit treats
+  /// Shadow Tint as neutral and makes no prediction for RAW development.
+  public var colorCalibration: AdjustmentRendering.Implementation<ColorCalibrationFeature> {
+    Self.implementation("color-calibration", version: "1", calibration: "gk4-curves-primaries-color-v1") {
+      feature, image, _ in
+      try ColorCalibrationRecipe.apply(to: image, calibration: feature)
+    }
+  }
+
   public var highlights: AdjustmentRendering.Implementation<HighlightsFeature> {
-    Self.implementation("highlights") { feature, image, _ in
+    if bitmapLight == .joint {
+      return Self.implementation("highlights", version: "3", calibration: "gk6-light-v1") { feature, image, _ in
+        try BitmapLightRecipe.apply(to: image, highlights: -100 * feature.value, shadows: 0)
+      }
+    }
+    return Self.implementation("highlights") { feature, image, _ in
       try HighlightShadowRecipe.apply(to: image, highlights: true, value: feature.value)
     }
   }
 
   public var shadows: AdjustmentRendering.Implementation<ShadowsFeature> {
-    Self.implementation("shadows") { feature, image, _ in
+    if bitmapLight == .joint {
+      return Self.implementation("shadows", version: "3", calibration: "gk6-light-v1") { feature, image, _ in
+        try BitmapLightRecipe.apply(to: image, highlights: 0, shadows: 100 * feature.value)
+      }
+    }
+    return Self.implementation("shadows") { feature, image, _ in
       try HighlightShadowRecipe.apply(to: image, highlights: false, value: feature.value)
     }
   }
 
   public var highlightsShadows: AdjustmentRendering.Implementation<HighlightsShadowsFeature> {
-    Self.implementation("highlights-shadows") { feature, image, _ in
+    if bitmapLight == .joint {
+      return Self.implementation("highlights-shadows", version: "3", calibration: "gk6-light-v1") { feature, image, _ in
+        try BitmapLightRecipe.apply(to: image, highlights: feature.highlights, shadows: feature.shadows)
+      }
+    }
+    return Self.implementation("highlights-shadows") { feature, image, _ in
       let h = feature.highlights.isFinite ? min(100, max(-100, feature.highlights)) : 0
       let s = feature.shadows.isFinite ? min(100, max(-100, feature.shadows)) : 0
       let compressesRange = h < 0 && s > 0

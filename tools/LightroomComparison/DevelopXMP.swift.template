@@ -95,6 +95,7 @@ struct XMPResearchExportTests {
         width: (number("CropRight", 1) - number("CropLeft")) * size.width,
         height: (number("CropBottom", 1) - number("CropTop")) * size.height)
       var effects = [AnyImageEffect(ExposureFeature(ev: number("Exposure2012")))]
+      effects.append(AnyImageEffect(ContrastFeature(value: number("Contrast2012") / 100)))
       if let path = packet["lightTables"] as? String {
         // Replay the original chart-table experiment with its original H/S algorithm.
         effects += [

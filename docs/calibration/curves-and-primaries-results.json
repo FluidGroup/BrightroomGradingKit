@@ -1,0 +1,182 @@
+{
+  "calibration-color-calibration": {
+    "count": 38,
+    "diagnostic": false,
+    "grading": {
+      "absoluteMAE": 9.224175007868798e-05,
+      "absoluteP99": 0.0007321633528947368,
+      "responseMAE": 3.9130186895152654e-05,
+      "responseP99": 0.0003292794505263158
+    },
+    "role": "calibration",
+    "standard": {
+      "absoluteMAE": 0.03525070487730771,
+      "absoluteP99": 0.19876776192105264,
+      "responseMAE": 0.035223640770439664,
+      "responseP99": 0.1987109749736842
+    },
+    "study": "gk4-curves-primaries"
+  },
+  "calibration-parametric-curve": {
+    "count": 140,
+    "diagnostic": false,
+    "grading": {
+      "absoluteMAE": 0.0001056280344821889,
+      "absoluteP99": 0.0007602278390714286,
+      "responseMAE": 5.106707103926505e-05,
+      "responseP99": 0.00037413591449999997
+    },
+    "role": "calibration",
+    "standard": {
+      "absoluteMAE": 0.06856389939299665,
+      "absoluteP99": 0.26668449517785714,
+      "responseMAE": 0.06855078324962967,
+      "responseP99": 0.26667569129214286
+    },
+    "study": "gk4-curves-primaries"
+  },
+  "calibration-shadow-tint": {
+    "count": 4,
+    "diagnostic": true,
+    "grading": {
+      "absoluteMAE": 9.509124230627775e-05,
+      "absoluteP99": 0.0006986858,
+      "responseMAE": 1.3932619596090934e-06,
+      "responseP99": 2.4563808e-05
+    },
+    "role": "calibration",
+    "standard": {
+      "absoluteMAE": 0.0027189369830396826,
+      "absoluteP99": 0.00629034485,
+      "responseMAE": 0.0026463941384229916,
+      "responseP99": 0.00617321025
+    },
+    "study": "gk4-curves-primaries"
+  },
+  "historical-color-calibration": {
+    "count": 13,
+    "diagnostic": false,
+    "grading": {
+      "absoluteMAE": 0.00010460778991138859,
+      "absoluteP99": 0.0009472773284615384,
+      "responseMAE": 3.8877483856828465e-05,
+      "responseP99": 0.0003666294846153846
+    },
+    "role": "validation",
+    "standard": {
+      "absoluteMAE": 0.021353487490068438,
+      "absoluteP99": 0.13594640276923076,
+      "responseMAE": 0.021335972006647816,
+      "responseP99": 0.13589566723076923
+    },
+    "study": "gk3-sdr"
+  },
+  "historical-parametric-curve": {
+    "count": 9,
+    "diagnostic": false,
+    "grading": {
+      "absoluteMAE": 0.00010945013148606446,
+      "absoluteP99": 0.0009556431111111111,
+      "responseMAE": 3.5516496211523744e-05,
+      "responseP99": 0.00033453511444444443
+    },
+    "role": "validation",
+    "standard": {
+      "absoluteMAE": 0.04318970312876334,
+      "absoluteP99": 0.165891694,
+      "responseMAE": 0.04317656032667219,
+      "responseP99": 0.16589940488888888
+    },
+    "study": "gk3-sdr"
+  },
+  "historical-shadow-tint": {
+    "count": 2,
+    "diagnostic": true,
+    "grading": {
+      "absoluteMAE": 0.00010354293547118476,
+      "absoluteP99": 0.0009035033,
+      "responseMAE": 1.56480451365959e-06,
+      "responseP99": 2.78353695e-05
+    },
+    "role": "validation",
+    "standard": {
+      "absoluteMAE": 0.002892526720946753,
+      "absoluteP99": 0.0067699358,
+      "responseMAE": 0.002816926811843614,
+      "responseP99": 0.00649825485
+    },
+    "study": "gk3-sdr"
+  },
+  "validation-color-calibration": {
+    "count": 20,
+    "diagnostic": false,
+    "grading": {
+      "absoluteMAE": 8.657773831762944e-05,
+      "absoluteP99": 0.0005986905545,
+      "responseMAE": 3.391681779434004e-05,
+      "responseP99": 0.0003419418595
+    },
+    "role": "validation",
+    "standard": {
+      "absoluteMAE": 0.02782087513355076,
+      "absoluteP99": 0.16108768,
+      "responseMAE": 0.02779591706058395,
+      "responseP99": 0.1610609428
+    },
+    "study": "gk4-curves-primaries"
+  },
+  "validation-parametric-curve": {
+    "count": 32,
+    "diagnostic": false,
+    "grading": {
+      "absoluteMAE": 0.00010173123888083789,
+      "absoluteP99": 0.0006391531703124999,
+      "responseMAE": 5.190631772449244e-05,
+      "responseP99": 0.00041131901071875
+    },
+    "role": "validation",
+    "standard": {
+      "absoluteMAE": 0.05794969736905215,
+      "absoluteP99": 0.20248699853125,
+      "responseMAE": 0.05794079422861667,
+      "responseP99": 0.20249353716562501
+    },
+    "study": "gk4-curves-primaries"
+  },
+  "validation-primaries-and-curve": {
+    "count": 3,
+    "diagnostic": false,
+    "grading": {
+      "absoluteMAE": 0.00010197359446501945,
+      "absoluteP99": 0.0005460045833333334,
+      "responseMAE": 6.675896806212593e-05,
+      "responseP99": 0.00043151268333333333
+    },
+    "role": "validation",
+    "standard": {
+      "absoluteMAE": 0.06792891736754957,
+      "absoluteP99": 0.28865975,
+      "responseMAE": 0.06791472803324322,
+      "responseP99": 0.28860718333333335
+    },
+    "study": "gk4-curves-primaries"
+  },
+  "validation-shadow-tint": {
+    "count": 2,
+    "diagnostic": true,
+    "grading": {
+      "absoluteMAE": 8.945690674358464e-05,
+      "absoluteP99": 0.000585950675,
+      "responseMAE": 1.1655601106497215e-06,
+      "responseP99": 2.5507063e-05
+    },
+    "role": "validation",
+    "standard": {
+      "absoluteMAE": 0.002349168781197883,
+      "absoluteP99": 0.00525045395,
+      "responseMAE": 0.0022820036871947467,
+      "responseP99": 0.005198307399999999
+    },
+    "study": "gk4-curves-primaries"
+  }
+}

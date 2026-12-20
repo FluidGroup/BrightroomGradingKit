@@ -9,9 +9,12 @@ struct BuildGradingKernels: BuildToolPlugin {
       "ColorMixerCalibrationKernels.metal", "HighlightShadowKernels.metal",
       "ColorGradingKernels.metal", "ClarityKernels.metal", "TextureKernels.metal",
       "DehazeKernels.metal", "CameraRawGrainKernels.metal",
+      "CurveAndPrimaryKernels.metal", "BitmapLightKernels.metal",
     ].map { "Kernels/" + $0 }
     let inputs = sources.map { target.directoryURL.appending(path: $0) }
-    let header = target.directoryURL.appending(path: "Kernels/ColorAdjustmentWorkingSpace.metalh")
+    let headers = ["ColorAdjustmentWorkingSpace.metalh", "BitmapLightFit.metalh"].map {
+      target.directoryURL.appending(path: "Kernels/" + $0)
+    }
     let platforms = [
       (name: "ios", sdk: "iphoneos", target: "air64-apple-ios17.0"),
       (name: "simulator", sdk: "iphonesimulator", target: "air64-apple-ios17.0-simulator"),
@@ -29,7 +32,7 @@ struct BuildGradingKernels: BuildToolPlugin {
           // "Tuist external packages"); change both together.
           "-fcikernel", "-fmetal-math-mode=fast", "-fmetal-math-fp32-functions=fast",
         ] + inputs.map(\.path) + ["-o", output.path],
-        inputFiles: inputs + [header],
+        inputFiles: inputs + headers,
         outputFiles: [output]
       )
     }

@@ -1,0 +1,1914 @@
+[
+  {
+    "case": "gk4-compact-fit-79dc41573961",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-28adfc2226ba",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-750f2b4c676b",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-11f2434c6687",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-ef3a909c74b4",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-2aedc0fd2e9c",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-c696322986f5",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-ff5277de320e",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-a811bc1d7eab",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-b14d6dab4fa7",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-af8dfb047cbf",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-5506df1ccbcf",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-fe7a5cc3c84c",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-3a4cdbdfd7c9",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-validation-80729e667997",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-dad34849a22d",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-931fd6048930",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-fit-d92b667ee28c",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-133c9cf9cbda",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-53bbbd2b1c26",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-bd56bcb3174b",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-74f6d4565347",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-314354f2e649",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-b4c261b51363",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-5bc6e705306b",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-3608615f5e7a",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-c94952e69734",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-329a6a80c4ec",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-ae0a525447c3",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-8054061274af",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-747597e72148",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-validation-6b3952eaaf3e",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-f8d1d7bad202",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-91b02b914ed4",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-fit-de9e87f75b9f",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-de0d152d44bb",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-dde5ac9ef564",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-c27386cc5c46",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-87be4fff8351",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-138cf668626c",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-6ffa1be5ba05",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-4684c84a83e9",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-38ca334e7822",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-88d7f685cd5b",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-f6e5dbff4d21",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-6e631d8f9a0f",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-84a1420dab41",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-8642b1cd9d91",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-validation-5e4164728d9e",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-f6c27cc0b77f",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-3ba7c82af5fe",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-fit-ade8a2791553",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-cfc6e1679994",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-49e908f3beb1",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-495c00af07a5",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-02415b6ca6bc",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-3ee94254d044",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-d2e60d3c15c0",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-27b1c535c76b",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-d278483f9a94",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-bf1e3660ec70",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-d948f78e272b",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-c6a5a0c74bad",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-00f9ff78c1bf",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-84f63414d560",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-validation-f684ab11ab12",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-b1fae2e12793",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-4e7ce6708772",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-fit-0bdcd8a36b55",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-8843981add8f",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-b621fd49b6df",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-2b3fc390df4b",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-742d6b1a9eba",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-e55b2fc5c7c9",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-55fb51542ce9",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-1ba6a97de1f4",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-2ed499142105",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-df5264ccbddc",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-8905b17a72e7",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-4609f4f168ec",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-284b5cd4f5ab",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-da17d340a48c",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-1957caf8c629",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-97c1b9c13c26",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-0c174a7a1f46",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-dcae1a161318",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-1b3fd56e75d9",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-865319c3b662",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-f0d4e58bbd30",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-4183d8655f03",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-5ffd62e33633",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-fae698f0f62b",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-91f82daf7f88",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-b14f38342b71",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-b90bfbb26d88",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-e8ef9ff31192",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-63237c310c0a",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-fc6f8d2e6f6a",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-b15eb22a01f8",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-9887878111bc",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-5a21d606f82a",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-395311164578",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-70d779a5a1c4",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-e81fdb9cf7c2",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-bca77e27d798",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-08baf2aba6ec",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-07aead4d7cfc",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-a5dba08d731e",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-f212fb2ac403",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-f1ed51203a4e",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-5ee655cd3938",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-63eaea2dcdb0",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-e6acf11b2e6a",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-48bf5cbf836a",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-a3fd40a927e2",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-d46052caf526",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-4dbd16f61b72",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-808117fe73d6",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-7c879c558833",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-7b4437e439a7",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-59f1781113a9",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-975b97581c19",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-ea7c7401a72a",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-10681f8c8156",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-52ea3c5da4ae",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-8ac655edd2dc",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-41cc5e2d799a",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-f0674d831516",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-73cd35bba87c",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-d786fa0047fb",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-7a515d242759",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-46169d155ecd",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-15ebada8b703",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-d0941306498c",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-3dd3f6ef5b29",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-c60a6fb05ee8",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-b056db8162a7",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-e489b24247db",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-f4d70636c662",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-821c4d3ebed2",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-855494a70146",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-c0bd7ab0bac5",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-48ae92821ae6",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-a0e6478e1fa8",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-eba6a2cc431b",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-36989d308e99",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-82066bcd6c22",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-c7df72833276",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-f56c31acb1e8",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-ebc1bca86d17",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-c86062cbcf7c",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-79f869997593",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-validation-be5dd486b7c0",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-65d79d5f4322",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-23b95ca4a8d3",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-0c7dc31ec275",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-1d2d2e4d13bc",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-b0b92b94cafe",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-c9b75970d1f1",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-f6dd2e8c1d27",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-8a829736ac2c",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-d4a8a86ab748",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-accaafe4dd93",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-15d2ffe2a8b6",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-d12042faeb4d",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-346bd7b30e4a",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-ac127f068077",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-8e0b4faec69b",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-9a0e6e46837f",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-61615712b1db",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-818e334d8ca0",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-be2f9c4d79d0",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-fit-80cb6fcd6bc1",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-1b16d6c63686",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-57f61e1a743c",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-49e7845e2a02",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-validation-3bf304a13536",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-706e96d58514",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-fit-3a4640e41eb8",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-571e8221ca0c",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-302b15b95ae0",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-5c875ad245c4",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-validation-bd0124d1fe1c",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-6734c354439f",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-fit-43cb96f959fb",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-fdc35f7b687f",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-7fc716582789",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-48084176af0b",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-validation-c51a3b1fe2dd",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-6f274055828f",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-fit-eb7bd3dd231b",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-9c5b593e1985",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-1d8ed21bcf0b",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-ec29f1533e54",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-validation-b53cbb0c519c",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-63169a11731b",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-fit-8eeeb18a2ffb",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-f434f11cd277",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-153ffbd3dfe1",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-e8641366b1af",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-validation-946086de411a",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-606db94ea662",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-fit-1ef1ba15bcba",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-88a7a7c04962",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-94442c4e7af7",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-53e2e0759f1f",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-validation-f06835d26ef7",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-23db94a65aa6",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-fit-e15380994e56",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-757f9061ea38",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-3e9a7050ba02",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-83036d1fa22f",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-validation-3345b294d5ad",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-8493438e2d4c",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-fit-36cf1396b105",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-e8ad7808f486",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-8ea56ec110c6",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-457457e21e0a",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-789ac3c06dab",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-91e8495ec6c4",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-b0b3f7f74bfc",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-4a5c8aa65974",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-35e1761863a9",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-fadfc0ec2029",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-a7985501c4cd",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-validation-6c6f7861b972",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-4c6230b8c1de",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-561826c8b2a6",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-6a89bf871e10",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-aba83c654488",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-20a681f54c89",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-39dadc4fcd0d",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-f4267a10f8ae",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-fit-645857e9081b",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-d0432e6fcac4",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-fit-6c97fbf82a30",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-fit-446ee52b0029",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-fit",
+    "split": "calibration"
+  },
+  {
+    "case": "gk4-compact-validation-eeb4a028a006",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-ecfb55eb4ae6",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  },
+  {
+    "case": "gk4-compact-validation-690302fef780",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk4-compact-validation-f9ee1a6d0b3b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "compact-validation",
+    "split": "validation"
+  }
+]

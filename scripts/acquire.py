@@ -8,7 +8,12 @@ import json
 from pathlib import Path
 import shutil
 import subprocess
+import sys
 import xml.etree.ElementTree as ET
+
+import contrast_plan
+import curve_primary_plan
+import light_plan
 
 ROOT = Path(__file__).resolve().parents[1]
 CRS = '{http://ns.adobe.com/camera-raw-settings/1.0/}'
@@ -53,17 +58,37 @@ def lua_string(text):
   return '[' + equals + '[' + text + ']' + equals + ']'
 
 
-def prepare(output, catalog, smoke):
+CHART_STUDIES = {
+    light_plan.EDITION: ('--light', light_plan.plan),
+    curve_primary_plan.EDITION: ('--curves-primaries', curve_primary_plan.plan),
+    contrast_plan.EDITION: ('--contrast', contrast_plan.plan),
+    contrast_plan.METER: ('--contrast-meter', lambda: contrast_plan.plan(contrast_plan.METER)),
+}
+
+
+def acquisition_plan(edition):
+  if edition in CHART_STUDIES:
+    plan = CHART_STUDIES[edition][1]()
+    data = json.dumps(plan, ensure_ascii=False, indent=2, sort_keys=True) + '\n'
+    return plan, hashlib.sha256(data.encode()).hexdigest()
+  require(edition in ('gk3-smoke', 'gk3-sdr'), 'Unknown acquisition edition')
+  path = ROOT / 'acquisition/plan.json'
+  return read(path), digest(path)
+
+
+def prepare(output, catalog, edition):
   output = output.resolve()
   require(catalog.is_file(), 'Catalog must exist')
   output.mkdir(parents=True, exist_ok=False)
   sources = output / 'sources'
-  subprocess.run([str(tool('chart-suite')), str(sources)], check=True)
-  historical = next(c for c in read(ROOT/'studies/replay--basic/cases.json')['cases'] if c['id'] == 'v2-chart-neutral')
-  shutil.copyfile(ROOT / historical['input'], sources / 'historical-rgb.tif')
-  plan = read(ROOT / 'acquisition/plan.json')
+  options = [CHART_STUDIES[edition][0]] if edition in CHART_STUDIES else []
+  plan, plan_hash = acquisition_plan(edition)
+  subprocess.run([str(tool('chart-suite')), str(sources), *options], check=True)
+  if not options:
+    historical = next(c for c in read(ROOT/'studies/replay--basic/cases.json')['cases'] if c['id'] == 'v2-chart-neutral')
+    shutil.copyfile(ROOT / historical['input'], sources / 'historical-rgb.tif')
   selected = plan['cases']
-  if smoke:
+  if edition == 'gk3-smoke':
     probes = [next(c for c in selected if c['sourceID'] == 'rgb-fit' and c['parameters'] == params) for params in [
       {'Exposure2012': 1}, {'WhiteBalance': 'Custom', 'IncrementalTemperature': 50}, {'RedHue': 50},
       {'ToneCurveName2012': 'Custom', 'ToneCurvePV2012': ['0, 18', '255, 232']}]]
@@ -102,8 +127,8 @@ def prepare(output, catalog, smoke):
       require(record['settingsSHA256'] == original['settingsSHA256'], 'Repeat changed authored settings')
       record['reuseID'] = original['id']
       record['prepared'] = original['prepared']
-  manifest = dict(schema=1, edition='gk3-smoke' if smoke else 'gk3-sdr',
-                  catalog=str(catalog.resolve()), planSHA256=digest(ROOT/'acquisition/plan.json'),
+  manifest = dict(schema=1, edition=edition,
+                  catalog=str(catalog.resolve()), planSHA256=plan_hash,
                   baselineSHA256=digest(ROOT/'acquisition/neutral.xmp'),
                   generatorSHA256=digest(ROOT/'generators/chart-suite.swift'),
                   exporterSHA256=digest(ROOT/'acquisition/ReferenceExporter.lrplugin/Run.lua'), cases=records)
@@ -196,14 +221,15 @@ def register(run, study):
   destination = ROOT / 'studies' / study
   require(not destination.exists(), 'Study exists; do not replace frozen evidence')
   manifest = read(run/'cases.json')
-  require(manifest['planSHA256'] == digest(ROOT/'acquisition/plan.json'), 'Acquisition plan changed')
+  plan, plan_hash = acquisition_plan(manifest['edition'])
+  require(manifest['planSHA256'] == plan_hash, 'Acquisition plan changed')
   require(manifest['baselineSHA256'] == digest(ROOT/'acquisition/neutral.xmp'), 'Baseline changed')
   cases = manifest['cases']
-  planned = {c['id']: c for c in read(ROOT/'acquisition/plan.json')['cases']}
+  planned = {c['id']: c for c in plan['cases']}
   require(len({c['id'] for c in cases}) == len(cases), 'Duplicate acquisition case')
   for case in cases:
     require(case['id'] in planned and all(case.get(k) == v for k,v in planned[case['id']].items()), 'Case differs from frozen plan')
-  if manifest['edition'] == 'gk3-sdr':
+  if manifest['edition'] != 'gk3-smoke':
     require({c['id'] for c in cases} == set(planned), 'Full acquisition is incomplete')
   log = (run/'exports/acquisition.log').read_text()
   require(f'complete\t{len(cases)}\n' in log and 'failed\t' not in log, 'Acquisition is not complete')
@@ -308,7 +334,7 @@ def register(run, study):
   catalog['caseRegistrations'] += len(cases)
   catalog['assetBytes'] = sum(a['bytes'] for a in catalog['assets'].values())
   write(ROOT/'catalog.json', catalog)
-  subprocess.run(['python3', str(ROOT/'scripts/references.py'), 'verify'], check=True)
+  subprocess.run([sys.executable, str(ROOT/'scripts/references.py'), 'verify'], check=True)
   print(f'Registered {len(cases)} audited Lightroom exports as {study}')
 
 
@@ -316,10 +342,15 @@ def main():
   parser = argparse.ArgumentParser(description=__doc__)
   commands = parser.add_subparsers(dest='command', required=True)
   prep = commands.add_parser('prepare'); prep.add_argument('output', type=Path)
-  prep.add_argument('--catalog', required=True, type=Path); prep.add_argument('--smoke', action='store_true')
+  prep.add_argument('--catalog', required=True, type=Path)
+  subset = prep.add_mutually_exclusive_group()
+  prep.set_defaults(edition='gk3-sdr')
+  subset.add_argument('--smoke', dest='edition', action='store_const', const='gk3-smoke')
+  for edition, (option, _) in CHART_STUDIES.items():
+    subset.add_argument(option, dest='edition', action='store_const', const=edition)
   reg = commands.add_parser('register'); reg.add_argument('run', type=Path); reg.add_argument('--study', required=True)
   args = parser.parse_args()
-  if args.command == 'prepare': prepare(args.output, args.catalog, args.smoke)
+  if args.command == 'prepare': prepare(args.output, args.catalog, args.edition)
   else: register(args.run.resolve(), args.study)
 
 if __name__ == '__main__': main()

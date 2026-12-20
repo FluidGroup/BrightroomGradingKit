@@ -12,13 +12,13 @@ let package = Package(
     .executable(name: "grading-compare", targets: ["GradingCompare"]),
   ],
   dependencies: [
-    .package(url: "https://github.com/FluidGroup/Brightroom", revision: "651dff49b51a311a0a4a07850574d8569ea4971e"),
+    .package(url: "https://github.com/FluidGroup/Brightroom", revision: "8094165bb5555f3da25d75c974dfcfa930fb0113"),
   ],
   targets: [
     .target(
       name: "BrightroomGradingKit",
       dependencies: [.product(name: "BrightroomParametric", package: "Brightroom")],
-      exclude: ["Kernels/ColorAdjustmentWorkingSpace.metalh"],
+      exclude: ["Kernels/ColorAdjustmentWorkingSpace.metalh", "Kernels/BitmapLightFit.metalh"],
       resources: [.process("Resources")],
       plugins: [.plugin(name: "BuildGradingKernels")]
     ),

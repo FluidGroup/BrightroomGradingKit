@@ -236,7 +236,10 @@ for path in ['Sources/BrightroomParametric', 'Sources/BrightroomColorAdjustmentK
 grading_flags = []
 if args.grading_products:
   grading_products = args.grading_products.resolve()
-  objects = sorted((grading_products/'BrightroomGradingKit.build').glob('*.o'))
+  # Swift Build emits a single linked object alongside the Swift modules.
+  # The earlier SwiftPM backend emits one object per source file.
+  linked = grading_products/'BrightroomGradingKit.o'
+  objects = [linked] if linked.is_file() else sorted((grading_products/'BrightroomGradingKit.build').glob('*.o'))
   require(bool(objects), 'Build BrightroomGradingKit before passing --grading-products')
   grading_root = next((p for p in grading_products.parents
     if (p/'Sources/BrightroomGradingKit').is_dir() and (p/'Package.swift').is_file()), None)
@@ -249,7 +252,11 @@ if args.grading_products:
     'resources': {str(p.relative_to(grading_products)): digest(p)
       for p in sorted((grading_products/'BrightroomGradingKit_BrightroomGradingKit.bundle').rglob('*')) if p.is_file()},
   }, indent=2)+'\n')
-  grading_flags = ['-I', grading_products/'Modules', *objects]
+  grading_flags = ['-I', grading_products if linked.is_file() else grading_products/'Modules', *objects]
+  if linked.is_file():
+    # The debug Swift Build accessor looks next to the executable by default.
+    # This renderer lives with Brightroom's Xcode products instead.
+    env['PACKAGE_RESOURCE_BUNDLE_PATH'] = str(grading_products)
 else:
   calibrated_modes = {'calibrated', 'calibrated-light', 'tonal', 'adaptive', 'adaptive-no-grain'}
   require(not any(set(neutral_modes.get(c['id'], modes_for(c))) & calibrated_modes for c in selected),

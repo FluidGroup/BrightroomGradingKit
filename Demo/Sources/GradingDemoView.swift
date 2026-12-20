@@ -246,7 +246,7 @@ struct GradingDemoView: View {
         .font(.subheadline.weight(.semibold))
         .foregroundStyle(.orange)
 
-      Text("Mapped settings use Brightroom’s algorithms, not Adobe’s. White balance, profiles, masks, grain and other unsupported settings are not applied. This is not a Lightroom-matching render.")
+      Text("XMP Lab approximates settings with Brightroom and GradingKit. The preview skips unsupported settings such as profiles, masks, white balance and grain.")
         .font(.footnote)
         .foregroundStyle(.secondary)
 

@@ -12,6 +12,12 @@ static float exposureShoulder(float value, float gain, float shoulder) {
 
 extern "C" { namespace coreimage {
 
+  // Core Image uses the argument when matching graph nodes. It must never
+  // affect the sample, including extended color values and transparency.
+  float4 brightroomCacheScope(sample_t source, float4 cacheKey) {
+    return source;
+  }
+
   float4 gradingExposure(sample_t source, float ev, float shoulder) {
     if (source.a <= 0.0f) return source;
     const float3 rgb = unpremultiply(source).rgb;

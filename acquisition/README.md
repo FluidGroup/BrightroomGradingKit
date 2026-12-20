@@ -37,6 +37,65 @@ The eight smoke conditions cover neutral inputs, Exposure, TIFF White Balance, a
 
 Only registered source/output TIFFs, authored/resolved XMP, ICC, parent links and provenance enter `assets/` and `studies/`. Prepared copies, catalogs, plugin jobs, compiled tools and acquisition workspaces remain under ignored `.tmp/`. No archive is committed. Keep the live acquisition workspace until registration is verified.
 
+## Compact curve and primary study
+
+The follow-up study [gk4-curves-primaries](../studies/gk4-curves-primaries/provenance.json)
+was exported using Lightroom Classic 16.1 with Camera Raw settings 19.1 and
+Process Version 15.4. Its 241 conditions cover two 128 × 64 developed RGB
+charts. The 16.1 smoke rerun first matched the decoded 16-bit pixels of
+all eight registered 16.0 smoke exports. The smoke rerun was a local check
+and contributes no extra registrations.
+
+Use a fresh run directory, a separate research catalog and a new study ID
+for a repeat. The first command prints the frozen plan digest. The command
+after the comment requires a completed Lightroom job using the same plug-in
+steps as above.
+
+```sh
+python3 scripts/curve_primary_plan.py | shasum -a 256
+python3 scripts/acquire.py prepare .tmp/curves-repeat --curves-primaries \
+  --catalog '/absolute/path/to/Research.lrcat'
+# Run GradingKitCapture.lrplugin in Lightroom Classic.
+python3 scripts/acquire.py register .tmp/curves-repeat --study curves-repeat
+python3 scripts/references.py verify
+```
+
+The plan SHA-256 is `fc4db47f84f812aa002676c41ff45b85d60f217807e6b31828e92e71745400a3`.
+Each split has its own neutral export and a distinct source hash. The
+[measurement report](../docs/calibration/curves-and-primaries.md) explains
+which cases were used for fitting and which cases were set aside.
+
+## Contrast and metering studies
+
+The [contrast study](../studies/gk5-contrast/provenance.json) contains 263
+exports from 71 sources. The [metering study](../studies/gk5-contrast-meter/provenance.json)
+adds 200 exports from 94 sources. Both use tagged 128 × 64 RGB inputs,
+Lightroom Classic 16.1, Camera Raw settings 19.1 and Process Version 15.4.
+The [contrast report](../docs/calibration/contrast.md) explains the splits
+and the paired-neutral comparisons.
+
+For a repeat, run each job separately with the research catalog open.
+Unregister the first copy of the plug-in before loading the second job.
+Keep the original study IDs for the frozen captures.
+
+```sh
+python3 scripts/acquire.py prepare .tmp/contrast-repeat --contrast \
+  --catalog '/absolute/path/to/Research.lrcat'
+# Run the contrast job's GradingKitCapture.lrplugin in Lightroom Classic.
+python3 scripts/acquire.py register .tmp/contrast-repeat --study contrast-repeat
+
+python3 scripts/acquire.py prepare .tmp/meter-repeat --contrast-meter \
+  --catalog '/absolute/path/to/Research.lrcat'
+# Run the meter job's GradingKitCapture.lrplugin in Lightroom Classic.
+python3 scripts/acquire.py register .tmp/meter-repeat --study meter-repeat
+python3 scripts/references.py verify
+```
+
+`scripts/contrast_plan.py` defines both case lists. The acquisition tests
+compare the plan digests, source splits and parent links to the registered
+records. Each provenance file identifies the exact generator revision by
+SHA-256. The metering extension preserves the original contrast charts.
+
 ## Work without Lightroom
 
 The frozen corpus, generated calibration models and Brightroom rendering can be used without an Adobe installation. macOS/Xcode are currently needed for the supplied ImageIO/Core Image comparator and Brightroom rendering path; this is not a claim of Linux rendering support.
@@ -58,3 +117,17 @@ All 920 requested conditions were captured and registered. The full study has 69
 Forty-two nonneutral Vignette exports omit the requested zero-valued Highlights control because Amount is positive or Style is Paint Overlay. The audit records `omittedInactiveSettings`; only a missing **zero** in these inactive contexts is accepted. Missing active values, changed values and missing nonzero requests still fail registration. This matches [Adobe's documented applicability](https://helpx.adobe.com/lightroom-classic/desktop/process-and-develop-photos/retouch-photos.html): Highlights applies only to negative Amount in Highlight/Color Priority styles. Three explicitly authored Highlights=75 probes in Paint Overlay retain the value but are marked `inactiveRequestedControls`; they must not be treated as evidence that this control affects Paint Overlay pixels.
 
 The first strict audit and every original export remain in the local acquisition workspace. Portable source bytes, requested/resolved settings, ICC and omission records are retained in the study. Brightroom's neutral and Exposure +1 replay completed with two renders/comparisons and zero processing failures; the measured Exposure mismatch is retained, not presented as compatibility.
+
+## Bitmap Highlights and Shadows
+
+Use a dedicated research catalog. Choose a fresh job directory and a
+unique study name for each repeat. The [frozen plan](../scripts/light_plan.py)
+covers 21 synthetic RGB sources with 570 conditions.
+
+```sh
+python3 scripts/acquire.py prepare .tmp/light-repeat --light \
+  --catalog '/absolute/path/to/Research.lrcat'
+# Run this job's GradingKitCapture.lrplugin in Lightroom Classic.
+python3 scripts/acquire.py register .tmp/light-repeat --study light-repeat
+python3 scripts/references.py verify
+```

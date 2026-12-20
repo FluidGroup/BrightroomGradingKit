@@ -18,6 +18,9 @@ struct GradingSetupIntegrationTests {
       .init(testDescription: "Exposure", feature: AnyImageEffect(ExposureFeature(ev: 1))) {
         $0.replace(ExposureFeature.self, with: $1.exposure)
       },
+      .init(testDescription: "Contrast", feature: AnyImageEffect(ContrastFeature(lightroomAmount: 60))) {
+        $0.replace(ContrastFeature.self, with: $1.contrast)
+      },
       .init(testDescription: "Vibrance", feature: AnyImageEffect(VibranceFeature(amount: 65))) {
         $0.replace(VibranceFeature.self, with: $1.vibrance)
       },

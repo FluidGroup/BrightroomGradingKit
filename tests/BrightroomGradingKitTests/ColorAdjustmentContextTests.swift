@@ -28,6 +28,7 @@ struct ColorAdjustmentContextTests {
     case colorCalibration
     case colorGrading
     case exposure
+    case contrast
 
     var testDescription: String { rawValue }
 
@@ -35,6 +36,7 @@ struct ColorAdjustmentContextTests {
       switch self {
       case .toneCurve: AnyImageEffect(RenderingFixtures.makeToneCurve())
       case .exposure: AnyImageEffect(ExposureFeature(ev: 1))
+      case .contrast: AnyImageEffect(ContrastFeature(lightroomAmount: 65))
       case .colorMixer: AnyImageEffect(ColorAdjustmentContextTests.mixer)
       case .calibratedColorMixer: AnyImageEffect(ColorMixerFeature(
         bands: ColorAdjustmentContextTests.mixer.bands))

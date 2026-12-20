@@ -93,16 +93,20 @@ struct Audit: Decodable {
 }
 
 var arguments = CommandLine.arguments
-let historical = arguments.suffix(2) == ["--study", "gk3-sdr"]
-if historical { arguments.removeLast(2) }
+let requestedStudy = arguments.dropLast().last == "--study" ? arguments.last : nil
+if requestedStudy != nil { arguments.removeLast(2) }
 let curvePrimary = arguments.count > 4 ? CurvePrimaryStudy(rawValue: arguments[4]) : nil
+let contrast = arguments.count > 4 && arguments[4] == "contrast"
 guard [6, 8].contains(arguments.count),
       ["calibration", "validation"].contains(arguments[3]),
       ["exposure", "joint", "blacks", "negative-whites", "vibrance"].contains(arguments[4])
-        || curvePrimary != nil,
-      !historical || (arguments[3] == "validation" && curvePrimary != nil && curvePrimary != .combined),
+        || contrast || curvePrimary != nil,
+      requestedStudy == nil
+        || (contrast && (requestedStudy == "gk3-sdr" || requestedStudy == "gk5-contrast-meter"))
+        || (requestedStudy == "gk3-sdr" && arguments[3] == "validation"
+          && curvePrimary != nil && curvePrimary != .combined),
       let shoulder = Double(arguments[5]) else {
-  print("Usage: grading-compare <corpus-root> <new-output.json> <calibration|validation> <exposure|joint|blacks|negative-whites|vibrance|parametric-curve|color-calibration|shadow-tint|primaries-and-curve> <shoulder> [--samples|--calibration-samples <new-directory>] [--study gk3-sdr]")
+  print("Usage: grading-compare <corpus-root> <new-output.json> <calibration|validation> <exposure|contrast|joint|blacks|negative-whites|vibrance|parametric-curve|color-calibration|shadow-tint|primaries-and-curve> <shoulder> [--samples|--calibration-samples <new-directory>] [--study gk3-sdr|gk5-contrast-meter]")
   throw ComparisonError.usage
 }
 let root = URL(fileURLWithPath: arguments[1])
@@ -121,7 +125,8 @@ if arguments.count == 8 {
   samplesURL = directory
 }
 let decoder = JSONDecoder()
-let directory = root.appending(path: curvePrimary == nil || historical ? "studies/gk3-sdr" : "studies/gk4-curves-primaries")
+let defaultStudy = contrast ? "gk5-contrast" : (curvePrimary == nil ? "gk3-sdr" : "gk4-curves-primaries")
+let directory = root.appending(path: "studies").appending(path: requestedStudy ?? defaultStudy)
 let study = try decoder.decode(Study.self, from: Data(contentsOf: directory.appending(path: "cases.json")))
 let references = try decoder.decode(References.self, from: Data(contentsOf: directory.appending(path: "references.json")))
 let audits = try decoder.decode([String: Audit].self, from: Data(contentsOf: directory.appending(path: "case-audit.json")))
@@ -152,7 +157,7 @@ func metrics(_ differences: [Float]) -> (mae: Double, p99: Float) {
 var setup = AdjustmentRendering.Setup()
 let grading = GradingImplementation(exposureShoulder: shoulder)
 grading.install(into: &setup)
-let gradingName = curvePrimary != nil || arguments[4] == "vibrance"
+let gradingName = curvePrimary != nil || contrast || arguments[4] == "vibrance"
   ? "grading-\(arguments[4])" : "grading-shoulder-\(shoulder)"
 let selections: [(String, AdjustmentRendering)] = [
   ("standard", .standard),
@@ -162,6 +167,7 @@ var results: [Measurement] = []
 let controls: [String: Set<String>] = [
   "exposure": ["Exposure2012"], "joint": ["Highlights2012", "Shadows2012"],
   "vibrance": ["Vibrance"],
+  "contrast": ["Contrast2012"],
   "blacks": ["Blacks2012"], "negative-whites": ["Whites2012"],
 ]
 let allowed = controls[arguments[4]]
@@ -199,6 +205,8 @@ for item in study.cases where item.role == arguments[3] {
   let feature: AnyImageEffect
   if let curvePrimary {
     feature = try curvePrimary.feature(parameters)
+  } else if contrast {
+    feature = AnyImageEffect(ContrastFeature(lightroomAmount: parameters["Contrast2012"]!))
   } else if arguments[4] == "vibrance" {
     feature = AnyImageEffect(VibranceFeature(amount: parameters["Vibrance"]!))
   } else if arguments[4] == "blacks" {
@@ -233,6 +241,8 @@ for item in study.cases where item.role == arguments[3] {
     let identity: AdjustmentRendering.Identity
     if name == gradingName, let curvePrimary {
       identity = curvePrimary.identity(grading, installed: selection)
+    } else if name == gradingName, contrast {
+      identity = grading.contrast.identity
     } else {
       identity = arguments[4] == "vibrance" && name == gradingName ? grading.vibrance.identity : selection.identity
     }

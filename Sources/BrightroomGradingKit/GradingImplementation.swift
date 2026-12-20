@@ -2,6 +2,15 @@ import BrightroomParametric
 import CoreImage
 import Foundation
 
+extension ContrastFeature {
+
+  /// Converts Contrast2012 units to the common offset. Install the grading
+  /// implementation to select the image-dependent response.
+  public init(lightroomAmount amount: Double) {
+    self.init(value: amount / 100)
+  }
+}
+
 extension SaturationFeature {
 
   /// Converts XMP units only; install GradingImplementation to select its calibrated response.
@@ -41,6 +50,7 @@ public struct GradingImplementation: Sendable {
 
   public func install(into setup: inout AdjustmentRendering.Setup) {
     setup.replace(ExposureFeature.self, with: exposure)
+    setup.replace(ContrastFeature.self, with: contrast)
     setup.replace(SaturationFeature.self, with: saturation)
     setup.replace(VibranceFeature.self, with: vibrance)
     setup.replace(ParametricCurveFeature.self, with: parametricCurve)
@@ -73,6 +83,14 @@ public struct GradingImplementation: Sendable {
         }
         return output.cropped(to: image.extent)
       }
+    }
+  }
+
+  /// SDR contrast with a pivot measured over the feature's input.
+  public var contrast: AdjustmentRendering.Implementation<ContrastFeature> {
+    Self.implementation("contrast", version: "1", calibration: "gk5-contrast-v1") { feature, image, _ in
+      guard feature.value.isFinite, feature.value != 0 else { return image }
+      return try ContrastRecipe.apply(to: image, strength: min(1, max(-1, feature.value)))
     }
   }
 

@@ -24,6 +24,7 @@ undo history.
 | Feature | Calculation |
 | --- | --- |
 | Exposure | Calibrated positive-EV curve in linear ROMM RGB, preserving the middle channel's position between extrema; default shoulder 0.75. Negative EV retains gain. |
+| Contrast | Image-dependent pivot and separate positive and negative curves. [Measurements, cost and limitations](docs/calibration/contrast.md). |
 | Saturation | Measured RGB response atlas |
 | Vibrance | Independent Lightroom Classic SDR response at nine amounts, including zero. [Capture, validation and reproduction](docs/calibration/vibrance.md). |
 | ParametricCurve | Four overlapping regions with three movable splits. [Measured tone model](docs/calibration/curves-and-primaries.md). |
@@ -38,9 +39,12 @@ undo history.
 
 The installer does not replace ordinary `GrainFeature`. Its slot remains
 available to hosts. Other Brightroom types retain their standard recipes.
-When combining the two new Features, put Color Calibration before Parametric
-Curve to match the measured order. The three `lightroomAmount:` convenience
-initializers only convert units; they do not choose an implementation.
+Put Color Calibration before Parametric Curve to match the measured order.
+The four `lightroomAmount:` convenience initializers convert units. The
+host's setup selects the implementation. For example, use
+`ContrastFeature(lightroomAmount: -8)` for an XMP `Contrast2012` of −8.
+To install only this calculation, call
+`setup.replace(ContrastFeature.self, with: grading.contrast)`.
 
 The old backend-wide protocol and per-Feature algorithm selectors are gone.
 See Brightroom's `docs/adjustment-rendering.md` for the typed setup, coverage,
@@ -53,6 +57,9 @@ The seven original models, their readers and specialized Swift/Metal moved here 
 changing model bytes. They total **16,984,622 bytes / 16.20 MiB**, plus compiled
 kernels. The additional Vibrance atlas occupies 3,442,267 bytes. The primary
 model uses 257 compiled samples expanded to a shared 32 KiB table on first use.
+Contrast reuses this table and reduces a guide of up to 512 pixels on its
+long side to a single cached statistic. Nonzero contrast reads the entire
+feature input even when rendering a tile. Zero bypasses the measurement.
 Parametric Curve is analytic. [Provenance and hashes](calibration-provenance.md) distinguish migration
 parity from Lightroom fidelity.
 
@@ -61,7 +68,7 @@ metallibs, or a Tuist host's `default.metallib`) belong to the runtime product.
 The example, comparison executable, frozen test output and
 `tools/LightroomComparison/`, `docs/calibration/` and the
 `assets/`, `studies/`, `acquisition/` research corpus are excluded. SwiftPM
-still fetches the repository, including the 2.51 GiB research corpus.
+still fetches the repository, including the 2.55 GiB research corpus.
 
 Installed operations return lazy `CIImage` graphs and preserve extent,
 premultiplied alpha and float/wide-gamut behavior. They do not add input
@@ -75,6 +82,7 @@ throw. They never become identity or a standard fallback. Immutable models and
 kernels may be shared; per-frame image/time/scale/Feature state is not shared.
 Per-Feature identity includes implementation version and calibration revision:
 Exposure is version 3 (`gk3-sdr-positive-exposure-v1`) and includes its shoulder.
+Contrast uses version 1 (`gk5-contrast-v1`).
 Vibrance, Parametric Curve and Color Calibration use version 1 with
 `gk3-sdr-vibrance-v1`, `gk4-curves-primaries-curve-v1` and
 `gk4-curves-primaries-color-v1`, respectively. The twelve other migrated
@@ -153,8 +161,8 @@ command-line tests, use Swift Build (the SwiftPM 6.4 default) so the
 Brightroom mask shaders are compiled into the package resource bundle.
 
 The independent `brightroom-integration` CI job runs `GradingSetupIntegrationTests`,
-`GradingRenderingTests`, `ExposureCalibrationTests`, `CurvePrimaryCalibrationTests`
-and `ColorAdjustmentContextTests` on macOS and iOS. All sixteen installed Features
+`GradingRenderingTests`, `ExposureCalibrationTests`, `CurvePrimaryCalibrationTests`,
+`ContrastCalibrationTests` and `ColorAdjustmentContextTests` on macOS and iOS. All seventeen installed Features
 are compared with explicit individual registration through graph, export and
 video-frame rendering. Selective installation, immutable configuration identity
 and the editor document's Undo/Redo are checked through public APIs. These are

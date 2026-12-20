@@ -61,9 +61,9 @@ struct GradingRenderingTests {
     let neutralJoint = try renderer.makeImage(from: input, feature: HighlightsShadowsFeature(highlights: 0, shadows: 0))
     #expect(pixel(input) == pixel(neutralExposure))
     #expect(pixel(input) == pixel(neutralJoint))
-    let contrast = ContrastFeature(value: 1.2)
-    let standard = try FeatureRenderer().makeImage(from: input, feature: contrast)
-    let delegated = try renderer.makeImage(from: input, feature: contrast)
+    let brightness = BrightnessFeature(value: 0.2)
+    let standard = try FeatureRenderer().makeImage(from: input, feature: brightness)
+    let delegated = try renderer.makeImage(from: input, feature: brightness)
     #expect(pixel(standard) == pixel(delegated))
   }
 

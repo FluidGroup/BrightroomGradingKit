@@ -20,6 +20,7 @@ nonisolated enum ColorCalibrationRecipe {
 
     let hue = CIVector(x: red.hue * 0.0033, y: green.hue * 0.0033, z: blue.hue * 0.0033)
     let saturation = CIVector(x: red.saturation * 0.004, y: green.saturation * 0.004, z: blue.saturation * 0.004)
+    let table = PrimaryToneSamples.table
     return try ColorAdjustmentKernelSpace.apply(to: image, kernelName: name) { input in
       guard let output = try kernel.get().apply(
         extent: input.extent,
@@ -32,9 +33,13 @@ nonisolated enum ColorCalibrationRecipe {
     }
   }
 
+}
+
+extension PrimaryToneSamples {
+
   /// Expand the fitted knots once into a linearly sampled, colorless strip.
   /// Store displacements so half-float contexts retain small corrections.
-  private static let table: CIImage = {
+  static let table: CIImage = {
     let inverse = PrimaryToneSamples.inverse
     let domain = inverse.indices.map { (1 - cos(.pi * Double($0) / Double(inverse.count - 1))) / 2 }
     let width = 4096

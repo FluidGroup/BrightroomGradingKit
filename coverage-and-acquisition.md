@@ -6,6 +6,13 @@ This is an inventory of the selected synthetic corpus, not a claim of matching B
 
 ## Follow-up measurements
 
+[The two contrast studies](docs/calibration/contrast.md) isolate
+`Contrast2012` across different gray levels, spatial patterns and colors in
+Lightroom Classic 16.1. They add 228 calibration settings, 70 held-out
+settings and 165 matched neutral controls. The comparison also covers 23
+single-control settings in `gk3-sdr`. Interactions with the other Light
+controls and the RAW pipeline remain open.
+
 [The 16.1 study](docs/calibration/curves-and-primaries.md) adds 140
 parametric-curve and 42 calibration-panel measurements for model development,
 57 held-out measurements and two neutral controls. The validation chart

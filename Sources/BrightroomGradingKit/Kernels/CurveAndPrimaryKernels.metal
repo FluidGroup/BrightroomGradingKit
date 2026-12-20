@@ -73,6 +73,13 @@ static float3 primaryTone(float3 rgb, coreimage::sampler table, bool inverse) {
   return extendSamples(line, line.samples + (inverse ? float2(a.r, b.r) : float2(a.g, b.g)));
 }
 
+// The first samples of the primary model are too steep for the contrast
+// meter near black. The dark-field measurements give a slope near 1.22.
+static float meterScene(float value, coreimage::sampler table) {
+  return mix(1.22f * value, value + primarySample(table, value).r,
+    smoothstep(0.0006f, 0.0016f, value));
+}
+
 extern "C" { namespace coreimage {
 
   float4 gradingParametricCurve(sample_t source, float4 first, float4 second, float3 split) {
@@ -85,6 +92,44 @@ extern "C" { namespace coreimage {
       parametricTone(x.y, first, second, split), 0.0f);
     const float3 result = decodeTone(extendSamples(line, encodeTone(y).xy));
     // Keep the original out-of-range residual in linear light.
+    return premultiply(float4(rgb + brightroom::linearROMMToP3(result - bounded), source.a));
+  }
+
+  float4 gradingContrastMeter(sampler image, sampler table) {
+    const float4 source = sample(image, samplerCoord(image));
+    if (source.a <= 0.0f) return float4(0.0f);
+    const float3 bounded = saturate(brightroom::linearP3ToROMM(unpremultiply(source).rgb));
+    // Meter the full channel range. The response itself uses the inset
+    // samples of hueLine, which give a biased estimate for saturated fields.
+    const float low = min(bounded.r, min(bounded.g, bounded.b));
+    const float high = max(bounded.r, max(bounded.g, bounded.b));
+    const float luma = dot(bounded, float3(0.30f, 0.59f, 0.11f));
+    const float weight = high > low ? saturate((luma - low) / (high - low)) : 0.0f;
+    const float gray = mix(meterScene(low, table), meterScene(high, table), weight);
+    const float exponent = 0.4741f - 0.37557f * log2(max(gray, 0.0f) + 1.0f / 4096.0f);
+    return float4(float3(exponent * source.a), source.a);
+  }
+
+  float4 gradingContrast(sample_t source, sample_t stats, float strength) {
+    if (source.a <= 0.0f) return source;
+    const float exponent = stats.a > 0.0f ? clamp(stats.r / stats.a, 0.45f, 5.0f) : 1.75f;
+    const float3 rgb = unpremultiply(source).rgb;
+    const float3 bounded = saturate(brightroom::linearP3ToROMM(rgb));
+    const HueLine line = hueLine(encodeTone(bounded));
+    const float2 x = decodeTone(float3(line.samples, 0.0f)).xy;
+    // Move the measured pivot to 1/2. The two halves are reflections.
+    // Positive amounts use a quadratic, negative ones a fractional curve.
+    const float2 t = pow(saturate(x), float2(1.0f / exponent));
+    const float2 edge = min(t, 1.0f - t);
+    float2 mapped;
+    if (strength > 0.0f) {
+      mapped = t + strength * edge * (2.0f * t - 1.0f);
+    } else {
+      const float2 lifted = edge / (1.0f + strength * (1.0f - 2.0f * edge));
+      mapped = select(lifted, 1.0f - lifted, t > 0.5f);
+    }
+    const float2 y = pow(saturate(mapped), float2(exponent));
+    const float3 result = decodeTone(extendSamples(line, encodeTone(float3(y, 0.0f)).xy));
     return premultiply(float4(rgb + brightroom::linearROMMToP3(result - bounded), source.a));
   }
 

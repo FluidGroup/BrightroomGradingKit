@@ -2,6 +2,12 @@
 
 Optional per-Feature calculations, calibration models and Lightroom research tools for Brightroom's host-owned setup; see [runtime design, usage and comparison results](runtime.md). The separate reference corpus contains synthetic charts, not photographic cases or RAW files. It does not claim Lightroom equivalence.
 
+[Contrast calibration](docs/calibration/contrast.md) uses a pivot that depends on
+the input image. Two Lightroom Classic 16.1 studies add 463 exports. Across
+70 held-out SDR conditions, mean response error fell from 0.214595 with
+standard Brightroom to 0.000249 with GradingKit. All six held-out 16.0
+conditions improved as well.
+
 [Parametric Curve and RGB Primary calibration](docs/calibration/curves-and-primaries.md)
 use 241 new Lightroom Classic 16.1 exports. On a separate SDR chart, all 55
 active validation settings reduced response error relative to standard
@@ -20,7 +26,7 @@ photographic, RAW or HDR holdout.
 ## Dataset
 
 - `assets/`: original TIFF, XMP and ICC bytes, deduplicated by SHA-256 filename.
-- `studies/` contains 24 historical studies and 3 registered captures, with cases, references, parent comparisons, audits and provenance.
+- `studies/` contains 24 historical studies and 5 registered captures, with cases, references, parent comparisons, audits and provenance.
 - `generators/`: the new synthetic chart suite plus four historical spatial/frequency chart generators, with source hashes. They support new acquisitions; byte-identical reproduction of every historical input has not been established.
 - `catalog.json`: asset inventory, study selection and excluded replay packs.
 - `.agents/skills/brightroom-grading-references/SKILL.md`: reusable curation and comparison workflow.
@@ -42,9 +48,10 @@ See [target coverage and acquisition plan](coverage-and-acquisition.md). The new
 
 [Acquisition instructions](acquisition/README.md) cover the 8-condition smoke job
 and the 920-condition, 15-source SDR plan (`gk3-smoke` and `gk3-sdr`), plus
-the 241-condition curve and primary study (`gk4-curves-primaries`).
-The complete corpus has 1,628 registrations, 4,323 assets and 2,691,189,095
-bytes (about 2.51 GiB). The largest asset is about 6.02 MiB. The original
+the 241-condition curve and primary study (`gk4-curves-primaries`) and the
+263- and 200-condition contrast studies (`gk5-contrast` and `gk5-contrast-meter`).
+The complete corpus has 2,091 registrations, 5,442 assets and 2,733,392,914
+bytes (about 2.55 GiB). The largest asset is about 6.02 MiB. The original
 459 registrations are unchanged.
 
 `tools/compare.swift` and `scripts/compare-study.py` compare host-rendered candidates against frozen references without Lightroom. They currently require macOS/Xcode; no Linux renderer is claimed.

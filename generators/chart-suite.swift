@@ -37,9 +37,64 @@ func write(_ name: String, _ width: Int, _ height: Int, _ sample: (Int, Int) -> 
   precondition(CGImageDestinationFinalize(writer))
 }
 
+let contrast = CommandLine.arguments.dropFirst(2).contains("--contrast")
+if contrast {
+  func gray(_ value: Double) -> [Double] { Array(repeating: value, count: 3) }
+  func wedge(_ name: String, _ field: (Int, Int) -> [Double]) throws {
+    try write(name, 128, 64) { x, y in
+      if y < 4 { return gray(Double(y * 128 + x) / 511) }
+      return field(x, y - 4)
+    }
+  }
+
+  for level in Array(stride(from: 0, through: 100, by: 5)) + [8, 24, 57, 82, 93] {
+    try wedge("gray-\(level)") { _, _ in gray(Double(level) / 100) }
+  }
+  for level in stride(from: 5, through: 95, by: 5) {
+    try wedge("step-\(level)") { _, y in gray(y * 100 < 60 * level ? 1 : 0) }
+  }
+  for i in 0..<12 {
+    try wedge("color-\(i)") { _, _ in
+      (0..<3).map { component in
+        let active = (component == i % 3) != (i % 6 >= 3)
+        return active ? (i < 6 ? 1 : 0.68) : (i < 6 ? 0 : 0.14)
+      }
+    }
+  }
+  for i in 0..<6 {
+    try wedge("mix-\(i)") { x, y in
+      let ramp = Double(x) / 127
+      switch i {
+      case 0: return gray(ramp)
+      case 1: return gray(ramp * ramp)
+      case 2: return gray(sqrt(ramp))
+      case 3: return gray(x < 64 ? 0.15 : 0.85)
+      case 4: return gray((x + y).isMultiple(of: 2) ? 0.15 : 0.85)
+      default: return gray(x < 64 ? 0.35 : 0.65)
+      }
+    }
+  }
+  for i in 0..<6 {
+    try wedge("check-\(i)") { x, y in
+      let u = (Double(x) + 0.5) / 128
+      let v = (Double(y) + 0.5) / 60
+      switch i {
+      case 0: return gray(y < 16 ? 0.87 : 0.04)
+      case 1: return gray(u < 0.27 ? 0.23 : 0.95)
+      case 2: return [0.9 * u, 0.85 * v, 0.25]
+      case 3: return [0.08, 0.15, 0.82]
+      case 4: return [0.96, 0.64, 0.21]
+      default:
+        let wave = 0.10 * cos(22 * .pi * v)
+        return [u * u, u + wave, v * (1 - u)]
+      }
+    }
+  }
+}
+
 // Compact charts keep large sweeps of global adjustments cheap to archive.
 // The validation chart samples the centres between grid values independently.
-if CommandLine.arguments.dropFirst(2).contains("--curves-primaries") {
+if contrast || CommandLine.arguments.dropFirst(2).contains("--curves-primaries") {
   for validation in [false, true] {
     func step(_ index: Int, count: Int) -> Double {
       validation ? (Double(index) + 0.5) / Double(count) : Double(index) / Double(count - 1)

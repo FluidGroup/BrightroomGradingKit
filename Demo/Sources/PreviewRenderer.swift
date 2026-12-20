@@ -11,6 +11,7 @@ actor PreviewRenderer {
   private let renderer: FeatureRenderer = {
     var setup = AdjustmentRendering.Setup()
     let grading = GradingImplementation()
+    setup.replace(ContrastFeature.self, with: grading.contrast)
     setup.replace(ParametricCurveFeature.self, with: grading.parametricCurve)
     setup.replace(ColorCalibrationFeature.self, with: grading.colorCalibration)
     setup.replace(VibranceFeature.self, with: grading.vibrance)

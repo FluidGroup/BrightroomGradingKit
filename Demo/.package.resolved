@@ -1,12 +1,12 @@
 {
-  "originHash" : "873be3ac479ded12db7571d367703f2788a193ca7e0ee8ee9e1fc0b2e0c5c1a9",
+  "originHash" : "7402531f1b5ab8649dfc3c182e8d0ebf15b9e4ba20e26ef3fdbf61efd8e727b0",
   "pins" : [
     {
       "identity" : "brightroom",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/FluidGroup/Brightroom",
       "state" : {
-        "revision" : "1ed052a3f5d6ef540250cc1733a4c70f5fe174e4"
+        "revision" : "8094165bb5555f3da25d75c974dfcfa930fb0113"
       }
     },
     {

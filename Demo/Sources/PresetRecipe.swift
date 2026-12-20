@@ -1,3 +1,4 @@
+import BrightroomGradingKit
 import BrightroomParametric
 import Foundation
 
@@ -51,7 +52,7 @@ struct PresetRecipe {
       effects.append(.init(ExposureFeature(ev: value)))
     }
     if let value = number("Contrast2012", range: -100...100), value != 0 {
-      effects.append(.init(ContrastFeature(value: value / 100)))
+      effects.append(.init(ContrastFeature(lightroomAmount: value)))
     }
     if let value = number("Highlights2012", range: -100...100), value != 0 {
       effects.append(.init(HighlightsFeature(value: -value / 100)))

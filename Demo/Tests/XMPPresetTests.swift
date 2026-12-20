@@ -63,6 +63,39 @@ struct XMPPresetTests {
     #expect(recipe.settings.first { $0.id == "ProcessVersion" }?.status == .metadata)
   }
 
+  @Test func contrastUsesTheAuthoredOffsetBetweenExposureAndHighlights() throws {
+    let preset = try parse("""
+      <rdf:Description xmlns:c="http://ns.adobe.com/camera-raw-settings/1.0/"
+        c:Highlights2012="-25" c:Contrast2012="-8" c:Exposure2012="0.5"/>
+      """)
+    let recipe = PresetRecipe(preset: preset)
+    try #require(recipe.effects.count == 3)
+    #expect(recipe.effects[0].base is ExposureFeature)
+    #expect((recipe.effects[1].base as? ContrastFeature)?.value == -0.08)
+    #expect(recipe.effects[2].base is HighlightsFeature)
+    #expect(recipe.settings.allSatisfy { $0.status == .approximate })
+    let neutral = try parse("""
+      <rdf:Description xmlns:c="http://ns.adobe.com/camera-raw-settings/1.0/" c:Contrast2012="0"/>
+      """)
+    #expect(PresetRecipe(preset: neutral).effects.isEmpty)
+  }
+
+  @Test func minimumContrastLiftsDarkGrayAndKeepsBothEndpoints() async throws {
+    let preset = try parse("""
+      <rdf:Description xmlns:c="http://ns.adobe.com/camera-raw-settings/1.0/" c:Contrast2012="-100"/>
+      """)
+    let space = try #require(CGColorSpace(name: CGColorSpace.sRGB))
+    let ramp = CIImage(bitmapData: Data([0, 0, 0, 255, 64, 64, 64, 255, 255, 255, 255, 255]),
+      bytesPerRow: 12, size: CGSize(width: 3, height: 1), format: .RGBA8, colorSpace: space)
+    let source = try #require(CIContext().createCGImage(ramp, from: ramp.extent, format: .RGBA8, colorSpace: space))
+    let output = try await PreviewRenderer().render(source: source, preset: preset)
+    let bytes = try #require(output.dataProvider?.data) as Data
+    // Standard contrast at −100 would flatten the entire ramp to a single gray.
+    #expect(bytes[0] <= 1)
+    #expect(bytes[4] > 70 && bytes[4] < 100)
+    #expect(bytes[8] >= 254)
+  }
+
   @Test func primaryCalibrationAndParametricCurveRenderInOrder() async throws {
     let preset = try parse("""
       <rdf:Description xmlns:c="http://ns.adobe.com/camera-raw-settings/1.0/"

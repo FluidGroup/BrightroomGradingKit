@@ -34,6 +34,7 @@ if measuredMixer || tonal || adaptive {
     setup.replace(BlacksFeature.self, with: grading.blacks)
   }
   if adaptive {
+    setup.replace(ContrastFeature.self, with: grading.contrast)
     setup.replace(HighlightsShadowsFeature.self, with: grading.highlightsShadows)
     setup.replace(SaturationFeature.self, with: grading.saturation)
     setup.replace(TextureFeature.self, with: grading.texture)
@@ -96,6 +97,7 @@ func curve(_ key: String) -> ToneCurve {
 var effects = [AnyImageEffect]()
 if partial {
   effects.append(AnyImageEffect(ExposureFeature(ev: number("Exposure2012"))))
+  effects.append(AnyImageEffect(ContrastFeature(value: number("Contrast2012") / 100)))
   if adaptive {
     effects.append(AnyImageEffect(HighlightsShadowsFeature(
       highlights: number("Highlights2012"), shadows: number("Shadows2012"))))
@@ -189,7 +191,7 @@ var evidence: [String: Any] = ["input": input.path, "inputSHA256": try hash(inpu
   "lightModel": measuredLight ? "Measured Whites/Blacks/Saturation; CI Highlights/Shadows" :
     (adaptive ? "Public spatial Highlights/Shadows, adaptive Whites, pointwise Blacks, measured global Saturation" :
       (tonal ? "Public adaptive Whites, pointwise Blacks; CI Highlights/Shadows/Saturation" : "CI Highlights/Shadows/Saturation")),
-  "approximatedInPartial": (measuredLight ? ["Whites/Blacks (no image adaptation)"] : (tonal ? ["Whites/Blacks approximation"] : [])) + (adaptive ? ["Texture (local RGB detail)", "Clarity (local contrast SDR approximation)", "Dehaze (scene and neighborhood SDR approximation)"] : []) + ["master point curve", "Mixer", "Highlights/Shadows", "Saturation", "sharpening", "vignette"] + (includeGrain ? ["Grain (texture statistics measured at 20/42/70; Brightroom seed)"] : []),
+  "approximatedInPartial": (measuredLight ? ["Whites/Blacks (no image adaptation)"] : (tonal ? ["Whites/Blacks approximation"] : [])) + (adaptive ? ["Texture (local RGB detail)", "Clarity (local contrast SDR approximation)", "Dehaze (scene and neighborhood SDR approximation)"] : []) + ["master point curve", "Mixer", "Contrast", "Highlights/Shadows", "Saturation", "sharpening", "vignette"] + (includeGrain ? ["Grain (texture statistics measured at 20/42/70; Brightroom seed)"] : []),
   "os": ProcessInfo.processInfo.operatingSystemVersionString]
 if measuredLight {
   evidence["lightTablesSHA256"] = try hash(URL(fileURLWithPath: CommandLine.arguments[5]))

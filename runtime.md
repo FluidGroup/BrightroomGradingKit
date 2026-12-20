@@ -143,10 +143,14 @@ build (`InstalledOutputTests`, which writes them only when
 
 ```sh
 mise exec -- \
-  python3 scripts/test-tuist-host.py 'platform=iOS Simulator,name=iPhone 17,OS=26.5'
+  python3 scripts/test-tuist-host.py 'platform=iOS Simulator,name=iPhone 18 Pro,OS=27.2'
 ```
 
 ## Verification and replay
+
+CI uses Xcode 27.2 with Swift 6.4 and the iOS 27.2 simulator. For the
+command-line tests, use Swift Build (the SwiftPM 6.4 default) so the
+Brightroom mask shaders are compiled into the package resource bundle.
 
 The independent `brightroom-integration` CI job runs `GradingSetupIntegrationTests`,
 `GradingRenderingTests`, `ExposureCalibrationTests`, `CurvePrimaryCalibrationTests`
@@ -170,7 +174,7 @@ swift run grading-compare "$PWD" /path/to/new-validation.json validation exposur
 swift run grading-compare "$PWD" /path/to/new-joint-calibration.json calibration joint 0.75
 swift run grading-compare "$PWD" /path/to/new-joint-validation.json validation joint 0.75
 xcodebuild -scheme BrightroomGradingKit-Package test \
-  -destination 'platform=iOS Simulator,name=iPhone 17,OS=26.5' \
+  -destination 'platform=iOS Simulator,name=iPhone 18 Pro,OS=27.2' \
   -parallel-testing-enabled NO -test-timeouts-enabled YES \
   -default-test-execution-time-allowance 180 -collect-test-diagnostics never \
   -skipMacroValidation -skipPackagePluginValidation

@@ -225,9 +225,7 @@ for index, directory in enumerate(registrations):
 shutil.copy2(repo/'Package.swift', out/'Package.swift')
 shutil.copy2(Path(__file__).parent.parent/'compare.swift', out/'compare.swift')
 for path in ['Sources/BrightroomParametric', 'Sources/BrightroomColorAdjustmentKernels',
-  'Plugins/BuildColorAdjustmentKernels', 'Plugins/BuildMaskKernels']:
-  if path == 'Plugins/BuildMaskKernels' and not (repo/path).exists():
-    continue
+  'Plugins/BuildColorAdjustmentKernels']:
   destination = out/path
   if sys.platform == 'darwin':
     # Keep independent source snapshots without duplicating data on APFS.

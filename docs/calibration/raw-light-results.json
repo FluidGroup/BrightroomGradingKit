@@ -1,0 +1,455 @@
+{
+  "description": "Uncompressed procedural Bayer inputs, 768 by 512. No photographic data.",
+  "reference": "Lightroom Classic 16.1, Process Version 15.4, 16-bit ProPhoto RGB TIFF",
+  "implementation": "Core Image on macOS 27.2.1, extended linear Display P3",
+  "ordinate": "Mean absolute D50 lightness error and mean CIE76 distance. Response subtracts each engine’s own neutral Lab before comparing.",
+  "referenceICC": "0a8ef7d1d958d98225b3b71d93d9e8e3cecd9c302e014973d025d2a977ecf27c",
+  "precision": "The comparison uses RGBAf for the first three paths. The half method changes only the working format to RGBAh.",
+  "methods": {
+    "standard": "Default RAW development, Brightroom adjustments",
+    "current": "Default RAW development, installed GradingKit adjustments",
+    "candidate": "Joint RAW development",
+    "half": "Joint RAW development at half precision"
+  },
+  "sets": {
+    "fields": {
+      "standard": {
+        "absolute_lightness_error": 6.249394,
+        "absolute_error": 6.507562,
+        "response_lightness_error": 5.983136,
+        "response_error": 6.161604
+      },
+      "current": {
+        "absolute_lightness_error": 6.649725,
+        "absolute_error": 6.85356,
+        "response_lightness_error": 6.114398,
+        "response_error": 6.265663
+      },
+      "candidate": {
+        "absolute_lightness_error": 1.313628,
+        "absolute_error": 1.517578,
+        "response_lightness_error": 1.247281,
+        "response_error": 1.373477
+      },
+      "half": {
+        "absolute_lightness_error": 1.313764,
+        "absolute_error": 1.517765,
+        "response_lightness_error": 1.24889,
+        "response_error": 1.37509
+      },
+      "settings": 204,
+      "jointLowerThanCurrent": {
+        "absolute_lightness_error": 194,
+        "absolute_error": 197,
+        "response_lightness_error": 183,
+        "response_error": 182
+      },
+      "controls": {
+        "base": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "both": [
+          0.0,
+          -100.0,
+          100.0
+        ],
+        "bright": [
+          3.0,
+          -94.0,
+          0.0
+        ],
+        "combo": [
+          0.55,
+          -38.0,
+          47.0
+        ],
+        "ev2h": [
+          2.0,
+          -100.0,
+          0.0
+        ],
+        "evm2s": [
+          -2.0,
+          0.0,
+          100.0
+        ],
+        "half": [
+          0.0,
+          -50.0,
+          0.0
+        ],
+        "high": [
+          2.0,
+          0.0,
+          0.0
+        ],
+        "hneg": [
+          0.0,
+          -100.0,
+          0.0
+        ],
+        "hpos": [
+          0.0,
+          100.0,
+          0.0
+        ],
+        "low": [
+          -2.4,
+          -12.0,
+          79.0
+        ],
+        "opens": [
+          0.0,
+          0.0,
+          50.0
+        ],
+        "opposite": [
+          -0.65,
+          44.0,
+          -38.0
+        ],
+        "rare": [
+          1.37,
+          -73.0,
+          24.0
+        ],
+        "small": [
+          0.0,
+          -14.0,
+          -6.0
+        ],
+        "sneg": [
+          0.0,
+          0.0,
+          -100.0
+        ],
+        "spos": [
+          0.0,
+          0.0,
+          100.0
+        ]
+      },
+      "meanAbsoluteLStarBySettingInMethodOrder": {
+        "base": [
+          1.414311,
+          1.414311,
+          0.371996,
+          0.370612
+        ],
+        "both": [
+          12.221341,
+          7.42466,
+          2.333937,
+          2.331234
+        ],
+        "bright": [
+          9.580773,
+          31.179641,
+          1.571995,
+          1.571207
+        ],
+        "combo": [
+          5.35211,
+          3.701255,
+          1.105588,
+          1.105598
+        ],
+        "ev2h": [
+          6.81764,
+          23.505129,
+          2.156809,
+          2.162395
+        ],
+        "evm2s": [
+          9.189626,
+          3.638655,
+          1.072237,
+          1.080105
+        ],
+        "half": [
+          3.914127,
+          3.353381,
+          1.111662,
+          1.105766
+        ],
+        "high": [
+          4.143771,
+          4.143771,
+          0.597508,
+          0.596222
+        ],
+        "hneg": [
+          6.622989,
+          6.882225,
+          1.893561,
+          1.893881
+        ],
+        "hpos": [
+          8.095428,
+          4.244637,
+          1.537889,
+          1.533934
+        ],
+        "low": [
+          8.249336,
+          2.638357,
+          0.803935,
+          0.81192
+        ],
+        "opens": [
+          4.366823,
+          2.497302,
+          0.935585,
+          0.935488
+        ],
+        "opposite": [
+          4.974225,
+          2.343203,
+          0.84351,
+          0.845256
+        ],
+        "rare": [
+          5.156367,
+          6.928501,
+          1.957303,
+          1.940487
+        ],
+        "small": [
+          1.831564,
+          1.504218,
+          0.835386,
+          0.83354
+        ],
+        "sneg": [
+          4.678332,
+          1.944213,
+          1.119524,
+          1.126449
+        ],
+        "spos": [
+          9.630937,
+          5.701868,
+          2.083248,
+          2.089892
+        ]
+      },
+      "methodOrder": [
+        "standard",
+        "current",
+        "candidate",
+        "half"
+      ],
+      "inputSets": [
+        "d1-t117",
+        "d1-t118",
+        "d1-t119",
+        "d1-t120",
+        "d1-t121",
+        "d1-t122",
+        "d2-t116",
+        "d2-t123",
+        "d2-t124",
+        "d2-t125",
+        "d2-t126",
+        "d2-t127"
+      ],
+      "inputMosaicSHA256": {
+        "d2-t116": "770d77522778ec4ec222c0199cc357e0e499949c3ddb9c86e10854ca6083e0a9",
+        "d1-t117": "20672a921a3197f6d335cc8333a2d32211a00421dae9e4f6deb3cefc22dfa566",
+        "d1-t118": "5d1a84eb3927bff63b475fb8bfa6720e54bb72d9634b27448d732374f0105dc4",
+        "d1-t119": "3a61eda38cf70dc103c3894210b112dc624a54f5f8c8f2b1e534df462dd687a7",
+        "d1-t120": "bd6599bd02512565e731a569efbbdce28f79ced1a62dbdb312e5d09ee2acfb9e",
+        "d1-t121": "41ccc79b642f214edd9ce5fa4e7af0ba037ef447cfdf5bbd35317ac2faaa0aae",
+        "d1-t122": "0776e483b22d53418b6fbd9c38e7ebb4122b86c453b8add596d99f3c22952dbc",
+        "d2-t123": "e5d1d189e592c22429faebeb21f0ae6ac1c7dbf3b9290aaee15476cc67e8056c",
+        "d2-t124": "24a08e2f17044b7f4da20db40617dd56d701874155fbd777063cc5a36006edc3",
+        "d2-t125": "a115cfa8c77a42769e3e6ac5db87dd674e995e7efa91feacba78071c9c7c1ea3",
+        "d2-t126": "f8dd3dc110cc74d679358dbf36970d3486b87938efb62bd99e60112386f23bf4",
+        "d2-t127": "fd6fdcac5dc76acc2bc7d04d50df13cef9c91716ab4919e543c5ac8703dcb7af"
+      }
+    },
+    "geometric": {
+      "standard": {
+        "absolute_lightness_error": 4.017105,
+        "absolute_error": 4.420241,
+        "response_lightness_error": 3.485041,
+        "response_error": 3.788334
+      },
+      "current": {
+        "absolute_lightness_error": 4.823733,
+        "absolute_error": 5.165085,
+        "response_lightness_error": 4.080187,
+        "response_error": 4.419515
+      },
+      "candidate": {
+        "absolute_lightness_error": 1.154463,
+        "absolute_error": 1.428423,
+        "response_lightness_error": 0.965713,
+        "response_error": 1.277724
+      },
+      "half": {
+        "absolute_lightness_error": 1.146118,
+        "absolute_error": 1.42008,
+        "response_lightness_error": 0.959587,
+        "response_error": 1.271427
+      },
+      "settings": 48,
+      "jointLowerThanCurrent": {
+        "absolute_lightness_error": 47,
+        "absolute_error": 47,
+        "response_lightness_error": 41,
+        "response_error": 41
+      },
+      "controls": {
+        "base": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "close": [
+          0.0,
+          39.0,
+          -21.0
+        ],
+        "e1": [
+          0.9,
+          -53.0,
+          46.0
+        ],
+        "e2": [
+          -0.4,
+          -13.0,
+          27.0
+        ],
+        "h": [
+          0.0,
+          -83.0,
+          0.0
+        ],
+        "high": [
+          1.8,
+          0.0,
+          0.0
+        ],
+        "hm": [
+          0.0,
+          -24.0,
+          0.0
+        ],
+        "lift": [
+          1.8,
+          -76.0,
+          0.0
+        ],
+        "open": [
+          0.0,
+          -67.0,
+          54.0
+        ],
+        "pull": [
+          -1.6,
+          0.0,
+          81.0
+        ],
+        "s": [
+          0.0,
+          0.0,
+          82.0
+        ],
+        "sm": [
+          0.0,
+          0.0,
+          32.0
+        ]
+      },
+      "meanAbsoluteLStarBySettingInMethodOrder": {
+        "base": [
+          1.281848,
+          1.281848,
+          0.520171,
+          0.518181
+        ],
+        "close": [
+          2.730495,
+          1.92963,
+          0.597342,
+          0.597876
+        ],
+        "e1": [
+          4.723119,
+          5.657224,
+          1.563306,
+          1.548823
+        ],
+        "e2": [
+          2.018848,
+          1.347842,
+          0.601662,
+          0.595221
+        ],
+        "h": [
+          3.823863,
+          9.846966,
+          1.657268,
+          1.658345
+        ],
+        "high": [
+          4.072258,
+          4.072258,
+          0.68349,
+          0.68227
+        ],
+        "hm": [
+          1.924098,
+          3.146879,
+          0.572053,
+          0.571415
+        ],
+        "lift": [
+          4.827925,
+          17.40377,
+          1.434735,
+          1.434656
+        ],
+        "open": [
+          5.626053,
+          4.186884,
+          1.525215,
+          1.512041
+        ],
+        "pull": [
+          8.116198,
+          2.886492,
+          1.100233,
+          1.08265
+        ],
+        "s": [
+          6.797147,
+          4.301758,
+          2.544797,
+          2.509744
+        ],
+        "sm": [
+          2.263408,
+          1.823245,
+          1.053282,
+          1.042193
+        ]
+      },
+      "methodOrder": [
+        "standard",
+        "current",
+        "candidate",
+        "half"
+      ],
+      "inputSets": [
+        "v1-ring",
+        "v1-tiles",
+        "v2-diagonal",
+        "v2-ribbon"
+      ]
+    }
+  }
+}

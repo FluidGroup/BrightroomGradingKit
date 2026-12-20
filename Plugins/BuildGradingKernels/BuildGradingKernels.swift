@@ -9,7 +9,7 @@ struct BuildGradingKernels: BuildToolPlugin {
       "ColorMixerCalibrationKernels.metal", "HighlightShadowKernels.metal",
       "ColorGradingKernels.metal", "ClarityKernels.metal", "TextureKernels.metal",
       "DehazeKernels.metal", "CameraRawGrainKernels.metal",
-      "CurveAndPrimaryKernels.metal", "BitmapLightKernels.metal",
+      "CurveAndPrimaryKernels.metal", "BitmapLightKernels.metal", "RAWLightKernels.metal",
     ].map { "Kernels/" + $0 }
     let inputs = sources.map { target.directoryURL.appending(path: $0) }
     let headers = ["ColorAdjustmentWorkingSpace.metalh", "BitmapLightFit.metalh"].map {

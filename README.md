@@ -8,6 +8,10 @@ the input image. Two Lightroom Classic 16.1 studies add 463 exports. Across
 standard Brightroom to 0.000249 with GradingKit. All six held-out 16.0
 conditions improved as well.
 
+[Optional RAW development](docs/calibration/raw-light.md) applies exposure,
+highlights and shadows together to a copy of a configured `CIRAWFilter`.
+It is separate from the installed feature calculations.
+
 [Bitmap Highlights and Shadows](docs/calibration/bitmap-light.md) adds
 570 Lightroom Classic 16.1 exports. With `GradingImplementation(bitmapLight: .joint)`,
 mean response error fell by 29.7% across 136 held-out settings compared

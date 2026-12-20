@@ -8,6 +8,11 @@ the input image. Two Lightroom Classic 16.1 studies add 463 exports. Across
 standard Brightroom to 0.000249 with GradingKit. All six held-out 16.0
 conditions improved as well.
 
+[Bitmap Highlights and Shadows](docs/calibration/bitmap-light.md) adds
+570 Lightroom Classic 16.1 exports. With `GradingImplementation(bitmapLight: .joint)`,
+mean response error fell by 29.7% across 136 held-out settings compared
+with the legacy implementation. XMP Lab opts into this model.
+
 [Parametric Curve and RGB Primary calibration](docs/calibration/curves-and-primaries.md)
 use 241 new Lightroom Classic 16.1 exports. On a separate SDR chart, all 55
 active validation settings reduced response error relative to standard
@@ -50,8 +55,9 @@ See [target coverage and acquisition plan](coverage-and-acquisition.md). The new
 and the 920-condition, 15-source SDR plan (`gk3-smoke` and `gk3-sdr`), plus
 the 241-condition curve and primary study (`gk4-curves-primaries`) and the
 263- and 200-condition contrast studies (`gk5-contrast` and `gk5-contrast-meter`).
-The complete corpus has 2,091 registrations, 5,442 assets and 2,733,392,914
-bytes (about 2.55 GiB). The largest asset is about 6.02 MiB. The original
+The bitmap light study (`gk6-light`) adds 570 exports from 21 charts.
+The complete corpus has 2,661 registrations, 6,629 assets and 2,787,611,320
+bytes (about 2.60 GiB). The largest asset is about 6.02 MiB. The original
 459 registrations are unchanged.
 
 `tools/compare.swift` and `scripts/compare-study.py` compare host-rendered candidates against frozen references without Lightroom. They currently require macOS/Xcode; no Linux renderer is claimed.

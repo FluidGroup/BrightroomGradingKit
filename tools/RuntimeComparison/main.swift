@@ -96,17 +96,21 @@ var arguments = CommandLine.arguments
 let requestedStudy = arguments.dropLast().last == "--study" ? arguments.last : nil
 if requestedStudy != nil { arguments.removeLast(2) }
 let curvePrimary = arguments.count > 4 ? CurvePrimaryStudy(rawValue: arguments[4]) : nil
+let light = arguments.count > 4 && arguments[4] == "light"
+let legacyLight = light && arguments.last == "--legacy-light"
+if legacyLight { arguments.removeLast() }
 let contrast = arguments.count > 4 && arguments[4] == "contrast"
 guard [6, 8].contains(arguments.count),
       ["calibration", "validation"].contains(arguments[3]),
       ["exposure", "joint", "blacks", "negative-whites", "vibrance"].contains(arguments[4])
-        || contrast || curvePrimary != nil,
+        || light || contrast || curvePrimary != nil,
       requestedStudy == nil
+        || (light && ["gk3-sdr", "gk6-light"].contains(requestedStudy ?? ""))
         || (contrast && (requestedStudy == "gk3-sdr" || requestedStudy == "gk5-contrast-meter"))
         || (requestedStudy == "gk3-sdr" && arguments[3] == "validation"
           && curvePrimary != nil && curvePrimary != .combined),
       let shoulder = Double(arguments[5]) else {
-  print("Usage: grading-compare <corpus-root> <new-output.json> <calibration|validation> <exposure|contrast|joint|blacks|negative-whites|vibrance|parametric-curve|color-calibration|shadow-tint|primaries-and-curve> <shoulder> [--samples|--calibration-samples <new-directory>] [--study gk3-sdr|gk5-contrast-meter]")
+  print("Usage: grading-compare <corpus-root> <new-output.json> <calibration|validation> <exposure|contrast|light|joint|blacks|negative-whites|vibrance|parametric-curve|color-calibration|shadow-tint|primaries-and-curve> <shoulder> [--samples|--calibration-samples <new-directory>] [--legacy-light] [--study gk6-light|gk3-sdr|gk5-contrast-meter]")
   throw ComparisonError.usage
 }
 let root = URL(fileURLWithPath: arguments[1])
@@ -126,7 +130,7 @@ if arguments.count == 8 {
 }
 let decoder = JSONDecoder()
 let defaultStudy = contrast ? "gk5-contrast" : (curvePrimary == nil ? "gk3-sdr" : "gk4-curves-primaries")
-let directory = root.appending(path: "studies").appending(path: requestedStudy ?? defaultStudy)
+let directory = root.appending(path: "studies").appending(path: requestedStudy ?? (light ? "gk6-light" : defaultStudy))
 let study = try decoder.decode(Study.self, from: Data(contentsOf: directory.appending(path: "cases.json")))
 let references = try decoder.decode(References.self, from: Data(contentsOf: directory.appending(path: "references.json")))
 let audits = try decoder.decode([String: Audit].self, from: Data(contentsOf: directory.appending(path: "case-audit.json")))
@@ -155,9 +159,9 @@ func metrics(_ differences: [Float]) -> (mae: Double, p99: Float) {
 }
 
 var setup = AdjustmentRendering.Setup()
-let grading = GradingImplementation(exposureShoulder: shoulder)
+let grading = GradingImplementation(exposureShoulder: shoulder, bitmapLight: light && !legacyLight ? .joint : .legacy)
 grading.install(into: &setup)
-let gradingName = curvePrimary != nil || contrast || arguments[4] == "vibrance"
+let gradingName = curvePrimary != nil || light || contrast || arguments[4] == "vibrance"
   ? "grading-\(arguments[4])" : "grading-shoulder-\(shoulder)"
 let selections: [(String, AdjustmentRendering)] = [
   ("standard", .standard),
@@ -174,7 +178,8 @@ let allowed = controls[arguments[4]]
 for item in study.cases where item.role == arguments[3] {
   guard let parameters = item.parameters.numeric else { continue }
   let keys = Set(parameters.keys)
-  guard curvePrimary?.includes(keys) ?? (keys == allowed) else { continue }
+  let matches = light ? !keys.isEmpty && keys.isSubset(of: controls["joint"]!) : keys == allowed
+  guard curvePrimary?.includes(keys) ?? matches else { continue }
   if arguments[4] == "negative-whites", parameters["Whites2012"]! >= 0 { continue }
   guard let audit = audits[item.id], audit.status == "authored-target-confirmed", audit.inactiveRequestedControls.isEmpty else {
     throw ComparisonError.unconfirmedCase(item.id)
@@ -205,6 +210,10 @@ for item in study.cases where item.role == arguments[3] {
   let feature: AnyImageEffect
   if let curvePrimary {
     feature = try curvePrimary.feature(parameters)
+  } else if light && keys.count == 1, let h = parameters["Highlights2012"] {
+    feature = AnyImageEffect(HighlightsFeature(lightroomAmount: h))
+  } else if light && keys.count == 1, let s = parameters["Shadows2012"] {
+    feature = AnyImageEffect(ShadowsFeature(lightroomAmount: s))
   } else if contrast {
     feature = AnyImageEffect(ContrastFeature(lightroomAmount: parameters["Contrast2012"]!))
   } else if arguments[4] == "vibrance" {
@@ -241,6 +250,9 @@ for item in study.cases where item.role == arguments[3] {
     let identity: AdjustmentRendering.Identity
     if name == gradingName, let curvePrimary {
       identity = curvePrimary.identity(grading, installed: selection)
+    } else if name == gradingName, light {
+      identity = keys.count == 2 ? grading.highlightsShadows.identity
+        : (keys.contains("Highlights2012") ? grading.highlights.identity : grading.shadows.identity)
     } else if name == gradingName, contrast {
       identity = grading.contrast.identity
     } else {

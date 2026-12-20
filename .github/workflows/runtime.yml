@@ -12,7 +12,7 @@ jobs:
         with:
           xcode-version: '27.2'
       - name: Verify public Brightroom integration on macOS
-        run: swift test --filter 'GradingSetupIntegrationTests|GradingRenderingTests|ExposureCalibrationTests|ColorAdjustmentContextTests|CurvePrimaryCalibrationTests|ContrastCalibrationTests'
+        run: swift test --filter 'GradingSetupIntegrationTests|GradingRenderingTests|ExposureCalibrationTests|ColorAdjustmentContextTests|CurvePrimaryCalibrationTests|BitmapLightTests|ContrastCalibrationTests'
       - name: Verify public Brightroom integration on iOS
         if: success() || failure()
         run: >-
@@ -22,6 +22,7 @@ jobs:
           -only-testing:BrightroomGradingKitTests/GradingRenderingTests
           -only-testing:BrightroomGradingKitTests/ExposureCalibrationTests
           -only-testing:BrightroomGradingKitTests/CurvePrimaryCalibrationTests
+          -only-testing:BrightroomGradingKitTests/BitmapLightTests
           -only-testing:BrightroomGradingKitTests/ContrastCalibrationTests
           -only-testing:BrightroomGradingKitTests/ColorAdjustmentContextTests
           -parallel-testing-enabled NO -test-timeouts-enabled YES

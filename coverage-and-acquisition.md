@@ -6,6 +6,11 @@ This is an inventory of the selected synthetic corpus, not a claim of matching B
 
 ## Follow-up measurements
 
+[Bitmap light](docs/calibration/bitmap-light.md) covers 435 calibration
+settings, 114 validation settings and 21 neutral controls. It measures
+both signs of Highlights and Shadows alone and all four sign combinations
+together. It does not establish their interaction with Exposure or Contrast.
+
 [The two contrast studies](docs/calibration/contrast.md) isolate
 `Contrast2012` across different gray levels, spatial patterns and colors in
 Lightroom Classic 16.1. They add 228 calibration settings, 70 held-out

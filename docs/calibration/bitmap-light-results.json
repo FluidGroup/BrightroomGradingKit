@@ -1,0 +1,126 @@
+{
+  "calibration-Highlights2012": {
+    "count": 166,
+    "improved": 166,
+    "joint": 0.005849414619660825,
+    "legacy": 0.02554263511106714,
+    "worst": {
+      "group": "Highlights2012",
+      "id": "gk3-rgb-fit-1a74ecb983b3",
+      "joint": 0.03770339277001035,
+      "legacy": 0.11814922024277644,
+      "parameters": {
+        "Highlights2012": 100
+      }
+    }
+  },
+  "calibration-Shadows2012": {
+    "count": 166,
+    "improved": 161,
+    "joint": 0.004916038845217156,
+    "legacy": 0.01588291964830899,
+    "worst": {
+      "group": "Shadows2012",
+      "id": "gk6-light-7-5c2ae69fb50f",
+      "joint": 0.02486417344591487,
+      "legacy": 0.06689365402930418,
+      "parameters": {
+        "Shadows2012": 100
+      }
+    }
+  },
+  "calibration-all": {
+    "count": 477,
+    "improved": 469,
+    "joint": 0.006641836002677565,
+    "legacy": 0.02575688768348852,
+    "worst": {
+      "group": "pair",
+      "id": "gk6-light-7-44ed4156285d",
+      "joint": 0.04065896518258398,
+      "legacy": 0.17765290748152718,
+      "parameters": {
+        "Highlights2012": 50,
+        "Shadows2012": 50
+      }
+    }
+  },
+  "calibration-pair": {
+    "count": 145,
+    "improved": 142,
+    "joint": 0.009524762055913473,
+    "legacy": 0.03730616093081095,
+    "worst": {
+      "group": "pair",
+      "id": "gk6-light-7-44ed4156285d",
+      "joint": 0.04065896518258398,
+      "legacy": 0.17765290748152718,
+      "parameters": {
+        "Highlights2012": 50,
+        "Shadows2012": 50
+      }
+    }
+  },
+  "validation-Highlights2012": {
+    "count": 42,
+    "improved": 32,
+    "joint": 0.013213774049136574,
+    "legacy": 0.019811095785035912,
+    "worst": {
+      "group": "Highlights2012",
+      "id": "gk3-surround-middle-9e1b5bc2e001",
+      "joint": 0.07925477247879636,
+      "legacy": 0.048148470766430744,
+      "parameters": {
+        "Highlights2012": 63
+      }
+    }
+  },
+  "validation-Shadows2012": {
+    "count": 42,
+    "improved": 32,
+    "joint": 0.009243925410837966,
+    "legacy": 0.012465358454243911,
+    "worst": {
+      "group": "Shadows2012",
+      "id": "gk3-surround-middle-1f675a1d63c7",
+      "joint": 0.07420704371915865,
+      "legacy": 0.046572826240021764,
+      "parameters": {
+        "Shadows2012": 63
+      }
+    }
+  },
+  "validation-all": {
+    "count": 136,
+    "improved": 105,
+    "joint": 0.01381881834641705,
+    "legacy": 0.019648858896939892,
+    "worst": {
+      "group": "pair",
+      "id": "gk6-light-16-f444bcd1a038",
+      "joint": 0.11620293600554356,
+      "legacy": 0.037908760561844314,
+      "parameters": {
+        "Highlights2012": -44,
+        "Shadows2012": -68
+      }
+    }
+  },
+  "validation-pair": {
+    "count": 52,
+    "improved": 41,
+    "joint": 0.018002613803726693,
+    "legacy": 0.02531987946027063,
+    "worst": {
+      "group": "pair",
+      "id": "gk6-light-16-f444bcd1a038",
+      "joint": 0.11620293600554356,
+      "legacy": 0.037908760561844314,
+      "parameters": {
+        "Highlights2012": -44,
+        "Shadows2012": -68
+      }
+    }
+  }
+}

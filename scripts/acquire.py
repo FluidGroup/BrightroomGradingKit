@@ -11,6 +11,7 @@ import subprocess
 import sys
 import xml.etree.ElementTree as ET
 
+import contrast_plan
 import curve_primary_plan
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -56,9 +57,16 @@ def lua_string(text):
   return '[' + equals + '[' + text + ']' + equals + ']'
 
 
+CHART_STUDIES = {
+    curve_primary_plan.EDITION: ('--curves-primaries', curve_primary_plan.plan),
+    contrast_plan.EDITION: ('--contrast', contrast_plan.plan),
+    contrast_plan.METER: ('--contrast-meter', lambda: contrast_plan.plan(contrast_plan.METER)),
+}
+
+
 def acquisition_plan(edition):
-  if edition == curve_primary_plan.EDITION:
-    plan = curve_primary_plan.plan()
+  if edition in CHART_STUDIES:
+    plan = CHART_STUDIES[edition][1]()
     data = json.dumps(plan, ensure_ascii=False, indent=2, sort_keys=True) + '\n'
     return plan, hashlib.sha256(data.encode()).hexdigest()
   require(edition in ('gk3-smoke', 'gk3-sdr'), 'Unknown acquisition edition')
@@ -66,20 +74,19 @@ def acquisition_plan(edition):
   return read(path), digest(path)
 
 
-def prepare(output, catalog, smoke, curves_primaries=False):
+def prepare(output, catalog, edition):
   output = output.resolve()
   require(catalog.is_file(), 'Catalog must exist')
   output.mkdir(parents=True, exist_ok=False)
   sources = output / 'sources'
-  edition = curve_primary_plan.EDITION if curves_primaries else ('gk3-smoke' if smoke else 'gk3-sdr')
+  options = [CHART_STUDIES[edition][0]] if edition in CHART_STUDIES else []
   plan, plan_hash = acquisition_plan(edition)
-  options = ['--curves-primaries'] if curves_primaries else []
   subprocess.run([str(tool('chart-suite')), str(sources), *options], check=True)
-  if not curves_primaries:
+  if not options:
     historical = next(c for c in read(ROOT/'studies/replay--basic/cases.json')['cases'] if c['id'] == 'v2-chart-neutral')
     shutil.copyfile(ROOT / historical['input'], sources / 'historical-rgb.tif')
   selected = plan['cases']
-  if smoke:
+  if edition == 'gk3-smoke':
     probes = [next(c for c in selected if c['sourceID'] == 'rgb-fit' and c['parameters'] == params) for params in [
       {'Exposure2012': 1}, {'WhiteBalance': 'Custom', 'IncrementalTemperature': 50}, {'RedHue': 50},
       {'ToneCurveName2012': 'Custom', 'ToneCurvePV2012': ['0, 18', '255, 232']}]]
@@ -335,11 +342,13 @@ def main():
   prep = commands.add_parser('prepare'); prep.add_argument('output', type=Path)
   prep.add_argument('--catalog', required=True, type=Path)
   subset = prep.add_mutually_exclusive_group()
-  subset.add_argument('--smoke', action='store_true')
-  subset.add_argument('--curves-primaries', action='store_true')
+  prep.set_defaults(edition='gk3-sdr')
+  subset.add_argument('--smoke', dest='edition', action='store_const', const='gk3-smoke')
+  for edition, (option, _) in CHART_STUDIES.items():
+    subset.add_argument(option, dest='edition', action='store_const', const=edition)
   reg = commands.add_parser('register'); reg.add_argument('run', type=Path); reg.add_argument('--study', required=True)
   args = parser.parse_args()
-  if args.command == 'prepare': prepare(args.output, args.catalog, args.smoke, args.curves_primaries)
+  if args.command == 'prepare': prepare(args.output, args.catalog, args.edition)
   else: register(args.run.resolve(), args.study)
 
 if __name__ == '__main__': main()

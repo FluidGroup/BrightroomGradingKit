@@ -10,12 +10,21 @@ import unittest
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO/'scripts'))
 import acquire
+import contrast_plan
 import curve_primary_plan
 
 
-class CurvePrimaryPlanTests(unittest.TestCase):
+class ChartPlanTests(unittest.TestCase):
   def test_plan_matches_registered_cases_and_preserves_the_split(self):
-    edition = curve_primary_plan.EDITION
+    for edition, counts in [
+        (curve_primary_plan.EDITION, dict(calibration=182, validation=57, control=2)),
+        (contrast_plan.EDITION, dict(calibration=146, validation=46, control=71)),
+        (contrast_plan.METER, dict(calibration=82, validation=24, control=94)),
+    ]:
+      with self.subTest(edition=edition):
+        self.check_plan(edition, counts)
+
+  def check_plan(self, edition, counts):
     plan, checksum = acquire.acquisition_plan(edition)
     study = REPO / 'studies' / edition
     provenance = acquire.read(study / 'provenance.json')
@@ -24,7 +33,7 @@ class CurvePrimaryPlanTests(unittest.TestCase):
     registered = {c['id']: c for c in records}
     self.assertEqual(len(records), len(registered))
     self.assertEqual(set(registered), {c['id'] for c in plan['cases']})
-    self.assertEqual(Counter(c['role'] for c in records), dict(calibration=182, validation=57, control=2))
+    self.assertEqual(Counter(c['role'] for c in records), counts)
     inputs = {}
     for case in plan['cases']:
       record = registered[case['id']]

@@ -38,13 +38,42 @@ func write(_ name: String, _ width: Int, _ height: Int, _ sample: (Int, Int) -> 
 }
 
 let contrast = CommandLine.arguments.dropFirst(2).contains("--contrast")
-if contrast {
+let meter = CommandLine.arguments.dropFirst(2).contains("--contrast-meter")
+if contrast || meter {
   func gray(_ value: Double) -> [Double] { Array(repeating: value, count: 3) }
   func wedge(_ name: String, _ field: (Int, Int) -> [Double]) throws {
     try write(name, 128, 64) { x, y in
       if y < 4 { return gray(Double(y * 128 + x) / 511) }
       return field(x, y - 4)
     }
+  }
+
+  if meter {
+    let toe = [1, 2, 4, 6, 8, 10, 12, 15, 18, 22, 25, 30, 35, 40, 60, 80]
+    for (i, level) in toe.enumerated() {
+      try wedge("toe-\(i)") { _, _ in gray(Double(level) / 1000) }
+    }
+    let levels = [(0.0, 0.12), (0, 0.36), (0, 0.50), (0, 0.72), (0, 0.9),
+                  (0.12, 0.3), (0.25, 0.55), (0.5, 0.8), (0.45, 1), (0.8, 1)]
+    for i in 0..<60 {
+      let (low, high) = levels[i / 6]
+      try wedge("field-\(i)") { _, _ in
+        (0..<3).map { ($0 == i % 3) != (i % 6 >= 3) ? high : low }
+      }
+    }
+    for (i, block) in [1, 2, 4, 8, 16, 64].enumerated() {
+      try wedge("pattern-\(i)") { x, y in
+        gray((x / block + y / block).isMultiple(of: 2) ? 0 : 1)
+      }
+    }
+    for i in 0..<12 {
+      try wedge("palette-\(i)") { x, y in
+        let t = Double(i) * 2.4
+        let value = i < 6 ? 0.5 : Double(x + y) / 186
+        return (0..<3).map { value + 0.46 * cos(t + Double($0) * 2.1) }
+      }
+    }
+    exit(0)
   }
 
   for level in Array(stride(from: 0, through: 100, by: 5)) + [8, 24, 57, 82, 93] {

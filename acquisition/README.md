@@ -65,6 +65,37 @@ Each split has its own neutral export and a distinct source hash. The
 [measurement report](../docs/calibration/curves-and-primaries.md) explains
 which cases were used for fitting and which cases were set aside.
 
+## Contrast and metering studies
+
+The [contrast study](../studies/gk5-contrast/provenance.json) contains 263
+exports from 71 sources. The [metering study](../studies/gk5-contrast-meter/provenance.json)
+adds 200 exports from 94 sources. Both use tagged 128 × 64 RGB inputs,
+Lightroom Classic 16.1, Camera Raw settings 19.1 and Process Version 15.4.
+The [contrast report](../docs/calibration/contrast.md) explains the splits
+and the paired-neutral comparisons.
+
+For a repeat, run each job separately with the research catalog open.
+Unregister the first copy of the plug-in before loading the second job.
+Keep the original study IDs for the frozen captures.
+
+```sh
+python3 scripts/acquire.py prepare .tmp/contrast-repeat --contrast \
+  --catalog '/absolute/path/to/Research.lrcat'
+# Run the contrast job's GradingKitCapture.lrplugin in Lightroom Classic.
+python3 scripts/acquire.py register .tmp/contrast-repeat --study contrast-repeat
+
+python3 scripts/acquire.py prepare .tmp/meter-repeat --contrast-meter \
+  --catalog '/absolute/path/to/Research.lrcat'
+# Run the meter job's GradingKitCapture.lrplugin in Lightroom Classic.
+python3 scripts/acquire.py register .tmp/meter-repeat --study meter-repeat
+python3 scripts/references.py verify
+```
+
+`scripts/contrast_plan.py` defines both case lists. The acquisition tests
+compare the plan digests, source splits and parent links to the registered
+records. Each provenance file identifies the exact generator revision by
+SHA-256. The metering extension preserves the original contrast charts.
+
 ## Work without Lightroom
 
 The frozen corpus, generated calibration models and Brightroom rendering can be used without an Adobe installation. macOS/Xcode are currently needed for the supplied ImageIO/Core Image comparator and Brightroom rendering path; this is not a claim of Linux rendering support.

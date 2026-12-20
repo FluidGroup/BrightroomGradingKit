@@ -1,0 +1,850 @@
+[
+  {
+    "case": "gk5-toe-0-4c4a324edeb9",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-toe-0-55e4b4144e05",
+    "parentStatus": "authored-target-confirmed",
+    "source": "toe-0",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-toe-1-a04ead0f9b96",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-toe-1-f7c93e82f25b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "toe-1",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-toe-2-a06b7dbc560c",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-toe-2-2963a460902f",
+    "parentStatus": "authored-target-confirmed",
+    "source": "toe-2",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-toe-3-217e727158f0",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-toe-3-2fa2480833b7",
+    "parentStatus": "authored-target-confirmed",
+    "source": "toe-3",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-toe-4-0ca701b66283",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-toe-4-f56f84836cd2",
+    "parentStatus": "authored-target-confirmed",
+    "source": "toe-4",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-toe-5-31b7f830c100",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-toe-5-50cd6e3ce20c",
+    "parentStatus": "authored-target-confirmed",
+    "source": "toe-5",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-toe-6-bfc1ab28072f",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-toe-6-150ef5c19555",
+    "parentStatus": "authored-target-confirmed",
+    "source": "toe-6",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-toe-7-72a48ff2afaf",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-toe-7-fd2218787f9c",
+    "parentStatus": "authored-target-confirmed",
+    "source": "toe-7",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-toe-8-d4e371c2c029",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-toe-8-67799f0fd4ec",
+    "parentStatus": "authored-target-confirmed",
+    "source": "toe-8",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-toe-9-734a49e3bbd5",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-toe-9-34f0edddd2f5",
+    "parentStatus": "authored-target-confirmed",
+    "source": "toe-9",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-toe-10-c553721f92c0",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-toe-10-77a2843814f3",
+    "parentStatus": "authored-target-confirmed",
+    "source": "toe-10",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-toe-11-901df0f8baa0",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-toe-11-7607516f9d34",
+    "parentStatus": "authored-target-confirmed",
+    "source": "toe-11",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-toe-12-70a7c5f16d98",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-toe-12-96f29f4aa3cc",
+    "parentStatus": "authored-target-confirmed",
+    "source": "toe-12",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-toe-13-df8aa78dd06f",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-toe-13-7e3ec1809347",
+    "parentStatus": "authored-target-confirmed",
+    "source": "toe-13",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-toe-14-4e942b73cfc2",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-toe-14-b57a15868fea",
+    "parentStatus": "authored-target-confirmed",
+    "source": "toe-14",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-toe-15-ef7a30ca7403",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-toe-15-61f4cc36e9c9",
+    "parentStatus": "authored-target-confirmed",
+    "source": "toe-15",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-0-b9c621a24588",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-0-645c81d7dd27",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-0",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-1-59039e0ee4e8",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-1-7e3568d2f141",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-1",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-2-df08cbf2e92a",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-2-9d8fcf3a64ea",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-2",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-3-285179f461ff",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-3-ba57246ac562",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-3",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-4-feab93bf16a6",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-4-462f1cfa6abb",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-4",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-5-a5f51a4c519e",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-5-f6f15f7e029a",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-5",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-6-a7dd9fa3a1de",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-6-a896d08e8382",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-6",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-7-80068127770e",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-7-282a136b6d23",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-7",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-8-c29d74b4b1ef",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-8-cd6f7a2414d5",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-8",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-9-bc14491d7ef8",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-9-71de7caf441b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-9",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-10-afaac6fa7884",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-10-1943cb977def",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-10",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-11-4c434eeb1954",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-11-112d51cc3034",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-11",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-12-e9dbfc7a5c3b",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-12-56f075f63299",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-12",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-13-091cfcd0e0b9",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-13-467c15e5e305",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-13",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-14-2354972a5799",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-14-c9a7eb17d5d5",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-14",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-15-3bb133a54fe1",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-15-1ba4d1703123",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-15",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-16-f862527a642c",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-16-c0cab80f6959",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-16",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-17-c6b39c09aafe",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-17-675aa0093ba8",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-17",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-18-d27a2b72e3c9",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-18-ef9b1fcc9cbc",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-18",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-19-09677e34c8a2",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-19-68ffa63b0258",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-19",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-20-0501202d5e1b",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-20-7afd408fbc6b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-20",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-21-f0ade2d5554f",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-21-ecbdd9f0f067",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-21",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-22-b1a26d3ee87f",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-22-c282b097300d",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-22",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-23-94c56b990c47",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-23-07bcc8e284d5",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-23",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-24-dff993b37fc1",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-24-995a815a5acc",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-24",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-25-207ac5d13376",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-25-f04df82bf3a4",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-25",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-26-261d437d8378",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-26-eec670cbd19e",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-26",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-27-aa5e33caf241",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-27-a093fa81f806",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-27",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-28-a4df6fb8a912",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-28-ec5ac9f993f6",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-28",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-29-b3737cf9a55d",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-29-d3ee62f0509f",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-29",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-30-9151a466bb49",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-30-d19a73e1ada8",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-30",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-31-b8755de79ce0",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-31-eb09d0d799d1",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-31",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-32-99391efffc83",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-32-0c714b8cb5a6",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-32",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-33-723544a246c9",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-33-4c3a375740e7",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-33",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-34-b51cc22bfde6",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-34-f1251a6cfaee",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-34",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-35-46508dd6981e",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-35-47c41d9e3dd7",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-35",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-36-3e234e97e534",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-36-06f6486239cd",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-36",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-37-03ae38c836df",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-37-4cd36dafa80e",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-37",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-38-534d322bc83e",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-38-d08a5a809ee6",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-38",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-39-308c042f5b08",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-39-e66a37c5c9f1",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-39",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-40-86bdead1421a",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-40-36580101dd62",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-40",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-41-120228d2d1b9",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-41-ca4f15e66bee",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-41",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-42-8e92bae8397a",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-42-b47a60ff0846",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-42",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-43-0d28efc797ce",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-43-943c5065ddb6",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-43",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-44-3c2d2eb67c4f",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-44-e6b79c052e37",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-44",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-45-944ad030184f",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-45-6731785db8bc",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-45",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-46-a98b76635841",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-46-9b4004d03fb1",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-46",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-47-017cd2d21c9b",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-47-123c5c0b851b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-47",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-48-506a4d8b6d73",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-48-fa285977a5fb",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-48",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-49-2e0273b068b6",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-49-8cd9eabd3ae9",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-49",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-50-89102ab610a3",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-50-1e4ce47ce64d",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-50",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-51-27291eac4c18",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-51-fc51fa2facd2",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-51",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-52-33a40810cd1d",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-52-2ffdf8321d1d",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-52",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-53-716c202bdff3",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-53-15c9f2fd229d",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-53",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-54-d078718d2e1c",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-54-e3b37e374a97",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-54",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-55-5ec7928dc740",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-55-3c89dfbe1735",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-55",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-56-649a923eb65c",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-56-96c83d2c8ba9",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-56",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-57-db8f04b85af5",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-57-8a8549245644",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-57",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-58-a2c6d7fb87ae",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-58-d48aa1aa50fb",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-58",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-field-59-44d5a5263ed3",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-field-59-ac197fbe7d65",
+    "parentStatus": "authored-target-confirmed",
+    "source": "field-59",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-pattern-0-24a2ba1c98b9",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-pattern-0-b57834932524",
+    "parentStatus": "authored-target-confirmed",
+    "source": "pattern-0",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-pattern-1-d00e186b0f1d",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-pattern-1-14ad8b45da7f",
+    "parentStatus": "authored-target-confirmed",
+    "source": "pattern-1",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-pattern-2-1340dd41ce51",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-pattern-2-f7adfd7b3956",
+    "parentStatus": "authored-target-confirmed",
+    "source": "pattern-2",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-pattern-3-a46f51b81828",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-pattern-3-2ef404791133",
+    "parentStatus": "authored-target-confirmed",
+    "source": "pattern-3",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-pattern-4-15353e3e3014",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-pattern-4-0de26f2f328e",
+    "parentStatus": "authored-target-confirmed",
+    "source": "pattern-4",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-pattern-5-69280b6874eb",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-pattern-5-dff72c5b021b",
+    "parentStatus": "authored-target-confirmed",
+    "source": "pattern-5",
+    "split": "calibration"
+  },
+  {
+    "case": "gk5-palette-0-0fcfcb865ff4",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-palette-0-6c3f03e40257",
+    "parentStatus": "authored-target-confirmed",
+    "source": "palette-0",
+    "split": "validation"
+  },
+  {
+    "case": "gk5-palette-0-f31449693ce7",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-palette-0-6c3f03e40257",
+    "parentStatus": "authored-target-confirmed",
+    "source": "palette-0",
+    "split": "validation"
+  },
+  {
+    "case": "gk5-palette-1-a654f22efc32",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-palette-1-e4770d0c2600",
+    "parentStatus": "authored-target-confirmed",
+    "source": "palette-1",
+    "split": "validation"
+  },
+  {
+    "case": "gk5-palette-1-5cdfa99882d7",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-palette-1-e4770d0c2600",
+    "parentStatus": "authored-target-confirmed",
+    "source": "palette-1",
+    "split": "validation"
+  },
+  {
+    "case": "gk5-palette-2-5d8a79389213",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-palette-2-54b0786d1f27",
+    "parentStatus": "authored-target-confirmed",
+    "source": "palette-2",
+    "split": "validation"
+  },
+  {
+    "case": "gk5-palette-2-bcc5540274f4",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-palette-2-54b0786d1f27",
+    "parentStatus": "authored-target-confirmed",
+    "source": "palette-2",
+    "split": "validation"
+  },
+  {
+    "case": "gk5-palette-3-dfa31f0c6bfd",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-palette-3-b27e545b5de0",
+    "parentStatus": "authored-target-confirmed",
+    "source": "palette-3",
+    "split": "validation"
+  },
+  {
+    "case": "gk5-palette-3-2aa34e980cb6",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-palette-3-b27e545b5de0",
+    "parentStatus": "authored-target-confirmed",
+    "source": "palette-3",
+    "split": "validation"
+  },
+  {
+    "case": "gk5-palette-4-b8146bbda64b",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-palette-4-e91cf837d871",
+    "parentStatus": "authored-target-confirmed",
+    "source": "palette-4",
+    "split": "validation"
+  },
+  {
+    "case": "gk5-palette-4-4d3b2d03d61a",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-palette-4-e91cf837d871",
+    "parentStatus": "authored-target-confirmed",
+    "source": "palette-4",
+    "split": "validation"
+  },
+  {
+    "case": "gk5-palette-5-1c35bb7baf59",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-palette-5-5eb4cc733ad2",
+    "parentStatus": "authored-target-confirmed",
+    "source": "palette-5",
+    "split": "validation"
+  },
+  {
+    "case": "gk5-palette-5-0b0175bb57c0",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-palette-5-5eb4cc733ad2",
+    "parentStatus": "authored-target-confirmed",
+    "source": "palette-5",
+    "split": "validation"
+  },
+  {
+    "case": "gk5-palette-6-7ba516b44b41",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-palette-6-9907dc7726e2",
+    "parentStatus": "authored-target-confirmed",
+    "source": "palette-6",
+    "split": "validation"
+  },
+  {
+    "case": "gk5-palette-6-23de1604e14b",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-palette-6-9907dc7726e2",
+    "parentStatus": "authored-target-confirmed",
+    "source": "palette-6",
+    "split": "validation"
+  },
+  {
+    "case": "gk5-palette-7-2cdba41a3a82",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-palette-7-ca197648bb78",
+    "parentStatus": "authored-target-confirmed",
+    "source": "palette-7",
+    "split": "validation"
+  },
+  {
+    "case": "gk5-palette-7-00a042343833",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-palette-7-ca197648bb78",
+    "parentStatus": "authored-target-confirmed",
+    "source": "palette-7",
+    "split": "validation"
+  },
+  {
+    "case": "gk5-palette-8-f94a5711cbf5",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-palette-8-4503e4959861",
+    "parentStatus": "authored-target-confirmed",
+    "source": "palette-8",
+    "split": "validation"
+  },
+  {
+    "case": "gk5-palette-8-58b600f1c8a9",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-palette-8-4503e4959861",
+    "parentStatus": "authored-target-confirmed",
+    "source": "palette-8",
+    "split": "validation"
+  },
+  {
+    "case": "gk5-palette-9-a38b50684296",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-palette-9-6d02ca40bdfa",
+    "parentStatus": "authored-target-confirmed",
+    "source": "palette-9",
+    "split": "validation"
+  },
+  {
+    "case": "gk5-palette-9-318f447054fc",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-palette-9-6d02ca40bdfa",
+    "parentStatus": "authored-target-confirmed",
+    "source": "palette-9",
+    "split": "validation"
+  },
+  {
+    "case": "gk5-palette-10-24ecd6270f74",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-palette-10-2e30d104ac18",
+    "parentStatus": "authored-target-confirmed",
+    "source": "palette-10",
+    "split": "validation"
+  },
+  {
+    "case": "gk5-palette-10-efd45b52d8b9",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-palette-10-2e30d104ac18",
+    "parentStatus": "authored-target-confirmed",
+    "source": "palette-10",
+    "split": "validation"
+  },
+  {
+    "case": "gk5-palette-11-f9cdeef82f2b",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-palette-11-6f11a282cd0f",
+    "parentStatus": "authored-target-confirmed",
+    "source": "palette-11",
+    "split": "validation"
+  },
+  {
+    "case": "gk5-palette-11-3b8a5643c01a",
+    "caseStatus": "authored-target-confirmed",
+    "parent": "gk5-palette-11-6f11a282cd0f",
+    "parentStatus": "authored-target-confirmed",
+    "source": "palette-11",
+    "split": "validation"
+  }
+]

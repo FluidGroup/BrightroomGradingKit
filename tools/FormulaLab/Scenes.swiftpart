@@ -1,0 +1,69 @@
+// A second, independent challenge. Values are Display P3 code values.
+func clamp(_ x: Double) -> Double { max(0,min(1,x)) }
+func gray(_ x: Double) -> [Double] { [x,x,x] }
+let options = try JSONDecoder().decode([String:[[Double]]].self,
+  from: Data(contentsOf: URL(fileURLWithPath: CommandLine.arguments[2])))
+
+for (i, d) in options["grain"]!.enumerated() {
+  let w = Int(d[0]), h = Int(d[1])
+  try write("noise-\(i)", w, h) { x, y in
+    let u = Double(x) / Double(w-1)
+    let v = Double(y) / Double(h-1)
+    if v < 0.46 { return gray(0.5) }
+    if v < 0.69 { return gray(u) }
+    let side = [1,2,4,8,16][min(4,Int(5*u))]
+    let bit = ((x / side) + (y / side)) % 2
+    return gray(bit == 0 ? 0.28 : 0.72)
+  }
+}
+
+for (i, p) in options["spot"]!.enumerated() {
+  let w = Int(p[4]), h = Int(p[5])
+  try write("spot-\(i)",w,h) { x,y in
+    let u = Double(x)/Double(w-1), v = Double(y)/Double(h-1)
+    if y < h/64 { return gray(u) }
+    let inside: Bool
+    switch Int(p[3]) {
+    case 0: inside = u < p[2]
+    case 1: inside = v < p[2]+1/64
+    case 2:
+      let r = pow(u-0.34,2)+pow((v-0.48)*0.75,2)
+      inside = r < p[2]*0.75/Double.pi
+    default: inside = abs(0.4 + sin(8*v)*0.17-u) < 0.5*p[2]
+    }
+    return gray(inside ? p[1] : p[0])
+  }
+}
+
+// Curved silhouettes, high- and low-frequency texture, dark corners, small light
+// sources, colored reflectances, and a smooth sky. A held-out scene changes
+// geometry as well as the palette, spatial frequencies and contrast.
+for (i, p) in options["scene"]!.enumerated() {
+  let w = Int(p[0]), h = Int(p[1])
+  let phase = p[2], exponent = p[3], tint = p[4], floor = p[5], cap = p[6]
+  let test = p[7] > 0
+  try write("scene-\(i)", w,h) { x,y in
+    let u = (Double(x)+0.5)/Double(w), v = (Double(y)+0.5)/Double(h)
+    let a = test ? v : u
+    let b = test ? 1-u : v
+    let ridge = 0.46+0.18*sin(7.3*a+phase)+0.027*cos(54*a+phase)
+    let wave = 0.45*cos(35*b+phase)+0.4*sin(11.7*a+5.4*b)
+    let tex = sin((test ? 73.0 : 189.0)*a+phase)*cos(122*b+phase)
+    let far = b < ridge
+    let base = far ? 0.54+0.36*a+0.014*tex : 0.24+0.19*wave+0.066*tex
+    let s = 0.55+0.27*cos(phase)
+    let r = pow(a-s,2)+pow(b-0.2,2)
+    let spark = 0.35*exp(-r*115)+0.16*exp(-r*3000)
+    let cut = test ? a+b*0.2 : b-a*0.1
+    let arch = cut > 0.65 && cut < 0.85
+    let band = arch ? 0.33+0.22*cos(a*74)+0.09*tex : base
+    let l = band+spark+0.095*cos(9*a+5*b+phase)
+    if y>=h-3 { return gray(max(floor,min(cap,u))) }
+    return (0..<3).map { j in
+      let shift = 2*Double.pi*Double(j)/3
+      let local = far ? cos(phase+shift) : sin(5.2*a+2.7*b+shift)
+      let rgb = pow(clamp(l+tint*local),exponent)
+      return floor+(cap-floor)*rgb
+    }
+  }
+}

@@ -1,0 +1,46 @@
+// Isolate integration over the frame and test a final set of unseen geometries.
+let options = try JSONDecoder().decode([[Double]].self,
+  from: Data(contentsOf: URL(fileURLWithPath: CommandLine.arguments[2])))
+for (i,p) in options.enumerated() {
+  let w = Int(p[0]), h = Int(p[1])
+  try write("meter-\(i)",w,h) { x,y in
+    let u = Double(x)/Double(w-1), v = Double(y)/Double(h-1)
+    if p[2] >= 0 {
+      let inside: Bool
+      switch Int(p[6]) {
+      case 0: inside = Double(x) < p[4]
+      case 1: inside = Double(w-1-x) < p[4]
+      case 2: inside = abs(Double(x)-0.5*Double(w-1)) < p[4]/2
+      case 3: inside = Double(y) < p[4]+p[5]
+      default:
+        let t = cos(5*u+3*v)
+        inside = abs(u+0.11*t-0.4)<p[4]/(2*Double(w))
+      }
+      let z = Double(y)<p[5] ? u : (inside ? p[3] : p[2])
+      return [z,z,z]
+    }
+    let phase = p[3]
+    let a = p[6] > 0 ? 1-v : u
+    let b = p[6] > 0 ? u : v
+    let zoom = 1.7+sin(phase)
+    let px = (a-0.37)*zoom
+    let py = (b-0.52)*zoom
+    var s = 0.0
+    for j in 1...6 {
+      let q = pow(2.19,Double(j))
+      let t = sin(q*(px+py*0.67)+phase)*cos(q*py-0.85*phase)
+      s += t/pow(q,0.69)
+    }
+    let field = 0.32 + s*0.26
+    let arch = abs(b-0.42+0.22*sin(5*a+phase))<0.1
+    let rect = sin(24*(a+b*0.24)+phase)>0.3 && b>0.58+0.12*sin(phase)
+    let mirror = b<0.38 ? 0.72+0.17*a : field
+    let structure = arch ? 0.62+0.19*s : (rect ? 0.1+0.085*s : mirror)
+    let r = pow(a-0.54-0.31*sin(phase),2)+pow(0.7*b-0.18-0.11*cos(phase),2)
+    let l = structure+0.40*exp(-132*r)+0.18*exp(-12100*r)
+    return (0..<3).map { c in
+      let t = sin(phase+Double(c)*2.094+2*px-1.7*py)
+      return min(1,max(0,(pow(max(0,l+0.055*s+p[5]*t),p[4])-0.025)*p[7]+0.026))
+    }
+  }
+}

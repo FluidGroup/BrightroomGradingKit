@@ -32,6 +32,11 @@ photographic, RAW or HDR holdout.
 
 [XMP Lab](Demo/README.md) is a separate iPhone/iPad demo for importing Lightroom XMPs and previewing approximate mappings through BrightroomParametric. It does not bundle the reference corpus or reproduce Adobe rendering.
 
+[Formula Lab](tools/FormulaLab/README.md) explores equations for 19 developed-image
+controls and the optional RAW base. It includes [the equations](tools/FormulaLab/EQUATIONS.md),
+a Python reference, Metal parity probes and separate chart, photograph and export
+measurements. The experiment runs outside the SDK targets.
+
 ## Dataset
 
 - `assets/`: original TIFF, XMP and ICC bytes, deduplicated by SHA-256 filename.

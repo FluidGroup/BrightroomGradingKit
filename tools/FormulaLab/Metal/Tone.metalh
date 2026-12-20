@@ -1,0 +1,208 @@
+// Per-frame coefficients come from prepared.py. The tone inputs here use
+// the same extended linear P3 contract and RGB secant as the color pass.
+namespace formula {
+using namespace coreimage;
+struct Secant {
+  float3 fraction;
+  float2 offset;
+  float2 xy;
+
+  Secant(float3 x) {
+    float lo = min3(x.r,x.g,x.b), hi = max3(x.r,x.g,x.b);
+    fraction = (x-lo)*safeDivide(1.f,hi-lo);
+    offset = inset(median3(fraction.r,fraction.g,fraction.b));
+    xy = float2(lo+offset.x*(hi-lo), hi-offset.y*(hi-lo));
+  }
+
+  float3 mapped(float2 y) const {
+    float m = (y.y-y.x)/(1.f-offset.x-offset.y);
+    return mix(saturate(y.x-m*offset.x),saturate(y.y+m*offset.y),fraction);
+  }
+};
+
+static inline float4 finish(sample_t source, float3 x, float3 y, float strength=1.f) {
+  float3 delta = brightroom::linearROMMToP3(strength*(y-x));
+  return premultiply(float4(unpremultiply(source).rgb+delta,source.a));
+}
+
+static inline float shoulder(float t, float4 a, float4 b, float4 c) {
+  float r = (c.z*t+c.y)*t+c.x;
+  r = (((r*t+b.w)*t+b.z)*t+b.y)*t+b.x;
+  return (((r*t+a.w)*t+a.z)*t+a.y)*t+a.x;
+}
+
+static inline float applyStops(float value, float4 op, float4 a, float4 b, float4 c) {
+  if (value<=0.f || op.x==0.f) return value;
+  float d = max(0.f,-log2(value));
+  for (int i=0; i<int(op.y); ++i) {
+    d = d>=4.f ? d-2.f : max(0.f,shoulder(.5f*d-1.f,fullShoulder0,fullShoulder1,fullShoulder2));
+  }
+  float span = op.z;
+  if (op.x>0.f) {
+    d = d>=span ? d-(span-2.f) : max(0.f,shoulder(2.f*d/span-1.f,a,b,c));
+  } else {
+    float y = d-op.x-(span-2.f);
+    if (y<=0.f) return 1.f;
+    if (y>=2.f) return exp2(op.x-d);
+    // Same bracket as the CPU inverse. Bisection avoids a derivative texture.
+    float lo = -1.f, hi = 1.f;
+    for (int i=0; i<23; ++i) {
+      float mid = .5f*(lo+hi);
+      if (shoulder(mid,a,b,c)<y) lo=mid; else hi=mid;
+    }
+    d = .5f*span*(1.f+.5f*(lo+hi));
+  }
+  return exp2(-d);
+}
+
+static inline float3 expose(float3 x, float4 op, float4 a, float4 b, float4 c) {
+  float lo = min3(x.r,x.g,x.b), hi = max3(x.r,x.g,x.b);
+  float l = applyStops(lo,op,a,b,c), h = applyStops(hi,op,a,b,c);
+  return saturate(l+(x-lo)*safeDivide(h-l,hi-lo));
+}
+
+static inline float enter(float x, float ev) {
+  float y = transfer(x,false);
+  float u = mix(1.215f*x,y,smoothstep(.00185f,.0037f,x));
+  u += .000042f*smoothstep(.0018f,.0025f,x)*(1.f-smoothstep(.0025f,.0037f,x));
+  return mix(y,u,saturate(ev));
+}
+
+static inline float recover(float x, float y, float high, float amount) {
+  return y+amount*square(saturate((x-.25f)/.75f))*max(0.f,high-y);
+}
+}
+
+extern "C" { namespace coreimage {
+float4 formulaExposure(sample_t pixel, float4 settings,
+    float4 op, float4 a, float4 b, float4 c) {
+  using namespace formula;
+  if (pixel.a<=0.f || settings.x==0.f) return pixel;
+  float3 x = saturate(brightroom::linearP3ToROMM(unpremultiply(pixel).rgb));
+  Secant sec(x);
+  float3 t = sec.mapped(float2(enter(sec.xy.x,settings.x),enter(sec.xy.y,settings.x)));
+  float3 y = expose(t*exp2(settings.y),op,a,b,c);
+  return finish(pixel,x,chord(y,true),settings.z);
+}
+
+float4 formulaBalance(sample_t pixel, float4 red, float4 green, float4 blue, float4 order,
+    float4 op, float4 a, float4 b, float4 c) {
+  using namespace formula;
+  if (pixel.a<=0.f) return pixel;
+  float3 x = saturate(brightroom::linearP3ToROMM(unpremultiply(pixel).rgb));
+  float3 t = chord(x,false);
+  float3 gains(red.w,green.w,blue.w);
+  int i = int(order.x), j = int(order.y), k = int(order.z);
+  float3 y = t*gains;
+  y[j] = recover(t[j],y[j],y[k],smoothstep(0.f,.003f,gains[k]-gains[j]));
+  float u = smoothstep(0.f,.003f,gains[k]-gains[i]);
+  float v = smoothstep(0.f,.003f,gains[j]-gains[i]);
+  y[i] = recover(t[i],y[i],mix(y[k],y[j],safeDivide(v,u+v)),u);
+  float3 z = saturate(float3(dot(red.xyz,y),dot(green.xyz,y),dot(blue.xyz,y)));
+  return finish(pixel,x,chord(expose(z,op,a,b,c),true),order.w);
+}
+}}
+
+namespace formula {
+static inline float decode(float x) {
+  return x<=.04045f ? x/12.92f : pow((x+.055f)/1.055f,2.4f);
+}
+
+static inline float encode(float x) {
+  return x<=.0031308f ? 12.92f*x : 1.055f*pow(x,1.f/2.4f)-.055f;
+}
+
+static inline float3 encode(float3 x) {
+  return float3(encode(x.r),encode(x.g),encode(x.b));
+}
+
+static inline float3 decode(float3 x) {
+  return float3(decode(x.r),decode(x.g),decode(x.b));
+}
+
+static inline float contrast(float x, float strength, float exponent) {
+  float t = pow(decode(x),1.f/exponent), edge = min(t,1.f-t);
+  float z = t+strength*edge*(2.f*t-1.f);
+  if (strength<0.f) {
+    z = edge/(1.f+strength*(1.f-2.f*edge));
+    if (t>.5f) z = 1.f-z;
+  }
+  return encode(pow(saturate(z),exponent));
+}
+
+static inline float warpTone(float x, float s) {
+  return x*(1.f-s)/(x*(1.f-s)+(1.f-x)*s);
+}
+
+static inline float region(float x, float split, float2 left, float2 right) {
+  float y = warpTone(x,split);
+  y += y*(1.f-y)*mix(left.x,right.x,y);
+  y += y*(1.f-y)*mix(left.y,right.y,y);
+  return warpTone(saturate(y),1.f-split);
+}
+
+static inline float parametric(float value, float3 split, float4 ends, float4 middle) {
+  float x = decode(value), m = split.y;
+  float y = x<m ? m*region(x/m,split.x/m,ends.xy,0.f) :
+    m+(1.f-m)*region((x-m)/(1.f-m),(split.z-m)/(1.f-m),0.f,ends.zw);
+  return encode(region(y,m,middle.xy,middle.zw));
+}
+
+static inline float radius(float2 xy, float2 size, float shape) {
+  if (shape>=0.f) {
+    float2 d = 2.f*xy/size-1.f;
+    float ratio = pow(size.x/size.y,2.f*shape);
+    return (ratio*d.x*d.x+d.y*d.y)/(1.f+ratio);
+  }
+  float corner = .5f*max(size.x,size.y)*(1.f+.9f*shape);
+  // The measured negative-roundness mask uses integer indices counted
+  // from the top left. Core Image gives bottom-left pixel centers.
+  float2 ij = float2(xy.x,size.y-xy.y)-.5f;
+  float2 d = saturate(1.f-min(ij,size-ij)/min(size*.5f,corner));
+  return .5f*dot(d,d);
+}
+}
+
+extern "C" { namespace coreimage {
+float4 formulaContrast(sample_t pixel, float4 p) {
+  using namespace formula;
+  if (pixel.a<=0.f || p.x==0.f) return pixel;
+  float3 x = saturate(brightroom::linearP3ToROMM(unpremultiply(pixel).rgb));
+  Secant sec(encode(x));
+  float2 z(contrast(sec.xy.x,p.x,p.y),contrast(sec.xy.y,p.x,p.y));
+  return finish(pixel,x,decode(sec.mapped(z)));
+}
+
+float4 formulaParametric(sample_t pixel, float4 split, float4 ends, float4 middle) {
+  using namespace formula;
+  if (pixel.a<=0.f || (all(ends==0.f) && all(middle==0.f))) return pixel;
+  float3 x = saturate(brightroom::linearP3ToROMM(unpremultiply(pixel).rgb));
+  Secant sec(encode(x));
+  float2 z(parametric(sec.xy.x,split.xyz,ends,middle),parametric(sec.xy.y,split.xyz,ends,middle));
+  return finish(pixel,x,decode(sec.mapped(z)));
+}
+
+float4 formulaVignette(sample_t pixel, float4 p, float4 shape, float4 frame, destination dest) {
+  using namespace formula;
+  if (pixel.a<=0.f || p.x==0.f) return pixel;
+  float3 x = saturate(brightroom::linearP3ToROMM(unpremultiply(pixel).rgb));
+  bool paint = p.y==3.f;
+  float3 t = paint ? x : chord(x,false);
+  float r = radius(dest.coord()-frame.xy,frame.zw,p.z);
+  float u = warpTone(saturate(r),shape.x);
+  float alpha = .5f*pow(2.f*min(u,1.f-u),shape.y);
+  float w = u>.5f ? 1.f-alpha : alpha;
+  if (p.x>0.f) {
+    t += (1.f-t)*decode(p.x)*decode(w);
+  } else {
+    float gain = 1.f-(1.f-decode(1.f+p.x))*(1.f-decode(1.f-w));
+    if (!paint) {
+      float lens = 1.f/(1.f+(exp2(-5.f*p.x)-1.f)*pow(r,shape.z));
+      gain = mix(gain,lens,shape.w);
+      gain = mix(gain,1.f,saturate((max3(t.r,t.g,t.b)-.18f)/.82f)*p.w);
+    }
+    t *= gain;
+  }
+  return finish(pixel,x,paint ? t : chord(t,true),saturate(abs(p.x)*100.f));
+}
+}}

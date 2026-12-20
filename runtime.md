@@ -19,6 +19,15 @@ For partial installation, use a typed property such as
 existing editor and document export. Its toggle changes no Feature value or
 undo history.
 
+## RAW input
+
+Use [`makeRAWImage(from:highlightsShadows:)`](docs/calibration/raw-light.md)
+on a configured `CIRAWFilter` to evaluate exposure, highlights and shadows
+together before the SDR tone curve. Pass the resulting lazy image to
+Brightroom with the remaining features. The host chooses this development
+explicitly for preview and export. Installing the feature implementations
+leaves the document's standard RAW development unchanged.
+
 ## Installed calculations
 
 | Feature | Calculation |

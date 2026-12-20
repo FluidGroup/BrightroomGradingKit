@@ -8,6 +8,10 @@ the input image. Two Lightroom Classic 16.1 studies add 463 exports. Across
 standard Brightroom to 0.000249 with GradingKit. All six held-out 16.0
 conditions improved as well.
 
+[Optional RAW development](docs/calibration/raw-light.md) applies exposure,
+highlights and shadows together to a copy of a configured `CIRAWFilter`.
+It is separate from the installed feature calculations.
+
 [Parametric Curve and RGB Primary calibration](docs/calibration/curves-and-primaries.md)
 use 241 new Lightroom Classic 16.1 exports. On a separate SDR chart, all 55
 active validation settings reduced response error relative to standard

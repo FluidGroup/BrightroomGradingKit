@@ -13,6 +13,7 @@ import xml.etree.ElementTree as ET
 
 import contrast_plan
 import curve_primary_plan
+import light_plan
 
 ROOT = Path(__file__).resolve().parents[1]
 CRS = '{http://ns.adobe.com/camera-raw-settings/1.0/}'
@@ -58,6 +59,7 @@ def lua_string(text):
 
 
 CHART_STUDIES = {
+    light_plan.EDITION: ('--light', light_plan.plan),
     curve_primary_plan.EDITION: ('--curves-primaries', curve_primary_plan.plan),
     contrast_plan.EDITION: ('--contrast', contrast_plan.plan),
     contrast_plan.METER: ('--contrast-meter', lambda: contrast_plan.plan(contrast_plan.METER)),

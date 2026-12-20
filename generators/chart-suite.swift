@@ -37,6 +37,54 @@ func write(_ name: String, _ width: Int, _ height: Int, _ sample: (Int, Int) -> 
   precondition(CGImageDestinationFinalize(writer))
 }
 
+if CommandLine.arguments.dropFirst(2).contains("--light") {
+  // Rows of the same family vary in exposure, scale, color and position.
+  // The final six have distinct spatial layouts and held-out strengths.
+  for index in 0..<21 {
+    let validation = index >= 15
+    let family = index % 3
+    let level = index / 3
+    let gamma = [0.42, 0.72, 1.0, 1.6, 3.0, 0.58, 2.1][level]
+    let phase = Double(level) * 0.91
+    let width = validation ? 144 : 128
+    let height = validation ? 96 : 80
+    try write("light-\(index)", width, height) { x, y in
+      let u = (Double(x) + 0.5) / Double(width)
+      let v = (Double(y) + 0.5) / Double(height)
+      let a = validation ? 1 - v : u
+      let b = validation ? u : v
+      let frequency = 2 + Double(level) * 0.37
+      let detail = sin(97 * u + phase) * cos(83 * v + 0.4)
+      let wave = sin(a * .pi * frequency + phase) * cos(b * 8 - phase)
+      if family == 0 {
+        // A smooth ramp, adjacent steps and a textured surround.
+        let position = b < 0.28 ? a : b < 0.5 ? floor(12 * a) / 11 : 0.5 + 0.41 * wave + 0.07 * detail
+        return Array(repeating: pow(position, gamma), count: 3)
+      }
+      if family == 1 {
+        // A full color cube in patches and saturated gradients.
+        let i = x / 4 + (width / 4) * (y / 4)
+        let offset = validation ? 0.5 : 0.0
+        if i < 512 {
+          return [i % 8, i / 8 % 8, i / 64].map { pow((Double($0) + offset) / (7 + 2 * offset), gamma) }
+        }
+        return (0..<3).map { channel in
+          let hue = 8 * b + phase + Double(channel) * 2.094
+          return pow(a * (0.52 + 0.48 * cos(hue)), gamma)
+        }
+      }
+      // Correlated colors with a hard silhouette and fine texture.
+      let ridge = 0.43 + 0.17 * sin(a * 7.3 + phase)
+      let base = (b < ridge ? 0.71 : 0.29) + 0.16 * wave + 0.08 * detail
+      return (0..<3).map { channel in
+        let tint = 0.14 * sin(5 * a - 5 * b + phase + 2.1 * Double(channel))
+        return pow(max(0, min(1, base + tint)), gamma)
+      }
+    }
+  }
+  exit(0)
+}
+
 let contrast = CommandLine.arguments.dropFirst(2).contains("--contrast")
 let meter = CommandLine.arguments.dropFirst(2).contains("--contrast-meter")
 if contrast || meter {

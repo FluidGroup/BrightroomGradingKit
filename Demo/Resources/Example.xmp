@@ -5,6 +5,8 @@
       crs:ProcessVersion="15.4"
       crs:Exposure2012="0.35"
       crs:Contrast2012="12"
+      crs:Highlights2012="-37"
+      crs:Shadows2012="17"
       crs:BlueHue="-12"
       crs:RedSaturation="8"
       crs:ParametricShadows="15"

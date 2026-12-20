@@ -80,6 +80,75 @@ struct XMPPresetTests {
     #expect(PresetRecipe(preset: neutral).effects.isEmpty)
   }
 
+  @Test func lightControlsUseOneStageAfterContrast() throws {
+    for (h, s) in [(-11, 30), (42, -63), (-30, -42), (90, 100)] {
+      let preset = try parse("""
+        <rdf:Description xmlns:c="http://ns.adobe.com/camera-raw-settings/1.0/"
+          c:Highlights2012="\(h)" c:Shadows2012="\(s)" c:Contrast2012="-8" c:Vibrance="10"/>
+        """)
+      let effects = PresetRecipe(preset: preset).effects
+      try #require(effects.count == 3)
+      #expect(effects[0].base is ContrastFeature)
+      let pair = try #require(effects[1].base as? HighlightsShadowsFeature)
+      #expect(pair.highlights == Double(h))
+      #expect(pair.shadows == Double(s))
+      #expect(effects[2].base is VibranceFeature)
+    }
+  }
+
+  @Test func invalidOrNeutralLightControlLeavesTheOtherAlone() throws {
+    let preset = try parse("""
+      <rdf:Description xmlns:c="http://ns.adobe.com/camera-raw-settings/1.0/"
+        c:Highlights2012="101" c:Shadows2012="-17"/>
+      """)
+    let recipe = PresetRecipe(preset: preset)
+    #expect(recipe.effects.count == 1)
+    #expect((recipe.effects.first?.base as? ShadowsFeature)?.value == -0.17)
+    #expect(recipe.settings.filter { $0.status == .notApplied }.map(\.id) == ["Highlights2012"])
+    let zero = try parse("""
+      <rdf:Description xmlns:c="http://ns.adobe.com/camera-raw-settings/1.0/"
+        c:Highlights2012="0" c:Shadows2012="0"/>
+      """)
+    #expect(PresetRecipe(preset: zero).effects.isEmpty)
+  }
+
+  @Test func renderedLightMatchesLightroomOnTheChartRamp() async throws {
+    // Reconstruct the grayscale field of light-6 at preview precision.
+    let phase = 1.82
+    var pixels = Data()
+    for y in 0..<80 {
+      let v = (Double(y) + 0.5) / 80
+      for x in 0..<128 {
+        let u = (Double(x) + 0.5) / 128
+        let wave = sin(u * .pi * 2.74 + phase) * cos(v * 8 - phase)
+        let detail = sin(97 * u + phase) * cos(83 * v + 0.4)
+        let gray = v < 0.28 ? u : v < 0.5 ? floor(12 * u) / 11 : 0.5 + 0.41 * wave + 0.07 * detail
+        let code = UInt8((gray * 255).rounded())
+        pixels.append(contentsOf: [code, code, code, 255])
+      }
+    }
+    let space = try #require(CGColorSpace(name: CGColorSpace.sRGB))
+    let chart = CIImage(bitmapData: pixels, bytesPerRow: 512, size: .init(width: 128, height: 80),
+      format: .RGBA8, colorSpace: space)
+    let source = try #require(CIContext().createCGImage(chart, from: chart.extent, format: .RGBA8, colorSpace: space))
+    let renderer = PreviewRenderer()
+    for (h, s, expected) in [
+      (-50, 0, [31, 61, 121, 170, 200]), (0, 50, [58, 87, 137, 196, 226]),
+      (-50, 50, [53, 80, 130, 180, 209]),
+    ] {
+      let preset = try parse("""
+        <rdf:Description xmlns:c="http://ns.adobe.com/camera-raw-settings/1.0/"
+          c:Highlights2012="\(h)" c:Shadows2012="\(s)"/>
+        """)
+      let output = try await renderer.render(source: source, preset: preset)
+      let bytes = try #require(output.dataProvider?.data) as Data
+      for (x, target) in zip([16, 32, 64, 96, 112], expected) {
+        let code = Int(bytes[x * 4 + 1])
+        #expect(abs(code - target) <= 8)
+      }
+    }
+  }
+
   @Test func minimumContrastLiftsDarkGrayAndKeepsBothEndpoints() async throws {
     let preset = try parse("""
       <rdf:Description xmlns:c="http://ns.adobe.com/camera-raw-settings/1.0/" c:Contrast2012="-100"/>

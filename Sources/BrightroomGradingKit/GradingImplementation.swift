@@ -38,9 +38,18 @@ extension ShadowsFeature {
 /// Supplies calibrated Feature calculations. Brightroom owns evaluation and rendering.
 public struct GradingImplementation: Sendable {
 
+  /// Select the calibrated response for developed RGB images. The original
+  /// model remains available for edits authored with earlier releases.
+  public enum BitmapLight: Sendable {
+    case legacy
+    case joint
+  }
+
+  private let bitmapLight: BitmapLight
   private let exposureShoulder: Double
 
-  public init(exposureShoulder: Double = 0.75) {
+  public init(exposureShoulder: Double = 0.75, bitmapLight: BitmapLight = .legacy) {
+    self.bitmapLight = bitmapLight
     if exposureShoulder.isFinite {
       self.exposureShoulder = min(1, max(0, exposureShoulder))
     } else {
@@ -125,19 +134,34 @@ public struct GradingImplementation: Sendable {
   }
 
   public var highlights: AdjustmentRendering.Implementation<HighlightsFeature> {
-    Self.implementation("highlights") { feature, image, _ in
+    if bitmapLight == .joint {
+      return Self.implementation("highlights", version: "3", calibration: "gk6-light-v1") { feature, image, _ in
+        try BitmapLightRecipe.apply(to: image, highlights: -100 * feature.value, shadows: 0)
+      }
+    }
+    return Self.implementation("highlights") { feature, image, _ in
       try HighlightShadowRecipe.apply(to: image, highlights: true, value: feature.value)
     }
   }
 
   public var shadows: AdjustmentRendering.Implementation<ShadowsFeature> {
-    Self.implementation("shadows") { feature, image, _ in
+    if bitmapLight == .joint {
+      return Self.implementation("shadows", version: "3", calibration: "gk6-light-v1") { feature, image, _ in
+        try BitmapLightRecipe.apply(to: image, highlights: 0, shadows: 100 * feature.value)
+      }
+    }
+    return Self.implementation("shadows") { feature, image, _ in
       try HighlightShadowRecipe.apply(to: image, highlights: false, value: feature.value)
     }
   }
 
   public var highlightsShadows: AdjustmentRendering.Implementation<HighlightsShadowsFeature> {
-    Self.implementation("highlights-shadows") { feature, image, _ in
+    if bitmapLight == .joint {
+      return Self.implementation("highlights-shadows", version: "3", calibration: "gk6-light-v1") { feature, image, _ in
+        try BitmapLightRecipe.apply(to: image, highlights: feature.highlights, shadows: feature.shadows)
+      }
+    }
+    return Self.implementation("highlights-shadows") { feature, image, _ in
       let h = feature.highlights.isFinite ? min(100, max(-100, feature.highlights)) : 0
       let s = feature.shadows.isFinite ? min(100, max(-100, feature.shadows)) : 0
       let compressesRange = h < 0 && s > 0

@@ -8,6 +8,9 @@ research procedures below are retained as historical documentation of the
 [pre-split implementation](https://github.com/FluidGroup/Brightroom/tree/b92ea6b110b9e920e90109974d54f20b4b06f50d),
 not a description of today's standard processing.
 
+See [Bitmap Highlights and Shadows](bitmap-light.md) for the newer joint
+model, its validation results and the XMP Lab integration.
+
 ## Historical calibrated implementation
 
 

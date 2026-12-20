@@ -117,3 +117,17 @@ All 920 requested conditions were captured and registered. The full study has 69
 Forty-two nonneutral Vignette exports omit the requested zero-valued Highlights control because Amount is positive or Style is Paint Overlay. The audit records `omittedInactiveSettings`; only a missing **zero** in these inactive contexts is accepted. Missing active values, changed values and missing nonzero requests still fail registration. This matches [Adobe's documented applicability](https://helpx.adobe.com/lightroom-classic/desktop/process-and-develop-photos/retouch-photos.html): Highlights applies only to negative Amount in Highlight/Color Priority styles. Three explicitly authored Highlights=75 probes in Paint Overlay retain the value but are marked `inactiveRequestedControls`; they must not be treated as evidence that this control affects Paint Overlay pixels.
 
 The first strict audit and every original export remain in the local acquisition workspace. Portable source bytes, requested/resolved settings, ICC and omission records are retained in the study. Brightroom's neutral and Exposure +1 replay completed with two renders/comparisons and zero processing failures; the measured Exposure mismatch is retained, not presented as compatibility.
+
+## Bitmap Highlights and Shadows
+
+Use a dedicated research catalog. Choose a fresh job directory and a
+unique study name for each repeat. The [frozen plan](../scripts/light_plan.py)
+covers 21 synthetic RGB sources with 570 conditions.
+
+```sh
+python3 scripts/acquire.py prepare .tmp/light-repeat --light \
+  --catalog '/absolute/path/to/Research.lrcat'
+# Run this job's GradingKitCapture.lrplugin in Lightroom Classic.
+python3 scripts/acquire.py register .tmp/light-repeat --study light-repeat
+python3 scripts/references.py verify
+```

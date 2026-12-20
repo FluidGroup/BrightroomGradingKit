@@ -69,6 +69,10 @@ jobs:
         run: |
           python3 scripts/check_contrast_accuracy.py .tmp/contrast \
             --renderer .build/debug/grading-compare --report .tmp/contrast-summary.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Check single and paired bitmap light controls
+        run: |
+          python3 scripts/check_bitmap_light.py .tmp/bitmap-light \
+            --renderer .build/debug/grading-compare --report .tmp/bitmap-light-summary.json >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -88,4 +92,6 @@ jobs:
             .tmp/curve-primary-summary.json
             .tmp/contrast/*.json
             .tmp/contrast-summary.json
+            .tmp/bitmap-light/*.json
+            .tmp/bitmap-light-summary.json
           include-hidden-files: true

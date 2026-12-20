@@ -10,7 +10,10 @@ actor PreviewRenderer {
 
   private let renderer: FeatureRenderer = {
     var setup = AdjustmentRendering.Setup()
-    let grading = GradingImplementation()
+    let grading = GradingImplementation(bitmapLight: .joint)
+    setup.replace(HighlightsFeature.self, with: grading.highlights)
+    setup.replace(ShadowsFeature.self, with: grading.shadows)
+    setup.replace(HighlightsShadowsFeature.self, with: grading.highlightsShadows)
     setup.replace(ContrastFeature.self, with: grading.contrast)
     setup.replace(ParametricCurveFeature.self, with: grading.parametricCurve)
     setup.replace(ColorCalibrationFeature.self, with: grading.colorCalibration)

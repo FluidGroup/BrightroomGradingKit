@@ -18,7 +18,7 @@ let package = Package(
     .target(
       name: "BrightroomGradingKit",
       dependencies: [.product(name: "BrightroomParametric", package: "Brightroom")],
-      exclude: ["Kernels/ColorAdjustmentWorkingSpace.metalh"],
+      exclude: ["Kernels/ColorAdjustmentWorkingSpace.metalh", "Kernels/BitmapLightFit.metalh"],
       resources: [.process("Resources")],
       plugins: [.plugin(name: "BuildGradingKernels")]
     ),

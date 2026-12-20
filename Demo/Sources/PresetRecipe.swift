@@ -54,11 +54,14 @@ struct PresetRecipe {
     if let value = number("Contrast2012", range: -100...100), value != 0 {
       effects.append(.init(ContrastFeature(lightroomAmount: value)))
     }
-    if let value = number("Highlights2012", range: -100...100), value != 0 {
-      effects.append(.init(HighlightsFeature(value: -value / 100)))
-    }
-    if let value = number("Shadows2012", range: -100...100), value != 0 {
-      effects.append(.init(ShadowsFeature(value: value / 100)))
+    let highlights = number("Highlights2012", range: -100...100) ?? 0
+    let shadows = number("Shadows2012", range: -100...100) ?? 0
+    if highlights != 0 && shadows != 0 {
+      effects.append(.init(HighlightsShadowsFeature(highlights: highlights, shadows: shadows)))
+    } else if highlights != 0 {
+      effects.append(.init(HighlightsFeature(lightroomAmount: highlights)))
+    } else if shadows != 0 {
+      effects.append(.init(ShadowsFeature(lightroomAmount: shadows)))
     }
     if let value = number("Vibrance", range: -100...100), value != 0 {
       effects.append(.init(VibranceFeature(amount: value)))

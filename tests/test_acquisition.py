@@ -12,6 +12,7 @@ sys.path.insert(0, str(REPO/'scripts'))
 import acquire
 import contrast_plan
 import curve_primary_plan
+import light_plan
 
 
 class ChartPlanTests(unittest.TestCase):
@@ -20,6 +21,7 @@ class ChartPlanTests(unittest.TestCase):
         (curve_primary_plan.EDITION, dict(calibration=182, validation=57, control=2)),
         (contrast_plan.EDITION, dict(calibration=146, validation=46, control=71)),
         (contrast_plan.METER, dict(calibration=82, validation=24, control=94)),
+        (light_plan.EDITION, dict(calibration=435, validation=114, control=21)),
     ]:
       with self.subTest(edition=edition):
         self.check_plan(edition, counts)

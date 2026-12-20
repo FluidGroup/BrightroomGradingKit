@@ -38,8 +38,8 @@ leaves the document's standard RAW development unchanged.
 | Vibrance | Independent Lightroom Classic SDR response at nine amounts, including zero. [Capture, validation and reproduction](docs/calibration/vibrance.md). |
 | ParametricCurve | Four overlapping regions with three movable splits. [Measured tone model](docs/calibration/curves-and-primaries.md). |
 | ColorCalibration | Six RGB primary hue and saturation controls in a fitted linear domain. Shadow Tint is preserved as a parameter and has zero response in this developed-RGB approximation. |
-| Highlights, Shadows | Original measured spatial responses |
-| HighlightsShadows | Original calibrated interaction followed by Shadows and Highlights; original authored amounts reach the callback before decomposition |
+| Highlights, Shadows | Original spatial model by default. XMP Lab selects [bitmapLight .joint](docs/calibration/bitmap-light.md) |
+| HighlightsShadows | The legacy model applies Shadows then Highlights. The joint model evaluates both controls on the same input |
 | Whites, Blacks | Original tonal-point lattices and adaptive strong Whites |
 | ColorMixer | Original measured eight-band response |
 | ColorGrading | Original measured channel curves and global response |

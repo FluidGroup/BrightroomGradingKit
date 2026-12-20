@@ -21,7 +21,7 @@ undo history.
 
 ## RAW input
 
-Use [`makeRAWImage(from:highlightsShadows:)`](docs/calibration/raw-light.md)
+Use [`makeRAWImage(from:highlightsShadows:linearSpaceFilter:)`](docs/calibration/raw-light.md)
 on a configured `CIRAWFilter` to evaluate exposure, highlights and shadows
 together before the SDR tone curve. Pass the resulting lazy image to
 Brightroom with the remaining features. The host chooses this development

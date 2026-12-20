@@ -1,6 +1,6 @@
 # RAW exposure, highlights and shadows
 
-Use `makeRAWImage(from:highlightsShadows:)` when the host still has the
+Use `makeRAWImage(from:highlightsShadows:linearSpaceFilter:)` when the host still has the
 RAW original. It returns a lazy, SDR-targeted image with a measured tone
 curve. This is an experimental development option. Installing the regular
 feature calculations leaves Brightroom's default RAW development intact.
@@ -27,6 +27,36 @@ result to `ExportRenderer` with the remaining features. Omit the exposure and
 highlight/shadow edits already supplied here. Apply the same development
 when preparing a preview. A document rendered by Brightroom's own
 `render()` still uses its usual RAW development.
+
+## Optional processing inside the decoder
+
+The trailing closure runs through `CIRAWFilter.linearSpaceFilter` on the
+copy. For example, a host can supply a sensor exposure correction, separate
+from the creative EV adjustment. The closure returns a lazy Core Image graph.
+
+```swift
+let developed = try GradingImplementation().makeRAWImage(
+  from: decoder, highlightsShadows: .init(highlights: -37, shadows: 17)
+) { linear in
+  linear.applyingFilter("CIExposureAdjust", parameters: [kCIInputEVKey: -0.25])
+}
+```
+
+Use the same operation for preview and export. Keep the input extent and
+avoid clamping channels. The hook can run before orientation. Its pixels
+carry no guaranteed Display P3 interpretation. A second hook, a changed
+extent, or a skipped operation throws. Errors from the closure propagate
+to the caller. The default path installs no additional filter.
+
+On macOS, using a one-third scale probe with boost and shadow bias disabled,
+a +1 EV linear hook produced the same sampled green values as doubling
+the decoder output on one mosaiced DNG. The same comparison on two Apple
+ProRAW files gave mean absolute differences of 0.356 and 0.356 in extended
+linear P3 (128 × 96 samples). This rules out moving calibrated exposure or
+the whole spatial response into the hook unconditionally. The calibration
+below uses no hook.
+
+## Development settings
 
 The method copies the decoder. It keeps baseline exposure, reads the
 relative exposure, and evaluates with relative exposure, boost and shadow

@@ -53,6 +53,54 @@ struct RAWLightTests {
     }
   }
 
+  @Test func linearAdjustmentRunsBeforeToneMappingAndLeavesDecoderUntouched() throws {
+    let filter = try decoder()
+    let normal = try steps(grading.makeRAWImage(from: filter))
+    let linear = try steps(grading.makeRAWImage(from: filter) { input in
+      input.applyingFilter("CIExposureAdjust", parameters: [kCIInputEVKey: 1])
+    })
+    #expect(filter.linearSpaceFilter == nil)
+    #expect(filter.exposure == 0)
+    #expect(linear[40] > normal[40] + 8)
+    #expect(linear[56] < 100.1)
+    filter.exposure = 1
+    let once = try steps(grading.makeRAWImage(from: filter))
+    #expect(abs(linear[40] - once[40]) < 1)
+  }
+
+  @Test func linearHookSeesTheScaledSensorBeforeOrientation() throws {
+    let filter = try decoder()
+    filter.scaleFactor = 0.5
+    filter.orientation = .right
+    let pair = HighlightsShadowsFeature(highlights: -37, shadows: 17)
+    let reference = try grading.makeRAWImage(from: filter, highlightsShadows: pair)
+    var observed: CGRect?
+    let developed = try grading.makeRAWImage(from: filter, highlightsShadows: pair) { input in
+      observed = input.extent
+      return input
+    }
+    let extent = try #require(observed)
+    #expect(extent.width > extent.height)
+    #expect(developed.extent.width < developed.extent.height)
+    #expect(developed.extent == reference.extent)
+    #expect(try equal(pixels(developed), pixels(reference)))
+  }
+
+  @Test func linearFilterErrorsAreVisibleToTheCaller() throws {
+    enum Failure: Error { case rejected }
+    let filter = try decoder()
+    #expect(throws: Failure.rejected) {
+      _ = try grading.makeRAWImage(from: filter) { _ in throw Failure.rejected }
+    }
+    #expect(throws: FeatureEvaluationError.self) {
+      _ = try grading.makeRAWImage(from: filter) { $0.cropped(to: .zero) }
+    }
+    filter.linearSpaceFilter = CIFilter(name: "CIExposureAdjust")
+    #expect(throws: FeatureEvaluationError.self) {
+      _ = try grading.makeRAWImage(from: filter) { $0 }
+    }
+  }
+
   @Test func neutralToneCurveAppliesRelativeExposureOnce() throws {
     let filter = try decoder()
     let base = try steps(grading.makeRAWImage(from: filter))

@@ -8,14 +8,16 @@ import Testing
 /// The test builds the sensor data locally, with no embedded preview or XMP.
 enum SyntheticRAW {
 
-  static func stepChart(shift: Int = 0) -> Data {
+  static func stepChart(shift: Int = 0, profileName: String? = nil) -> Data {
     let width = 768, height = 512
-    let entries = 19
+    let profile = profileName.map { Array($0.utf8) + [UInt8(0)] } ?? []
+    let entries = profile.isEmpty ? 19 : 20
     let name = Array("Brightroom Synthetic CFA 1".utf8) + [UInt8(0)]
     let nameOffset = 8 + 2 + 12 * entries + 4
     let matrixOffset = nameOffset + name.count + name.count % 2
     let balanceOffset = matrixOffset + 8 * 9
-    let sensorOffset = balanceOffset + 8 * 3
+    let profileOffset = balanceOffset + 8 * 3
+    let sensorOffset = profileOffset + profile.count + profile.count % 2
     var data = Data(capacity: sensorOffset + width * height * 2)
 
     func short(_ value: Int) {
@@ -58,6 +60,10 @@ enum SyntheticRAW {
     entry(50721, 10, 9, matrixOffset)
     entry(50728, 5, 3, balanceOffset)
     entry(50778, 3, 1, 21) // D65
+    if !profile.isEmpty {
+      precondition(profile.count > 4)
+      entry(50936, 2, profile.count, profileOffset)
+    }
     long(0)
     data.append(contentsOf: name)
     if name.count % 2 != 0 { data.append(0) }
@@ -68,6 +74,8 @@ enum SyntheticRAW {
       long(numerator)
       long(100000)
     }
+    data.append(contentsOf: profile)
+    if profile.count % 2 != 0 { data.append(0) }
     precondition(data.count == sensorOffset)
 
     let neutral = SIMD3<Double>(0.54, 1, 0.71)

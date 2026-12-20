@@ -29,7 +29,8 @@ nonisolated enum RAWLightRecipe {
   }()
 
   static func apply(
-    to scene: CIImage, exposure: Float, highlightsShadows: HighlightsShadowsFeature
+    to scene: CIImage, exposure: Float, highlightsShadows: HighlightsShadowsFeature,
+    appleEmbedded: Bool
   ) throws -> CIImage {
     let bounds = scene.extent
     guard exposure.isFinite, !bounds.isInfinite, !bounds.isEmpty,
@@ -44,9 +45,10 @@ nonisolated enum RAWLightRecipe {
     let h = strength(highlightsShadows.highlights)
     let s = strength(highlightsShadows.shadows)
     let kernels = try kernels.get()
+    let profile: Float = appleEmbedded ? 1 : 0
     return try ColorAdjustmentKernelSpace.apply(to: scene, kernelName: "brightroomRAWLight") { image in
       if h == 0 && s == 0 {
-        guard let result = kernels.base.apply(extent: bounds, arguments: [image, exposure]) else {
+        guard let result = kernels.base.apply(extent: bounds, arguments: [image, exposure, profile]) else {
           throw FeatureEvaluationError.imageCreationFailed("RAW tone curve")
         }
         return result
@@ -88,7 +90,7 @@ nonisolated enum RAWLightRecipe {
         return rect.offsetBy(dx: -origin.x, dy: -origin.y)
           .applying(.init(scaleX: scale, y: scale)).insetBy(dx: -1, dy: -1)
       }, arguments: [image, dark, mid, bright, surround.clampedToExtent(),
-        stops.samplingLinear(), geometry, exposure]) else {
+        stops.samplingLinear(), geometry, exposure, profile]) else {
         throw FeatureEvaluationError.imageCreationFailed("RAW light")
       }
       return result

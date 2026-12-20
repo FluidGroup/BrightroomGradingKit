@@ -13,9 +13,9 @@ struct RAWLightTests {
 
   private let grading = GradingImplementation()
 
-  private func decoder() throws -> CIRAWFilter {
+  private func decoder(profileName: String? = nil) throws -> CIRAWFilter {
     let filter = try #require(CIRAWFilter(
-      imageData: SyntheticRAW.stepChart(), identifierHint: "com.adobe.raw-image"))
+      imageData: SyntheticRAW.stepChart(profileName: profileName), identifierHint: "com.adobe.raw-image"))
     #expect(filter.nativeSize == CGSize(width: 768, height: 512))
     return filter
   }
@@ -99,6 +99,30 @@ struct RAWLightTests {
     #expect(throws: FeatureEvaluationError.self) {
       _ = try grading.makeRAWImage(from: filter) { $0 }
     }
+  }
+
+  // Identical Bayer samples isolate profile selection and relative EV.
+  // Photographic accuracy is measured separately on actual ProRAW files.
+  @Test func appleEmbeddedProfileSelectsItsOwnCurve() throws {
+    let filter = try decoder(profileName: "Apple Embedded Color Profile")
+    let baseline = filter.baselineExposure
+    let local = filter.localToneMapAmount
+    let regular = try steps(grading.makeRAWImage(from: decoder()))
+    let other = try steps(grading.makeRAWImage(from: decoder(profileName: "Other Color Profile")))
+    let neutral = try steps(grading.makeRAWImage(from: filter))
+    let active = try steps(grading.makeRAWImage(
+      from: filter, highlightsShadows: .init(highlights: -0.01, shadows: 0.01)))
+    #expect(abs(regular[40] - other[40]) < 0.1)
+    #expect(regular[40] - neutral[40] > 10)
+    #expect(abs(active[40] - neutral[40]) < 0.5)
+    #expect(filter.baselineExposure == baseline)
+    #expect(filter.localToneMapAmount == local)
+    filter.exposure = 2
+    let raised = try steps(grading.makeRAWImage(from: filter))
+    // Nine steps of the chart span two stops.
+    #expect(abs(raised[36] - neutral[45]) < 1)
+    #expect(raised[36] > neutral[36] + 20)
+    #expect(filter.exposure == 2)
   }
 
   @Test func neutralToneCurveAppliesRelativeExposureOnce() throws {

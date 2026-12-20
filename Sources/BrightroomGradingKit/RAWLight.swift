@@ -2,6 +2,7 @@
 
 import BrightroomParametric
 import CoreImage
+import ImageIO
 
 extension GradingImplementation {
 
@@ -10,7 +11,8 @@ extension GradingImplementation {
   /// Configure the decoder version, orientation, scale, white balance and relative
   /// exposure on a fresh filter. This method works on a copy. It replaces the
   /// decoder's boost, shadow bias, gamut mapping and dynamic-range settings to
-  /// preserve headroom until the measured SDR tone curve is applied.
+  /// match the measured SDR tone curve. Apple Embedded Color Profile DNGs
+  /// also bypass local tone mapping on supported decoders.
   ///
   /// Pass the result to Brightroom as the input of the remaining features. Omit
   /// the exposure and highlight/shadow edits already applied here. Installing
@@ -38,7 +40,21 @@ extension GradingImplementation {
     decoder.boostAmount = 0
     decoder.shadowBias = 0
     decoder.isGamutMappingEnabled = false
-    decoder.extendedDynamicRangeAmount = 1
+
+    let dng = decoder.properties[kCGImagePropertyDNGDictionary as String] as? [String: Any]
+    // CIRAWFilter on macOS returns "ProfileName", while the ImageIO
+    // constant spells the same DNG tag "DNGProfileName".
+    let profile = dng?[kCGImagePropertyDNGProfileName as String] as? String
+      ?? dng?[kCGImagePropertyProfileName as String] as? String
+    let appleEmbedded = profile == "Apple Embedded Color Profile"
+
+    // Keep the file's baseline exposure. The embedded profile has a
+    // different scene scale and already carries highlight headroom.
+    decoder.extendedDynamicRangeAmount = appleEmbedded ? 0 : 1
+    if appleEmbedded && decoder.isLocalToneMapSupported {
+      decoder.localToneMapAmount = 0
+    }
+
     let customFilter = linearSpaceFilter.map(LinearSpaceFilter.init)
     if let customFilter {
       guard filter.linearSpaceFilter == nil else {
@@ -54,7 +70,8 @@ extension GradingImplementation {
     guard let scene = output else {
       throw FeatureEvaluationError.imageCreationFailed("Develop RAW source")
     }
-    return try RAWLightRecipe.apply(to: scene, exposure: ev, highlightsShadows: highlightsShadows)
+    return try RAWLightRecipe.apply(
+      to: scene, exposure: ev, highlightsShadows: highlightsShadows, appleEmbedded: appleEmbedded)
   }
 }
 

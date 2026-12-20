@@ -23,6 +23,19 @@ constant float lightness[] = {
   99.6860954f, 100.0000000f, 100.0000000f, 100.0000000f, 100.0000000f
 };
 
+// Apple Embedded Color Profile with local tone mapping and EDR at zero.
+// Same quarter-stop grid as lightness. Only the final tone curve changes.
+constant float appleLightness[] = {
+  0.00f, 0.00f, 0.00f, 0.00f, 0.00f, 0.00f, 0.00f, 0.00f,
+  0.00f, 0.00f, 0.00f, 0.00f, 0.00f, 0.00f, 0.00f, 0.00f,
+  0.02f, 0.03f, 0.04f, 0.06f, 0.10f, 0.17f, 0.20f, 0.32f,
+  0.50f, 0.74f, 1.04f, 1.44f, 2.48f, 4.43f, 7.59f, 11.50f,
+  15.53f, 19.53f, 23.62f, 27.69f, 32.02f, 36.59f, 41.33f, 46.40f,
+  51.61f, 56.90f, 62.22f, 67.50f, 72.73f, 77.68f, 82.18f, 86.14f,
+  88.51f, 91.09f, 93.29f, 94.94f, 96.31f, 97.40f, 98.23f, 98.84f,
+  99.32f, 99.70f, 100.00f
+};
+
 // Two stop gains (highlights and shadows) per term at each luminance
 // knot. The first thirteen terms describe the image, the last describes
 // its local surround. The input order is given in brightroomRAWStops.
@@ -118,23 +131,26 @@ float logLuminance(float3 rgb) {
   return log2(clamp(y, 1.0f / 4096.0f, 2.0f));
 }
 
-float displayValue(float linear, float ev) {
+float displayValue(float linear, float ev, bool appleEmbedded) {
   float x = clamp((log2(max(linear, 1e-20f)) + ev + 12.0f) * 4.0f, 0.0f, 58.0f);
   int i = min(int(x), 57);
-  float l = mix(lightness[i], lightness[i + 1], x - float(i));
+  float t = x - float(i);
+  float l = appleEmbedded ? mix(appleLightness[i], appleLightness[i + 1], t)
+                          : mix(lightness[i], lightness[i + 1], t);
   float f = (l + 16.0f) / 116.0f;
   return l > 8.0f ? f * f * f : l / 903.296296f;
 }
 
 // Tone the two extrema in linear ROMM. The middle channel keeps its
 // relative position, avoiding three independent highlight shoulders.
-float4 develop(float4 source, float ev) {
+float4 develop(float4 source, float ev, bool appleEmbedded) {
   if (source.a <= 0.0f) return source;
   float3 rgb = brightroom::linearP3ToROMM(source.rgb / source.a);
   float low = min(rgb.r, min(rgb.g, rgb.b));
   float high = max(rgb.r, max(rgb.g, rgb.b));
   float3 t = (rgb - low) / max(high - low, 1e-9f);
-  float3 result = mix(float3(displayValue(low, ev)), float3(displayValue(high, ev)), t);
+  float3 result = mix(float3(displayValue(low, ev, appleEmbedded)),
+                      float3(displayValue(high, ev, appleEmbedded)), t);
   return float4(brightroom::linearROMMToP3(result) * source.a, source.a);
 }
 
@@ -151,8 +167,8 @@ float2 rangeSum(float4 field, float x, float first) {
 
 extern "C" { namespace coreimage {
 
-  float4 brightroomRAWBase(sample_t source, float ev) {
-    return develop(source, ev);
+  float4 brightroomRAWBase(sample_t source, float ev, float appleEmbedded) {
+    return develop(source, ev, appleEmbedded > 0.0f);
   }
 
   // Use a bounded log exposure for analysis. The original samples remain
@@ -236,7 +252,7 @@ extern "C" { namespace coreimage {
   }
 
   float4 brightroomRAWLight(sampler image, sampler dark, sampler mid, sampler bright,
-    sampler surround, sampler stops, float3 geometry, float ev, destination dest) {
+    sampler surround, sampler stops, float3 geometry, float ev, float appleEmbedded, destination dest) {
     float4 pixel = sample(image, samplerCoord(image));
     if (pixel.a <= 0.0f) return pixel;
     float x = logLuminance(unpremultiply(pixel).rgb);
@@ -251,7 +267,7 @@ extern "C" { namespace coreimage {
     float2 pos = float2((base - shift + 12.0f) * (11.0f / 13.5f), neighborhood - base + 13.0f);
     float2 uv = clamp(pos, float2(0.0f), float2(11.0f, 26.0f)) + 0.5f;
     float adjustment = sample(stops, samplerTransform(stops, uv)).r;
-    return develop(pixel, ev + adjustment);
+    return develop(pixel, ev + adjustment, appleEmbedded > 0.0f);
   }
 
 }} // extern "C" namespace coreimage

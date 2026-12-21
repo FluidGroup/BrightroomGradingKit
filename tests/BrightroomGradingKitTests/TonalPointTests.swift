@@ -15,6 +15,28 @@ struct TonalPointTests {
   ])
 
   @Test
+  func compactPointsValidateDirectionsAndPreserveCoverage() throws {
+    for invalid: Double in [1, -101, .nan, .infinity, -.infinity] {
+      #expect(CompactTonalPointsFeature(whites: invalid, blacks: 0) == nil)
+      #expect(CompactTonalPointsFeature(whites: 0, blacks: -invalid) == nil)
+    }
+    let input: [SIMD4<Float>] = [.zero, SIMD4(0.1, 0.1, 0.1, 0.5), SIMD4(0.8, 0.8, 0.8, 1)]
+    let source = Self.image(input)
+    let neutral = try #require(CompactTonalPointsFeature(whites: 0, blacks: 0))
+    let renderer = FeatureRenderer(adjustmentRendering: makeGradingRendering())
+    #expect(try renderer.makeImage(from: source, feature: neutral) === source)
+    for (w, b) in [(-22.0, 11.0), (-100, 0), (0, 100), (-100, 100)] {
+      let pair = try #require(CompactTonalPointsFeature(whites: w, blacks: b))
+      let output = try Self.render(input, feature: pair)
+      #expect(output.map(\.w) == input.map(\.w))
+      #expect(output[0] == .zero)
+      #expect(abs(output[1].x - output[1].y) < 0.001)
+      if b == 0 { #expect(output[2].x < input[2].x) }
+      if w == 0 { #expect(output[1].x > input[1].x) }
+    }
+  }
+
+  @Test
   func neutralBypassAndStoredParameters() throws {
     let source = Self.image([SIMD4(-0.1, 0.3, 1.3, 1)])
     #expect(try FeatureRenderer(adjustmentRendering: makeGradingRendering()).makeImage(from: source, feature: WhitesFeature()) === source)

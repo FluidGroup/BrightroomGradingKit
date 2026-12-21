@@ -36,7 +36,9 @@ nonisolated enum DehazeRecipe {
       throw FeatureEvaluationError.imageCreationFailed("Dehaze requires a finite input extent")
     }
     let kernels = try kernels.get()
-    return try ColorAdjustmentKernelSpace.apply(to: image, kernelName: "brightroomDehaze") { input in
+    return try ColorAdjustmentKernelSpace.apply(to: image, kernelName: "brightroomDehaze") { upstream in
+      let cache = GuideCache(input: upstream)
+      let input = try cache.sharedInput(upstream)
       let origin = bounds.origin
       let localInput = input.transformed(by: .init(translationX: -origin.x, y: -origin.y))
       guard let fields = kernels.guides.apply(extent: localInput.extent, arguments: [localInput]) else {
@@ -45,8 +47,8 @@ nonisolated enum DehazeRecipe {
       let longEdge = max(bounds.width, bounds.height)
       let scale = min(1, 1024 / longEdge)
       let extent = localInput.extent.applying(.init(scaleX: scale, y: scale))
-      let guides = fields.clampedToExtent().applyingFilter("CILanczosScaleTransform",
-        parameters: [kCIInputScaleKey: scale, "inputAspectRatio": 1]).cropped(to: extent)
+      let guides = try cache.reduced(fields.clampedToExtent().applyingFilter("CILanczosScaleTransform",
+        parameters: [kCIInputScaleKey: scale, "inputAspectRatio": 1]).cropped(to: extent))
       let radius = max(0.5, 16 * longEdge * scale / 1024)
       let diameter = Int(radius.rounded()) * 2 + 1
       func blur(_ source: CIImage, radius: CGFloat) -> CIImage {
@@ -58,13 +60,13 @@ nonisolated enum DehazeRecipe {
       else { throw FeatureEvaluationError.imageCreationFailed("Dehaze neighborhood guides") }
       let minimum = dark.clampedToExtent().applyingFilter("CIMorphologyRectangleMinimum",
         parameters: ["inputWidth": diameter, "inputHeight": diameter]).cropped(to: extent)
-      let local = blur(minimum, radius: radius / 3)
+      let local = cache.reuse(blur(minimum, radius: radius / 3))
       guard let weighted = kernels.coverage.apply(extent: extent, arguments: [local, guides]) else {
         throw FeatureEvaluationError.imageCreationFailed("Dehaze scene coverage")
       }
       let region = [kCIInputExtentKey: CIVector(cgRect: extent)]
-      let mean = weighted.applyingFilter("CIAreaAverage", parameters: region)
-      let peak = broad.applyingFilter("CIAreaMaximum", parameters: region)
+      let mean = cache.reuse(weighted.applyingFilter("CIAreaAverage", parameters: region))
+      let peak = cache.reuse(broad.applyingFilter("CIAreaMaximum", parameters: region))
       let geometry = CIVector(x: origin.x, y: origin.y, z: scale)
       guard let result = kernels.response.apply(extent: bounds, roiCallback: { index, rect in
         switch index {

@@ -17,7 +17,9 @@ nonisolated enum HighlightShadowRecipe {
     let control = (highlights ? 0 : 2) + (amount > 0 ? 1 : 0)
     let calibration = try calibration.get()
     let kernels = try kernels.get()
-    return try ColorAdjustmentKernelSpace.apply(to: image, kernelName: "brightroomSpatialTone") { input in
+    return try ColorAdjustmentKernelSpace.apply(to: image, kernelName: "brightroomSpatialTone") { upstream in
+      let cache = GuideCache(input: upstream)
+      let input = try cache.sharedInput(upstream)
       guard let logLuminance = kernels.luminance.apply(extent: input.extent, arguments: [input, Float(control)]) else {
         throw FeatureEvaluationError.imageCreationFailed("Spatial tone luminance")
       }
@@ -25,14 +27,15 @@ nonisolated enum HighlightShadowRecipe {
       // output still uses every original RGB pixel, with no image readback.
       let factor = min(1, 512 / max(input.extent.width, input.extent.height))
       let extent = input.extent.applying(.init(scaleX: factor, y: factor))
-      let guide = logLuminance.clampedToExtent().applyingFilter("CILanczosScaleTransform",
-        parameters: [kCIInputScaleKey: factor, "inputAspectRatio": 1]).cropped(to: extent)
+      let guide = try cache.reduced(logLuminance.clampedToExtent().applyingFilter("CILanczosScaleTransform",
+        parameters: [kCIInputScaleKey: factor, "inputAspectRatio": 1]).cropped(to: extent))
       let radiusScale = max(extent.width, extent.height) / 1024
       let blurred = [4.0, 16, 64, 256].map { radius in
-        guide.clampedToExtent().applyingFilter("CIGaussianBlur",
-          parameters: [kCIInputRadiusKey: radius * radiusScale]).cropped(to: extent)
+        cache.reuse(guide.clampedToExtent().applyingFilter("CIGaussianBlur",
+          parameters: [kCIInputRadiusKey: radius * radiusScale]).cropped(to: extent))
       }
-      let mean = guide.applyingFilter("CIAreaAverage", parameters: [kCIInputExtentKey: CIVector(cgRect: extent)])
+      let mean = cache.reuse(guide.applyingFilter("CIAreaAverage",
+        parameters: [kCIInputExtentKey: CIVector(cgRect: extent)]))
       guard let deviations = kernels.deviations.apply(extent: extent,
         roiCallback: { index, rect in index == 2 ? mean.extent : rect },
         arguments: [guide, blurred[0], mean]) else {
@@ -40,8 +43,8 @@ nonisolated enum HighlightShadowRecipe {
       }
       // A second pass measures squared deviations directly, avoiding the
       // cancellation of E[x²] - E[x]² in half-float rendering of flat fields.
-      let statistics = deviations.applyingFilter("CIAreaAverage",
-        parameters: [kCIInputExtentKey: CIVector(cgRect: extent)])
+      let statistics = cache.reuse(deviations.applyingFilter("CIAreaAverage",
+        parameters: [kCIInputExtentKey: CIVector(cgRect: extent)]))
       let table = calibration.table
       let colorGains: CIImage
       if control == 0 {
@@ -51,14 +54,14 @@ nonisolated enum HighlightShadowRecipe {
           roiCallback: { _, _ in statistics.extent }, arguments: [statistics]) else {
           throw FeatureEvaluationError.imageCreationFailed("Highlights color response")
         }
-        colorGains = gains
+        colorGains = cache.reuse(gains)
       } else if control == 2 {
         // Four luminance knots share the same scene weights across the whole image.
         guard let gains = kernels.shadowColorGains.apply(extent: CGRect(x: 0, y: 0, width: 4, height: 4),
           roiCallback: { _, _ in statistics.extent }, arguments: [statistics]) else {
           throw FeatureEvaluationError.imageCreationFailed("Shadows color response")
         }
-        colorGains = gains
+        colorGains = cache.reuse(gains)
       } else {
         colorGains = statistics
       }
@@ -105,7 +108,8 @@ nonisolated enum HighlightShadowRecipe {
       let sampleScale = min(1, 256 / longEdge)
       let transform = CGAffineTransform(scaleX: sampleScale, y: sampleScale)
       let guideExtent = input.extent.applying(transform).integral
-      let smallInput = input.clampedToExtent().samplingNearest().transformed(by: transform).cropped(to: guideExtent)
+      let smallInput = try cache.reduced(input.clampedToExtent().samplingNearest()
+        .transformed(by: transform).cropped(to: guideExtent))
       let smallOutput = try spatialResponse(to: smallInput, guideScale: factor / sampleScale, magnitude: 50)
       guard let colors = kernels.neighborColor.apply(extent: guideExtent, arguments: [smallInput]),
         let losses = kernels.neighborLoss.apply(extent: guideExtent, arguments: [smallInput, smallOutput]),
@@ -137,7 +141,8 @@ nonisolated enum HighlightShadowRecipe {
         sceneTone = histogram
       }
       return try spatialResponse(to: input, guideScale: factor, magnitude: abs(amount),
-        colors: colors, correction: correction, sceneTone: sceneTone, sampleScale: sampleScale)
+        colors: cache.reuse(colors), correction: cache.reuse(correction),
+        sceneTone: cache.reuse(sceneTone), sampleScale: sampleScale)
     }
   }
 

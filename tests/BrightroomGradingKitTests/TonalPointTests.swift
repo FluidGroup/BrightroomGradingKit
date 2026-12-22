@@ -37,6 +37,24 @@ struct TonalPointTests {
   }
 
   @Test
+  func defaultRenderingSelectsFormulaByDirection() throws {
+    var setup = AdjustmentRendering.Setup()
+    GradingImplementation(tonalPoints: .calibrated).install(into: &setup)
+    let calibrated = FeatureRenderer(adjustmentRendering: setup.makeRendering())
+    func legacy(_ feature: some Feature) throws -> [SIMD4<Float>] {
+      Self.pixels(try calibrated.makeImage(from: Self.image(Self.photo), feature: feature))
+    }
+    let whites = try #require(CompactTonalPointsFeature(whites: -22, blacks: 0))
+    let blacks = try #require(CompactTonalPointsFeature(whites: 0, blacks: 11))
+    #expect(try Self.render(Self.photo, feature: WhitesFeature(amount: -22)) == Self.render(Self.photo, feature: whites))
+    #expect(try Self.render(Self.photo, feature: BlacksFeature(amount: 11)) == Self.render(Self.photo, feature: blacks))
+    let positive = WhitesFeature(amount: 43)
+    let negative = BlacksFeature(amount: -38)
+    #expect(try Self.render(Self.photo, feature: positive) == legacy(positive))
+    #expect(try Self.render(Self.photo, feature: negative) == legacy(negative))
+  }
+
+  @Test
   func neutralBypassAndStoredParameters() throws {
     let source = Self.image([SIMD4(-0.1, 0.3, 1.3, 1)])
     #expect(try FeatureRenderer(adjustmentRendering: makeGradingRendering()).makeImage(from: source, feature: WhitesFeature()) === source)

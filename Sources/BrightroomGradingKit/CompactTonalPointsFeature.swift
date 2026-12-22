@@ -5,7 +5,7 @@ import CoreImage
 import Foundation
 
 /// Approximate Whites followed by Blacks in one pass without the measured cubes.
-/// Use separate features for exact compatibility or for other slider directions.
+/// For exact replay, use separate features with GradingImplementation(tonalPoints: .calibrated).
 public struct CompactTonalPointsFeature: ImageEffect, Equatable {
   public let whites: Double
   public let blacks: Double

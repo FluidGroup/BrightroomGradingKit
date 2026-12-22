@@ -1,9 +1,17 @@
 # Compact tonal points
 
-For adjacent Whites followed by Blacks, a host can explicitly trade exact
-calibration for a single Metal pass. Keep the existing feature pair whenever
-exact replay is required. Store the selected implementation with the edit
-in the host and use the same choice for preview and export.
+GradingImplementation() uses the formula for negative Whites and positive
+Blacks by default. Positive Whites and negative Blacks retain the calibrated
+response. Zero returns the input unchanged. The two features run independently
+in their authored order, so masks and intervening effects keep their scope.
+
+For edits that require the previous output, install
+`GradingImplementation(tonalPoints: .calibrated)` for both preview and export.
+The formula can change rendered pixels. Keep the rendering choice with saved edits.
+
+For adjacent Whites followed by Blacks, a host can also evaluate both in
+one Metal pass. This skips an intermediate color conversion and can differ
+slightly from two separate passes.
 
 ```swift
 @FeatureBuilder

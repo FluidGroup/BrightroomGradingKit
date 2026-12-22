@@ -51,7 +51,7 @@ struct CalibrationMigrationTests {
     let baseline = try JSONDecoder().decode([String: [Float]].self, from: Data(contentsOf: url))
     #expect(Set(cases.map(\.0)) == Set(baseline.keys))
     var setup = AdjustmentRendering.Setup()
-    GradingImplementation().install(into: &setup)
+    GradingImplementation(tonalPoints: .calibrated).install(into: &setup)
     let renderer = FeatureRenderer(adjustmentRendering: setup.makeRendering())
     for (name, feature) in cases {
       let graph = try renderer.makeImage(from: image, feature: feature)

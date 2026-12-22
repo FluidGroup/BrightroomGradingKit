@@ -45,10 +45,22 @@ public struct GradingImplementation: Sendable {
     case joint
   }
 
+  /// Use calibrated tables for exact replay of edits from earlier releases.
+  public enum TonalPoints: Sendable {
+    case automatic
+    case calibrated
+  }
+
+  private let tonalPoints: TonalPoints
   private let bitmapLight: BitmapLight
   private let exposureShoulder: Double
 
-  public init(exposureShoulder: Double = 0.75, bitmapLight: BitmapLight = .legacy) {
+  public init(
+    exposureShoulder: Double = 0.75,
+    bitmapLight: BitmapLight = .legacy,
+    tonalPoints: TonalPoints = .automatic
+  ) {
+    self.tonalPoints = tonalPoints
     self.bitmapLight = bitmapLight
     if exposureShoulder.isFinite {
       self.exposureShoulder = min(1, max(0, exposureShoulder))
@@ -175,14 +187,22 @@ public struct GradingImplementation: Sendable {
   }
 
   public var whites: AdjustmentRendering.Implementation<WhitesFeature> {
-    Self.implementation("whites") { feature, image, _ in
-      try TonalPointRecipe.apply(to: image, control: .whites, amount: feature.amount)
+    Self.implementation("whites", version: tonalPoints == .automatic ? "3" : "2") { feature, image, context in
+      if tonalPoints == .automatic,
+        let points = CompactTonalPointsFeature(whites: feature.amount, blacks: 0) {
+        return try points.apply(to: image, context: context)
+      }
+      return try TonalPointRecipe.apply(to: image, control: .whites, amount: feature.amount)
     }
   }
 
   public var blacks: AdjustmentRendering.Implementation<BlacksFeature> {
-    Self.implementation("blacks") { feature, image, _ in
-      try TonalPointRecipe.apply(to: image, control: .blacks, amount: feature.amount)
+    Self.implementation("blacks", version: tonalPoints == .automatic ? "3" : "2") { feature, image, context in
+      if tonalPoints == .automatic,
+        let points = CompactTonalPointsFeature(whites: 0, blacks: feature.amount) {
+        return try points.apply(to: image, context: context)
+      }
+      return try TonalPointRecipe.apply(to: image, control: .blacks, amount: feature.amount)
     }
   }
 

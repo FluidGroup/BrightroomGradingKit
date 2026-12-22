@@ -5,6 +5,93 @@
 #include "ColorAdjustmentWorkingSpace.metalh"
 using namespace metal;
 
+// Rational spline in linear ROMM. Each knot stores input, output and slope.
+namespace compactPoints {
+constant float3 knots[] = {
+  float3(0.000000000e+00f, 0.000000000e+00f, 1.667933949e+00f),
+  float3(2.500000000e-03f, 3.027596217e-03f, 1.447524571e+00f),
+  float3(1.000000000e-02f, 1.161849968e-02f, 8.984509195e-01f),
+  float3(2.200000000e-02f, 2.063374128e-02f, 6.503543249e-01f),
+  float3(4.800000000e-02f, 3.551889595e-02f, 5.255389152e-01f),
+  float3(1.150000000e-01f, 6.720421648e-02f, 4.372790975e-01f),
+  float3(2.250000000e-01f, 1.115935039e-01f, 3.810989679e-01f),
+  float3(3.500000000e-01f, 1.627115013e-01f, 4.422021260e-01f),
+  float3(5.500000000e-01f, 2.681974980e-01f, 6.395694828e-01f),
+  float3(7.400000000e-01f, 4.237947001e-01f, 1.058103885e+00f),
+  float3(9.000000000e-01f, 6.559062275e-01f, 2.061537142e+00f),
+  float3(9.830000000e-01f, 9.016148119e-01f, 4.551961137e+00f),
+  float3(1.000000000e+00f, 1.000000000e+00f, 7.158663038e+00f),
+};
+constant int knotCount = 13;
+
+
+static inline float safeDivide(float a, float b) {
+  return b == 0.f ? 0.f : a / b;
+}
+
+static inline float square(float a) {
+  return a * a;
+}
+
+static inline float transfer(float x, bool inverse) {
+  int i = 0;
+  for (int j = 1; j < knotCount - 1; j++) {
+    i += x >= (inverse ? knots[j].y : knots[j].x);
+  }
+  const float3 a = knots[i], b = knots[i+1];
+  const float dx = b.x-a.x, dy = b.y-a.y, m = dy/dx;
+  const float curvature = a.z + b.z - 2.f*m;
+  if (inverse) {
+    float h = (x-a.y)/dy;
+    float p = m-a.z+h*curvature, q = a.z-h*curvature, r = -m*h;
+    float t = -2.f*r/(q+sqrt(max(q*q-4.f*p*r,0.f)));
+    return a.x + dx*saturate(t);
+  }
+  float t = (x-a.x)/dx, r = t*(1.f-t);
+  return a.y + dy*(m*t*t+a.z*r)/(m+curvature*r);
+}
+
+static inline float2 inset(float f) {
+  return (.5f*f*(1.f-f))*float2(1.f-f, f);
+}
+
+static inline float3 chord(float3 x, bool inverse) {
+  float lo = min3(x.r, x.g, x.b), hi = max3(x.r, x.g, x.b);
+  float3 t = (x-lo)*safeDivide(1.f,hi-lo);
+  float2 w = inset(median3(t.r,t.g,t.b));
+  float l = transfer(lo+w.x*(hi-lo),inverse), u = transfer(hi-w.y*(hi-lo),inverse);
+  float span = (u-l)/(1.f-w.x-w.y);
+  return mix(saturate(l-w.x*span),saturate(u+w.y*span),t);
+}
+
+}
+extern "C" { namespace coreimage {
+float4 brightroomCompactPoints(sample_t pixel, float4 params, float4 roll, float4 tail) {
+  using namespace compactPoints;
+  if (pixel.a<=0.f) return pixel;
+  float3 input = unpremultiply(pixel).rgb;
+  float3 x = saturate(brightroom::linearP3ToROMM(input));
+  float3 t = chord(x,false);
+  const float3 weights(.25f,.5f,.25f);
+  float white = params.x, black = params.y;
+  if (white<0.f) {
+    float u = dot(t,weights);
+    float a = 2.f*sqrt(max(u,0.f))-1.f;
+    float k = ((((tail.y*a+tail.x)*a+roll.w)*a+roll.z)*a+roll.y)*a+roll.x;
+    t *= 1.f+u*(1.f-u*u)*white/(-white+(1.f+white)*max(.002f,k));
+  }
+  if (black>0.f) {
+    float u = dot(t,weights);
+    float scale = 1.f + black*square(1.f-u)/(params.z*(1.f+8.f*u)+9.f*black*u);
+    float low = min3(t.r,t.g,t.b), high = max3(t.r,t.g,t.b);
+    float a = saturate(scale*low), b = saturate(scale*high);
+    t = a + (t-low)*safeDivide(b-a,high-low);
+  }
+  float3 z = chord(t,true);
+  return premultiply(float4(input+brightroom::linearROMMToP3(params.w*(z-x)),pixel.a));
+}
+}}
+
 static float3 mixerEncode(float3 value) {
   return select(1.055f * pow(max(value, 0.0f), float3(1.0f / 2.4f)) - 0.055f,
     12.92f * value, value <= 0.0031308f);

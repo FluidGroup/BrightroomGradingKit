@@ -27,7 +27,7 @@ nonisolated enum TextureRecipe {
     let radius = 12 * context.renderScale
     return try ColorAdjustmentKernelSpace.apply(to: image, kernelName: "brightroomTexture") { input in
       // All three branches read the upstream edit. Share it at the input resolution.
-      let source = input.insertingIntermediate(cache: true)
+      let source = try CacheScope.input(input).insertingIntermediate(cache: true)
       let bounds = input.extent
       guard let field = kernels.code.apply(extent: bounds, arguments: [source]) else {
         throw FeatureEvaluationError.imageCreationFailed("Texture input")

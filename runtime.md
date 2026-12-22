@@ -40,7 +40,7 @@ leaves the document's standard RAW development unchanged.
 | ColorCalibration | Six RGB primary hue and saturation controls in a fitted linear domain. Shadow Tint is preserved as a parameter and has zero response in this developed-RGB approximation. |
 | Highlights, Shadows | Original spatial model by default. XMP Lab selects [bitmapLight .joint](docs/calibration/bitmap-light.md) |
 | HighlightsShadows | The legacy model applies Shadows then Highlights. The joint model evaluates both controls on the same input |
-| Whites, Blacks | Original tonal-point lattices and adaptive strong Whites |
+| Whites, Blacks | [Formula](docs/compact-tonal-points.md) for negative Whites and positive Blacks by default, calibrated response otherwise |
 | ColorMixer | Original measured eight-band response |
 | ColorGrading | Original measured channel curves and global response |
 | Clarity, Texture, Dehaze | Original calibrated spatial/detail/scene calculations |

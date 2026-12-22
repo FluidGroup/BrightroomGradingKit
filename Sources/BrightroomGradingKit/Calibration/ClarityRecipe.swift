@@ -32,10 +32,10 @@ nonisolated enum ClarityRecipe {
     }
     let kernels = try kernels.get()
     return try ColorAdjustmentKernelSpace.apply(to: image, kernelName: "brightroomClarity") { input in
+      let cache = GuideCache(input: input)
       let origin = bounds.origin
-      // The full-resolution output and both guide passes reuse the same upstream
-      // edit. Share its rendered tiles when building this spatial branch.
-      let source = input.insertingIntermediate(cache: true)
+      // A large image shares the bounded guide instead of its full-resolution input.
+      let source = cache == .guideOnly ? input : try CacheScope.input(input).insertingIntermediate(cache: true)
       let local = source.transformed(by: .init(translationX: -origin.x, y: -origin.y))
       guard let luminance = kernels.luminance.apply(extent: local.extent, arguments: [local]) else {
         throw FeatureEvaluationError.imageCreationFailed("Clarity luminance")
@@ -43,8 +43,8 @@ nonisolated enum ClarityRecipe {
       let longEdge = max(bounds.width, bounds.height)
       let scale = min(1, 1024 / longEdge)
       let extent = local.extent.applying(.init(scaleX: scale, y: scale))
-      let guide = luminance.clampedToExtent().applyingFilter("CILanczosScaleTransform",
-        parameters: [kCIInputScaleKey: scale, "inputAspectRatio": 1]).cropped(to: extent)
+      let guide = try cache.reduced(luminance.clampedToExtent().applyingFilter("CILanczosScaleTransform",
+        parameters: [kCIInputScaleKey: scale, "inputAspectRatio": 1]).cropped(to: extent))
       func blur(_ field: CIImage) -> CIImage {
         field.clampedToExtent().applyingFilter("CIGaussianBlur",
           parameters: [kCIInputRadiusKey: 8 * longEdge * scale / 1024]).cropped(to: extent)
@@ -57,6 +57,9 @@ nonisolated enum ClarityRecipe {
       let geometry = CIVector(x: origin.x, y: origin.y, z: scale)
       guard let result = kernels.response.apply(extent: bounds, roiCallback: { index, rect in
         if index == 0 { return rect }
+        // Populate the two bounded fields on the first tile. Varying subregions
+        // of a Gaussian would otherwise re-evaluate the upstream edit per strip.
+        if cache != .local { return extent.insetBy(dx: -1, dy: -1) }
         return rect.offsetBy(dx: -origin.x, dy: -origin.y)
           .applying(.init(scaleX: scale, y: scale)).insetBy(dx: -1, dy: -1)
       }, arguments: [source, mean.clampedToExtent(), energy.clampedToExtent(), geometry, Float(amount)]) else {

@@ -48,8 +48,8 @@ carry no guaranteed Display P3 interpretation. A second hook, a changed
 extent, or a skipped operation throws. Errors from the closure propagate
 to the caller. The default path installs no additional filter.
 
-On macOS, using a one-third scale probe with boost and shadow bias disabled,
-a +1 EV linear hook produced the same sampled green values as doubling
+In a one-third scale macOS probe before the Apple profile adjustment,
+with boost and shadow bias disabled, a +1 EV linear hook produced the same sampled green values as doubling
 the decoder output on one mosaiced DNG. The same comparison on two Apple
 ProRAW files gave mean absolute differences of 0.356 and 0.356 in extended
 linear P3 (128 × 96 samples). This rules out moving calibrated exposure or
@@ -60,12 +60,50 @@ below uses no hook.
 
 The method copies the decoder. It keeps baseline exposure, reads the
 relative exposure, and evaluates with relative exposure, boost and shadow
-bias at zero, gamut mapping off, and extended dynamic range at one. The
-result can retain values above display white. Decoder support, camera
-profiles and the sensor's own saturation limit how much detail is available.
+bias at zero and gamut mapping off. Extended dynamic range is one except
+for the Apple profile described below. The result can retain values above
+display white. Decoder support, camera profiles and the sensor's own saturation limit how much detail is available.
 Even with both controls at zero the tone curve changes, so this is a
 separate development choice. The ordinary SDR `exposureShoulder` option
 does not affect it.
+
+## Apple Embedded Color Profile
+
+When the DNG profile name is exactly `Apple Embedded Color Profile`,
+disable local tone mapping where supported, set extended dynamic range
+to zero and use a separate final curve. Both the neutral and spatial paths
+use that curve. Other or missing profiles retain the original settings.
+The decoder's baseline exposure and the caller's white balance survive.
+The decoder can still deliver samples above one before the final curve.
+
+On two 12 MP ProRAW frames, the previous curve calibrated on a Bayer
+chart lifted midtones too far. With local tone mapping and extended
+dynamic range both at zero, the original curve still had mean absolute
+lightness errors of 22.60 and 22.48 L*. With the new curve alone and
+the previous decoder settings, errors were 5.82 and 6.86 L*.
+Changing all three reduced them to 0.58 and 0.59 L*.
+
+The comparison used Lightroom Classic 16.1, process version 15.4,
+as-shot white balance and full-size 16-bit ProPhoto RGB TIFFs. Render at
+native size and reduce each dimension to one quarter in extended linear
+Display P3. Measure D50 lightness at corresponding pixels.
+
+For the first frame at −2, 0 and +2 EV with both controls zero, bin
+log2 decoder luminance plus relative EV within 0.027 stops of each
+quarter-stop knot. Use the median reference L* for bins with more than
+40 pixels, then take the median across available exposures. Round to
+hundredths. Samples below −8 EV extend to black. Above +1.75 EV, extend
+the shoulder smoothly to 100 at +2.5 EV. The second frame checks the
+curve on a different exposure of the same scene and camera. Other cameras,
+lighting and 48 MP capture remain untested.
+
+Keep highlights and shadows on the decoder output, before the final curve.
+Across 32 edits, mean absolute error in the change from the matching
+exposure was 1.3363 L*. Moving the same stop gain into the linear hook
+gave 1.3327. Simply splitting gain and tone mapping into separate operations
+after decoding gave 1.3328. This comparison provides little evidence for
+moving the gain into the decoder. The Bayer response coefficients remain
+unchanged. A separate Leica DNG retained the same results.
 
 ## What the graph computes
 
@@ -90,7 +128,7 @@ does not affect it.
   and combine it with relative exposure before applying the curve. Cache
   only reduced intermediates and scope their keys to one evaluation.
 
-## Calibration
+## Bayer chart calibration
 
 The references are 16-bit ProPhoto RGB TIFF exports from Lightroom Classic
 16.1, process version 15.4, using the embedded profile and as-shot white

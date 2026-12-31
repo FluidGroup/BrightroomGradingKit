@@ -10,15 +10,12 @@ import CoreMedia
 import Foundation
 import Testing
 
-/// Shared sources, masks, and pixel comparison for the rendering tests.
+/// Shared sources and pixel comparison for the rendering tests.
 enum RenderingFixtures {
 
   /// The source extent. Its origin is not zero, so chain-entry normalization
   /// takes part in every comparison.
   static let sourceExtent = CGRect(x: 23, y: 17, width: 320, height: 240)
-
-  /// The chain-entry extent after normalization.
-  static let entryExtent = CGRect(origin: .zero, size: sourceExtent.size)
 
   /// The color space pixels are compared in.
   static let workingColorSpace = CGColorSpace(name: CGColorSpace.extendedLinearDisplayP3)!
@@ -97,46 +94,6 @@ enum RenderingFixtures {
     try renderer.makeImage(from: makeSource(), feature: EmptyFeature())
   }
 
-  // MARK: Oracles
-
-  /// Blends `adjusted` over `base` through `mask` with the raw Core Image
-  /// filter, independent of `LocalAdjustmentFeature`.
-  static func explicitBlend(adjusted: CIImage, base: CIImage, mask: CIImage) -> CIImage {
-    adjusted.applyingFilter(
-      "CIBlendWithAlphaMask",
-      parameters: [
-        kCIInputBackgroundImageKey: base,
-        kCIInputMaskImageKey: mask,
-      ]
-    )
-    .cropped(to: base.extent)
-  }
-
-  /// A value-form Gaussian blur rebuilt from raw filters: the radius is
-  /// `diagonal(basis) × value / 2000`, and the input is clamped before the
-  /// blur and cropped after it, as the built-in recipe does.
-  static func explicitValueBlur(_ image: CIImage, value: Double, basis: CGRect) -> CIImage {
-    let radius = hypot(basis.width, basis.height) * value / 2_000
-    return image
-      .clamped(to: image.extent)
-      .applyingFilter("CIGaussianBlur", parameters: [kCIInputRadiusKey: radius])
-      .cropped(to: image.extent)
-  }
-
-  /// Translates an image so its extent starts at zero.
-  static func removingOffset(_ image: CIImage) -> CIImage {
-    image.transformed(
-      by: CGAffineTransform(translationX: -image.extent.minX, y: -image.extent.minY)
-    )
-  }
-
-  /// The alpha channel of a mask image, one float per pixel.
-  static func alpha(of mask: CIImage) -> [Float] {
-    pixels(of: mask).enumerated().compactMap { index, component in
-      index % 4 == 3 ? component : nil
-    }
-  }
-
   /// The largest per-pixel difference between two alpha fields.
   static func maximumDifference(_ lhs: [Float], _ rhs: [Float]) -> Float {
     precondition(lhs.count == rhs.count)
@@ -144,49 +101,6 @@ enum RenderingFixtures {
       let difference = abs(pair.0 - pair.1)
       return difference.isNaN ? .infinity : max(result, difference)
     }
-  }
-
-  // MARK: Masks
-
-  /// A soft stroke in the lower-left of the entry domain (y-up).
-  static let lowerLeftStroke = BrushMask.Stroke(
-    stampCenters: [
-      CGPoint(x: 50, y: 50),
-      CGPoint(x: 70, y: 56),
-      CGPoint(x: 90, y: 62),
-      CGPoint(x: 110, y: 66),
-    ],
-    brush: BrushMask.Brush(diameter: 44, hardness: 0.4, opacity: 0.9)
-  )
-
-  /// A hard stroke that crosses `lowerLeftStroke`.
-  static let crossingStroke = BrushMask.Stroke(
-    stampCenters: [
-      CGPoint(x: 80, y: 36),
-      CGPoint(x: 84, y: 60),
-      CGPoint(x: 88, y: 84),
-    ],
-    brush: BrushMask.Brush(diameter: 30, hardness: 1, opacity: 1)
-  )
-
-  /// A hard stroke in the upper-right of the entry domain.
-  static let upperRightStroke = BrushMask.Stroke(
-    stampCenters: [
-      CGPoint(x: 230, y: 170),
-      CGPoint(x: 250, y: 180),
-    ],
-    brush: BrushMask.Brush(diameter: 60, hardness: 0.8, opacity: 1)
-  )
-
-  /// A feathered brush united with a hard brush.
-  static func featheredBrushMask() -> Mask {
-    .union([
-      .feathered(
-        .brush(BrushMask(strokes: [lowerLeftStroke])),
-        radius: 6
-      ),
-      .brush(BrushMask(strokes: [upperRightStroke])),
-    ])
   }
 
   // MARK: Color features
@@ -200,36 +114,6 @@ enum RenderingFixtures {
     var red = ToneCurve()
     red.insertPoint(input: 0.5, output: 0.58)
     return ToneCurveFeature(curves: ToneCurveFeature.Curves(y: y, red: red))
-  }
-
-  /// A small cross-processing lookup table.
-  static func makeColorCube() -> ColorCubeFeature {
-    let dimension = 8
-    let scale = Float(dimension - 1)
-    var values: [Float] = []
-    values.reserveCapacity(dimension * dimension * dimension * 4)
-    for blueIndex in 0..<dimension {
-      for greenIndex in 0..<dimension {
-        for redIndex in 0..<dimension {
-          let red = Float(redIndex) / scale
-          let green = Float(greenIndex) / scale
-          let blue = Float(blueIndex) / scale
-          values += [
-            min(red * 0.85 + green * 0.15 + 0.04, 1),
-            pow(green, 0.8),
-            blue * 0.7 + 0.1,
-            1,
-          ]
-        }
-      }
-    }
-    return ColorCubeFeature(
-      name: "Cross Process",
-      id: "composition-tests.cross-process",
-      intensity: 0.85,
-      dimension: dimension,
-      cubeData: values.withUnsafeBufferPointer { Data(buffer: $0) }
-    )
   }
 
   // MARK: Video
@@ -385,27 +269,6 @@ enum RenderingFixtures {
       "expected a visible difference, max channel difference \(difference)",
       sourceLocation: sourceLocation
     )
-  }
-}
-
-/// A test-only primitive that applies its steps in order.
-///
-/// The fold oracle for order tests: it shares no code with `FeatureBuilder`,
-/// `TupleFeature`, `Optional`, `EitherFeature`, `Array`, or composite `body`
-/// evaluation, as long as every step is a primitive leaf. Expand a preset into
-/// `preset.effects.map(\.base)` before listing it.
-struct SequentialFeatures: Feature {
-
-  var steps: [any Feature]
-
-  init(_ steps: [any Feature]) {
-    self.steps = steps
-  }
-
-  func apply(to image: CIImage, context: FeatureEvaluationContext) throws -> CIImage {
-    try steps.reduce(image) { image, step in
-      try step.apply(to: image, context: context)
-    }
   }
 }
 
